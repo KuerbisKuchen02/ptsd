@@ -1,4 +1,4 @@
-﻿{10.5.0.3374}
+{10.5.0.3374}
 
 
 {Load required atoms}
@@ -19,26 +19,26 @@ LoadAtomFromFile([Fast Non Accumulating Conveyor], pDir([Atoms\TRANSPORT\CONVEYO
 RestoreActiveAtom;
 
 
-{Atom: Composition Container64}
+{Atom: Black Mamba}
 
 sets;
 AtomByName([Composition Container], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Composition Container'. Inheriting from BaseClass.]));
-CreateAtom(a, s, [Composition Container64], 1, false);
+CreateAtom(a, s, [Black Mamba], 1, false);
 SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 0);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 101.35385164246);
-SetAtt([yCenter2D], -22.1802098483313);
-SetAtt([xRadius2D], 48.942653592676);
+SetAtt([xCenter2D], 96.1022500880063);
+SetAtt([yCenter2D], 78.7353877464775);
+SetAtt([xRadius2D], 39.1120328642429);
 SetAtt([yRadius2D], 41.2426812837366);
-SetAtt([xCenter3D], 40.3538516424597);
-SetAtt([yCenter3D], 19.6618102949944);
+SetAtt([xCenter3D], 40.0299736447633);
+SetAtt([yCenter3D], 43.3623634062607);
 SetAtt([zCenter3D], 10.5);
-SetAtt([Radius3D], 64.757903240018);
+SetAtt([Radius3D], 57.6884200349123);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -49,18 +49,18 @@ Set(DdbRec, [>atmname:C:\Temp\ptsd\composition_containers\attraction\Black Mamba
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(1);
-SetLoc(61, -42, 0);
+SetLoc(56.072276443243, 35.2150444835424, 0);
 SetSize(10, 4, 10);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
 SetTable(1, 2);
-CreateTableColumn(0, 64, [``
+CreateTableColumn(0, 25, [``
 1
 ]);
-CreateTableColumn(1, 64, [`VariableName`
+CreateTableColumn(1, 100, [`VariableName`
 ]);
-CreateTableColumn(2, 64, [`Expression`
+CreateTableColumn(2, 150, [`Expression`
 ]);
 Set(OnCreation, [4DS[
              do(
@@ -88,14 +88,14 @@ SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 1);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 63.4111980497837);
-SetAtt([yCenter2D], -29.9228911320679);
+SetAtt([xCenter2D], 67.9902172237635);
+SetAtt([yCenter2D], 85.7007157057524);
 SetAtt([xRadius2D], 11);
-SetAtt([yRadius2D], 5.5);
+SetAtt([yRadius2D], 3.5);
 SetAtt([xCenter3D], 11);
-SetAtt([yCenter3D], 2.5);
+SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
-SetAtt([Radius3D], 12.3389626792531);
+SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
 SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
@@ -108,7 +108,7 @@ Set(DdbRec, [>atmname:c:\temp\ptsd\composition_containers\attraction\attraction.
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(2);
-SetLoc(-8.58880195021629, 9.57710886793211, 0);
+SetLoc(0.917940780520439, 45.9856712222099, 0);
 SetSize(22, 9, 10);
 LockPosition(false);
 LockSize(false);
@@ -333,8 +333,8 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Container.ico]));
 Set(DdbRec, [>drawxsize:16.>drawysize:2.>centerpoint:3.2.]);
 SetLoadAtomID(5);
-SetLoc(3, -3, 0);
-SetSize(16, 2, 0.15);
+SetLoc(5, 1, 0);
+SetSize(1, 1, 0.15);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
@@ -556,7 +556,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -754,16 +754,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor3], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [3.00000000]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 37.851648071345);
+SetAtt([TempMaxLoc], 52.851648071345);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -791,7 +791,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(15);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(20.4111980497837, -21.4228911320679, 0);
+SetLoc(10.2566993236542, 2.27766197919846, 0);
 SetSize(50, 1, 1);
 Set(RotationAs, 10);
 LockPosition(false);
@@ -807,16 +807,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor4], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [12.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -2.54637595292629);
+SetAtt([TempMaxLoc], 12.4536240470737);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -844,7 +844,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(16);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(72.5387805048377, -4.54734977846968, 15);
+SetLoc(62.3842817787082, 19.1532033327967, 15);
 SetSize(10, 1, 1);
 Set(RotationAs, 130);
 LockPosition(false);
@@ -860,16 +860,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor6], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [9.90454441]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -4.39559259919199);
+SetAtt([tempmaxloc], 10.604407400808);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 11.604407400808);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [5]);
 SetAtt([startangle], 10);
 SetAtt([angle], 120);
@@ -905,7 +905,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(17);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(68.7920634578917, -7.78978571062909, 20);
+SetLoc(58.6375647317622, 15.9107674006373, 20);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -920,16 +920,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor6], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9);
+SetAtt([TempMaxLoc], 24);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -957,7 +957,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(18);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(14.4111980497837, 38.5771088679321, 0);
+SetLoc(4.25669932365417, 62.2776619791985, 0);
 SetSize(25, 1, 1);
 Set(RotationAs, 270);
 LockPosition(false);
@@ -973,16 +973,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor7], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [5.00000000]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -7.27335374);
+SetAtt([tempmaxloc], 7.72664626);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 8.72664626);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [5]);
 SetAtt([startangle], 270);
 SetAtt([angle], 100);
@@ -1018,7 +1018,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(19);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(19.4111980497837, -16.4228911320679, 0);
+SetLoc(9.25669932365417, 7.27766197919846, 0);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -1033,16 +1033,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Accumulating Conveyor4], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [6.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1070,7 +1070,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(20);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(61.9284680504347, 9.62586286338052, 6);
+SetLoc(51.7739693243052, 33.3264159746469, 6);
 SetSize(4, 1, 1);
 Set(RotationAs, 120);
 LockPosition(false);
@@ -1086,16 +1086,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Accumulating Conveyor4], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [6.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1123,7 +1123,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(21);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(56.4720838535577, 11.0824515135027, 11);
+SetLoc(46.3175851274282, 34.7830046247691, 11);
 SetSize(4, 1, 1);
 Set(RotationAs, 300);
 LockPosition(false);
@@ -1139,9 +1139,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor10], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -8.146018366);
+SetAtt([tempmaxloc], 6.853981634);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -1184,7 +1184,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(22);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(88.2965052351357, 21.8654958796687, 6);
+SetLoc(78.1420065090062, 45.5660489909351, 6);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -1199,16 +1199,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor11], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [6.26418391]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -9.40618338102932);
+SetAtt([tempmaxloc], 5.59381661897068);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 6.59381661897068);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [2]);
 SetAtt([startangle], 120);
 SetAtt([angle], 180);
@@ -1244,7 +1244,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(23);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(58.2185869645327, 12.0905598052777, 9);
+SetLoc(48.0640882384032, 35.7911129165441, 9);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -1259,16 +1259,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Accumulating Conveyor4], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [9.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1296,7 +1296,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(24);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(58.4819432785737, 7.60955508006741, 14);
+SetLoc(48.3274445524442, 31.3101081913338, 14);
 SetSize(4, 1, 1);
 Set(RotationAs, 300);
 LockPosition(false);
@@ -1312,9 +1312,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor13], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [6.26418391]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -9.40618338102932);
+SetAtt([tempmaxloc], 5.59381661897068);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -1357,7 +1357,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(25);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(59.6142934858797, 3.62397704506292, 11);
+SetLoc(49.4597947597502, 27.3245301563293, 11);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -1372,16 +1372,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [9.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1409,7 +1409,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(26);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(58.7375387046487, 3.1386497137137, 9);
+SetLoc(48.5830399785192, 26.8392028249801, 9);
 SetSize(4, 1, 1);
 Set(RotationAs, 120);
 LockPosition(false);
@@ -1425,16 +1425,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1462,7 +1462,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(27);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(56.7288266923277, 6.58591301413252, 6);
+SetLoc(46.5743279661982, 30.2864661253989, 6);
 SetSize(5, 1, 1);
 Set(RotationAs, 120);
 LockPosition(false);
@@ -1478,16 +1478,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -2.5);
+SetAtt([TempMaxLoc], 12.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1515,7 +1515,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(28);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(50.5033003147697, 22.3294261735864, 11);
+SetLoc(40.3488015886402, 46.0299792848528, 11);
 SetSize(13.5, 1, 1);
 Set(RotationAs, 120);
 LockPosition(false);
@@ -1531,16 +1531,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [12.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 10.2488094968134);
+SetAtt([TempMaxLoc], 25.2488094968134);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1568,7 +1568,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(29);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(43.7534688357267, 33.9986031716689, 11);
+SetLoc(33.5989701095972, 57.6991562829353, 11);
 SetSize(25, 1, 1);
 Set(RotationAs, 120);
 LockPosition(false);
@@ -1584,16 +1584,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [7.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -13.1715728752538);
+SetAtt([TempMaxLoc], 1.82842712474619);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1621,7 +1621,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(30);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(53.1289483904837, 13.9091506511904, 6);
+SetLoc(42.9744496643542, 37.6097037624568, 6);
 SetSize(2, 1, 1);
 Set(RotationAs, 100);
 LockPosition(false);
@@ -1637,16 +1637,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor19], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [4.50000000]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], 2.40970454296567);
+SetAtt([tempmaxloc], 17.4097045429657);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 18.4097045429657);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [5]);
 SetAtt([startangle], 160);
 SetAtt([angle], 190);
@@ -1682,7 +1682,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(31);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(22.3571859188377, 56.080987655092, 3);
+SetLoc(12.2026871927082, 79.7815407663584, 3);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -1697,16 +1697,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [11.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.70992026436488);
+SetAtt([TempMaxLoc], 24.7099202643649);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1734,7 +1734,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(32);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(21.5310386326164, 51.125223881565, 11);
+SetLoc(11.3765399064869, 74.8257769928313, 11);
 SetSize(25, 1, 1);
 Set(RotationAs, -10);
 LockPosition(false);
@@ -1750,16 +1750,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -14);
+SetAtt([TempMaxLoc], 1);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1787,7 +1787,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(33);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(25.9804480299352, 60.0624714354053, 3);
+SetLoc(15.8259493038057, 83.7630245466717, 3);
 SetSize(2, 1, 1);
 Set(RotationAs, 160);
 LockPosition(false);
@@ -1803,16 +1803,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1840,7 +1840,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(34);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(46.1256413199007, 46.7750266687944, 5);
+SetLoc(35.9711425937712, 70.4755797800608, 5);
 SetSize(5, 1, 1);
 Set(RotationAs, -10);
 LockPosition(false);
@@ -1856,9 +1856,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor23], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [7.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -3.62007529520243);
+SetAtt([tempmaxloc], 11.3799247047976);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -1901,7 +1901,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(35);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(50.0140269640837, 39.9904477843083, 5);
+SetLoc(39.8595282379542, 63.6910008955747, 5);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -1916,16 +1916,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [7.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -12.8377223398316);
+SetAtt([TempMaxLoc], 2.16227766016838);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -1953,7 +1953,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(36);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(55.6574175823477, 37.8664787178859, 7);
+SetLoc(45.5029188562182, 61.5670318291523, 7);
 SetSize(3, 1, 1);
 Set(RotationAs, 250);
 LockPosition(false);
@@ -1969,16 +1969,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor25], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [7.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -8.7378524411721);
+SetAtt([tempmaxloc], 6.2621475588279);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 7.2621475588279);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [8]);
 SetAtt([startangle], 250);
 SetAtt([angle], 50);
@@ -2014,7 +2014,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(37);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(62.1173025313767, 32.2748490967788, 8);
+SetLoc(51.9628038052472, 55.9754022080452, 8);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2029,16 +2029,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor26], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [11.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.155494421403514);
+SetAtt([TempMaxLoc], 15.1554944214035);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -2066,7 +2066,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(38);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(55.1639711633327, 28.298828296829, 10);
+SetLoc(45.0094724372032, 51.9993814080954, 10);
 SetSize(15, 1, 1);
 Set(RotationAs, 300);
 LockPosition(false);
@@ -2082,9 +2082,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor27], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [5.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -0.510066126580842);
+SetAtt([tempmaxloc], 14.4899338734192);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -2127,7 +2127,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(39);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(62.4793386831877, 3.63636603439231, 9);
+SetLoc(52.3248399570582, 27.3369191456587, 9);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2142,16 +2142,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor28], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -12);
+SetAtt([TempMaxLoc], 3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -2179,7 +2179,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(40);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(62.4210961163047, -2.40258418722078, 14);
+SetLoc(52.2665973901752, 21.2979689240456, 14);
 SetSize(4, 1, 1);
 Set(RotationAs, 180);
 LockPosition(false);
@@ -2195,9 +2195,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor29], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [11.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -1.60044102650581);
+SetAtt([tempmaxloc], 13.3995589734942);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -2240,7 +2240,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(41);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(58.4111980497837, 26.5771088679321, 14);
+SetLoc(48.2566993236542, 50.2776619791985, 14);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2255,9 +2255,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor30], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [10.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], 0.209260008675205);
+SetAtt([tempmaxloc], 15.2092600086752);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -2300,7 +2300,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(42);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(51.0849364101887, 13.3731953431852, 8);
+SetLoc(40.9304376840592, 37.0737484544516, 8);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2315,16 +2315,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor31], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [10.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], 0.378451859898494);
+SetAtt([tempmaxloc], 15.3784518598985);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 16.3784518598985);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [7]);
 SetAtt([startangle], 180);
 SetAtt([angle], 130);
@@ -2360,7 +2360,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(43);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(25.4404563754797, 12.1033007525838, 9);
+SetLoc(15.2859576493502, 35.8038538638502, 9);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2375,16 +2375,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Right Curved Accumulating Conveyor31], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [5.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -1.16911504107863);
+SetAtt([tempmaxloc], 13.8308849589214);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 14.8308849589214);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [10]);
 SetAtt([startangle], 100);
 SetAtt([angle], 80);
@@ -2420,7 +2420,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(44);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(27.4550765752797, 9.07962784962732, 4);
+SetLoc(17.3005778491502, 32.7801809608937, 4);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2435,16 +2435,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor33], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -14);
+SetAtt([TempMaxLoc], 1);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -2472,7 +2472,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(45);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(27.4601139128207, 19.1141636450775, 9);
+SetLoc(17.3056151866912, 42.8147167563439, 9);
 SetSize(2, 1, 1);
 Set(RotationAs, 180);
 LockPosition(false);
@@ -2488,16 +2488,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Right Curved Accumulating Conveyor31 (1)], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [6.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -5.10677866175815);
+SetAtt([tempmaxloc], 9.89322133824185);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 10.8932213382419);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [20]);
 SetAtt([startangle], 310);
 SetAtt([angle], 30);
@@ -2533,7 +2533,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(46);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(35.4052427597347, 20.4604305741377, 5);
+SetLoc(25.2507440336052, 44.1609836854041, 5);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2548,16 +2548,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Accumulating Conveyor33], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [10.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -4.81966011250105);
+SetAtt([TempMaxLoc], 10.1803398874989);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -2585,7 +2585,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(47);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(28.5196271315217, 1.67805772693831, 8);
+SetLoc(18.3651284053922, 25.3786108382047, 8);
 SetSize(10, 1, 1);
 Set(RotationAs, 340);
 LockPosition(false);
@@ -2601,9 +2601,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor36], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -0.292036732);
+SetAtt([tempmaxloc], 14.707963268);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -2646,7 +2646,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(48);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(35.2065219674257, -9.29480185499419, 3);
+SetLoc(25.0520232412962, 14.4057512562722, 3);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2661,16 +2661,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor37], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [7.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11.8768943743823);
+SetAtt([TempMaxLoc], 3.12310562561766);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -2698,7 +2698,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(49);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(40.3699919823557, -6.91076954407619, 2);
+SetLoc(30.2154932562262, 16.7897835671902, 2);
 SetSize(4, 1, 1);
 Set(RotationAs, 250);
 LockPosition(false);
@@ -2714,9 +2714,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Left Curved Accumulating Conveyor36], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -8.0826123306226);
+SetAtt([tempmaxloc], 6.9173876693774);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -2759,7 +2759,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(50);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(36.5931904986497, -5.51889983518049, 3);
+SetLoc(26.4386917725202, 18.1816532760859, 3);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2774,16 +2774,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor39], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -2811,7 +2811,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(51);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(38.4918318130077, 1.07885986613111, 9);
+SetLoc(28.3373330868782, 24.7794129773975, 9);
 SetSize(5, 1, 1);
 Set(RotationAs, 60);
 LockPosition(false);
@@ -2827,9 +2827,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor40], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [6.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -9.96546871903195);
+SetAtt([tempmaxloc], 5.03453128096805);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -2872,7 +2872,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(52);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(39.8849959224467, -11.0900876368396, 3);
+SetLoc(29.7304971963172, 12.6104654744268, 3);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2887,16 +2887,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor41], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [6.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -8.4013957093299);
+SetAtt([tempmaxloc], 6.5986042906701);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 7.5986042906701);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [20]);
 SetAtt([startangle], 40);
 SetAtt([angle], 20);
@@ -2932,7 +2932,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(53);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(21.1612993627787, 11.0350143690593, 6);
+SetLoc(11.0068006366492, 34.7355674803257, 6);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -2947,16 +2947,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor42], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [10.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -1.98760196714577);
+SetAtt([tempmaxloc], 13.0123980328542);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 14.0123980328542);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [15]);
 SetAtt([startangle], 60);
 SetAtt([angle], 50);
@@ -2992,7 +2992,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(54);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(28.0179629009217, 12.9101236579008, 9);
+SetLoc(17.8634641747922, 36.6106767691672, 9);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3007,16 +3007,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor43], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -3044,7 +3044,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(55);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(42.0497488677497, 18.1953182597645, 4);
+SetLoc(31.8952501416202, 41.8958713710309, 4);
 SetSize(5, 1, 1);
 Set(RotationAs, 120);
 LockPosition(false);
@@ -3060,9 +3060,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor44], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -3.4336293856);
+SetAtt([tempmaxloc], 11.5663706144);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -3105,7 +3105,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(56);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(48.9959858953957, 28.0973950554617, 4);
+SetLoc(38.8414871692662, 51.7979481667281, 4);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3120,9 +3120,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor45], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [9.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -0.165224661245198);
+SetAtt([tempmaxloc], 14.8347753387548);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -3165,7 +3165,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(57);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(46.2106161266567, 35.9754768987186, 3);
+SetLoc(36.0561174005272, 59.676030009985, 3);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3180,16 +3180,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor46], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -13);
+SetAtt([TempMaxLoc], 2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -3217,7 +3217,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(58);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(39.3988959118727, 33.5467155580409, 4);
+SetLoc(29.2443971857432, 57.2472686693073, 4);
 SetSize(3, 1, 1);
 Set(RotationAs, 60);
 LockPosition(false);
@@ -3233,9 +3233,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor47], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -10.6693745412961);
+SetAtt([tempmaxloc], 4.33062545870388);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -3278,7 +3278,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(59);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(48.7226161956787, 31.6701162275858, 4);
+SetLoc(38.5681174695492, 55.3706693388522, 4);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3293,9 +3293,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor48], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -10.6693745412961);
+SetAtt([tempmaxloc], 4.33062545870388);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -3338,7 +3338,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(60);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(43.5965037681167, 34.4896729127504, 1);
+SetLoc(33.4420050419872, 58.1902260240168, 1);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3353,16 +3353,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor49], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -13);
+SetAtt([TempMaxLoc], 2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -3390,7 +3390,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(61);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(48.1882905885577, 32.5417192620225, 1);
+SetLoc(38.0337918624282, 56.2422723732889, 1);
 SetSize(3, 1, 1);
 Set(RotationAs, 210);
 LockPosition(false);
@@ -3406,16 +3406,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor50], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -9.018682992);
+SetAtt([tempmaxloc], 5.981317008);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 6.981317008);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [10]);
 SetAtt([startangle], 120);
 SetAtt([angle], 40);
@@ -3451,7 +3451,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(62);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(22.5784459784627, 50.6481456444599, 3);
+SetLoc(12.4239472523332, 74.3486987557263, 3);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3466,9 +3466,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor51], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -12.509341496);
+SetAtt([tempmaxloc], 2.490658504);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -3511,7 +3511,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(63);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(61.9993597082797, 15.4788861018605, 6);
+SetLoc(51.8448609821502, 39.1794392131269, 6);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3526,16 +3526,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor52], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [6.51710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -8.4013957093299);
+SetAtt([tempmaxloc], 6.5986042906701);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 7.5986042906701);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [20]);
 SetAtt([startangle], 100);
 SetAtt([angle], 20);
@@ -3571,7 +3571,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(64);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(33.1152960211037, 12.4299051393755, 8);
+SetLoc(22.9607972949742, 36.1304582506419, 8);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3586,16 +3586,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -3623,7 +3623,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(65);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(28.7888598088177, 45.5320928459987, 0);
+SetLoc(18.6343610826882, 69.232645957265, 0);
 SetSize(5, 1, 1);
 Set(RotationAs, 170);
 LockPosition(false);
@@ -3639,16 +3639,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor54], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -2.037365984);
+SetAtt([tempmaxloc], 12.962634016);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 13.962634016);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [8]);
 SetAtt([startangle], 170);
 SetAtt([angle], 100);
@@ -3684,7 +3684,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(66);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(22.43739265576, 38.5337354172952, 0);
+SetLoc(12.2828939296305, 62.2342885285616, 0);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3699,9 +3699,9 @@ sets;
 AtomByName([Left Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor55], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -9.018682992);
+SetAtt([tempmaxloc], 5.981317008);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
@@ -3744,7 +3744,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(67);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(46.1159501690417, 38.8211163231171, 0);
+SetLoc(35.9614514429122, 62.5216694343834, 0);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3759,16 +3759,16 @@ sets;
 AtomByName([Right Curved Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor56], 1, false);
-SetExprAtt([speed], [1]);
+SetExprAtt([speed], [8.01710421]);
 SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
-SetAtt([tempmaxloc], -5.528024488);
+SetAtt([tempmaxloc], 9.471975512);
 SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
 SetAtt([exittime], 0);
 SetAtt([curcontent], 0);
 SetAtt([length], 10.471975512);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([timeofentry], 0);
-SetAtt([exitlength], 16);
+SetAtt([exitlength], 1);
 SetExprAtt([radius], [10]);
 SetAtt([startangle], 110);
 SetAtt([angle], 60);
@@ -3804,7 +3804,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(68);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(27.0345745459199, 35.6938874986954, 0);
+SetLoc(16.8800758197904, 59.3944406099618, 0);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -3819,16 +3819,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Accumulating Conveyor57], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -12);
+SetAtt([TempMaxLoc], 3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -3856,7 +3856,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(69);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(37.6837816592307, 35.6349661001004, 0);
+SetLoc(27.5292829331012, 59.3355192113668, 0);
 SetSize(4, 1, 1);
 Set(RotationAs, 110);
 LockPosition(false);
@@ -3872,16 +3872,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Accumulating Conveyor26], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [8.01710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -11);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -3909,7 +3909,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(70);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(62.7030466720457, 15.2840020903386, 4);
+SetLoc(52.5485479459162, 38.984555201605, 4);
 SetSize(5, 1, 1);
 Set(RotationAs, 300);
 LockPosition(false);
@@ -3925,16 +3925,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Copy of Accumulating Conveyor26], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [5.51710421]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -8.92893218813452);
+SetAtt([TempMaxLoc], 6.07106781186547);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -3962,7 +3962,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(71);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(65.2302074227477, 10.9403112218715, 4);
+SetLoc(55.0757086966182, 34.6408643331379, 4);
 SetSize(5, 1, 1);
 Set(RotationAs, 300);
 LockPosition(false);
@@ -3978,16 +3978,16 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Copy of Accumulating Conveyor6], 1, false);
-SetExprAtt([Speed], [1]);
+SetExprAtt([Speed], [5.00000000]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14);
+SetAtt([TempMaxLoc], 29);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
 SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 16);
+SetAtt([ExitLength], 1);
 SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
@@ -4015,7 +4015,7 @@ SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(72);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(14.4111980497837, 13.5771088679321, 0);
+SetLoc(4.25669932365417, 37.2776619791985, 0);
 SetSize(30, 1, 1);
 Set(RotationAs, 270);
 LockPosition(false);
