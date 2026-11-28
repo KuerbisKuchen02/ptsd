@@ -15,12 +15,10 @@ RestoreActiveAtom;
 
 {Preregister 4DS}
 
-PreregisterFunction([getAge], 0, 0);
 PreregisterFunction([getAttractions], 0, 0);
 PreregisterFunction([getExitTime], 0, 0);
 PreregisterFunction([getHeight], 1, 1);
 PreregisterFunction([search], 3, 3);
-PreregisterFunction([setEntryLabels2], 0, 0);
 PreregisterFunction([connectSchedule], 0, 0);
 PreregisterFunction([unpack], 0, 0);
 PreregisterFunction([setTrainCapacities], 0, 0);
@@ -32,6 +30,8 @@ PreregisterFunction([getPlaceToEatId], 0, 0);
 PreregisterFunction([getExpectedWaitingTimeFromAttraction], 1, 1);
 PreregisterFunction([SetNextAttractionComplex], 1, 1);
 PreregisterFunction([setNextAttractionSimple], 1, 1);
+PreregisterFunction([setEntryLabels], 0, 0);
+PreregisterFunction([getAge], 0, 0);
 PreregisterFunction([meanAttractionDownTime_s], 0, 0);
 PreregisterFunction([fastPass], 0, 0);
 PreregisterFunction([age2], 0, 0);
@@ -42,18 +42,18 @@ Dim([refDist_fastPass], vbAtom);
 Dim([refDist_age2], vbAtom);
 
 
-{Atom: Global-1}
+{Atom: Global}
 
 sets;
 AtomByName([Composition Container], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Composition Container'. Inheriting from BaseClass.]));
-CreateAtom(a, s, [Global-1], 1, false);
+CreateAtom(a, s, [Global], 1, false);
 SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 0);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 9.5);
-SetAtt([yCenter2D], -4);
+SetAtt([xCenter2D], 27.5);
+SetAtt([yCenter2D], 11);
 SetAtt([xRadius2D], 15.5);
 SetAtt([yRadius2D], 4);
 SetAtt([xCenter3D], 16.5);
@@ -68,11 +68,11 @@ SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\CompositionContainer.ico]));
-Set(DdbRec, [>cmpname:C:\temp\ptsd\composition_containers\global\Global.cmp.>atmname:C:\temp\ptsd\composition_containers\global\Global.atm.]);
+Set(DdbRec, [>cmpname:C:\Temp\ptsd\composition_containers\global\Global.cmp.>atmname:C:\Temp\ptsd\composition_containers\global\Global.atm.]);
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(1);
-SetLoc(-7, -9, 0);
+SetLoc(11, 6, 0);
 SetSize(33, 10, 10);
 LockPosition(false);
 LockSize(false);
@@ -89,9 +89,9 @@ Set(OnCreation, [4DS[
              do(
               if(
                not(comparetext(name(c),[])),
-               if(fileexists([C:\temp\ptsd\composition_containers\global\Global.cmp]),
-                execfile([C:\temp\ptsd\composition_containers\global\Global.cmp]),
-                msg(concat([Cannot locate:],lf,cr,[C:\temp\ptsd\composition_containers\global\Global.cmp],lf,cr,[Make sure the *.CMP file is in the directory as stated above]))
+               if(fileexists([C:\Temp\ptsd\composition_containers\global\Global.cmp]),
+                execfile([C:\Temp\ptsd\composition_containers\global\Global.cmp]),
+                msg(concat([Cannot locate:],lf,cr,[C:\Temp\ptsd\composition_containers\global\Global.cmp],lf,cr,[Make sure the *.CMP file is in the directory as stated above]))
                )
               ),
               set(oncreation(c),concat(sbo,[nothing],sbc))
@@ -185,12 +185,12 @@ SetStatus(0);
 ExecLateInit;
 
 
-{Atom: Function Editor43}
+{Atom: Function Editor}
 
 sets;
 AtomByName([Function Editor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Function Editor'. Inheriting from BaseClass.]));
-CreateAtom(a, Up(s), [Function Editor43], 1, false);
+CreateAtom(a, Up(s), [Function Editor], 1, false);
 CreateAttributes(17);
 SetAttributeName(r(1), [getExitTime_Att], a);
 SetAttributeName(r(2), [indexPOI_Att], a);
@@ -199,7 +199,7 @@ SetAttributeName(r(4), [getHeight_Att], a);
 SetAttributeName(r(5), [connectSchedule_Att], a);
 SetAttributeName(r(6), [getAge_Att], a);
 SetAttributeName(r(7), [getAttractions_Att], a);
-SetAttributeName(r(8), [setEntryLabels2_Att], a);
+SetAttributeName(r(8), [setEntryLabels_Att], a);
 SetAttributeName(r(9), [setTrainCapacities_Att], a);
 SetAttributeName(r(10), [setNextAttractionSimple_Att], a);
 SetAttributeName(r(11), [search_Att], a);
@@ -413,7 +413,7 @@ SetAttribute(r(7), [getAttractions_Att], vbVariant, [4DS[Do(
     )
   )
 )]4DS], a, [public], [], false);
-SetAttribute(r(8), [setEntryLabels2_Att], vbVariant, [4DS[Do(
+SetAttribute(r(8), [setEntryLabels_Att], vbVariant, [4DS[Do(
   SetLabel([hasFastPass], fastPass, i),
   SetLabel([entryTime], Time, i),
   SetLabel([exitTime], getExitTime, i),
@@ -794,37 +794,6 @@ Do(
   
 ) { End of Do }]4DS], a, [public], [], false);
 SetAtomSettings([], 33023, 1192);
-DefineFunction([getAge], [Various], 0, 0, [4DS[Do(
-  EnterDebugger,  
-
-  var([ageParam], vbValue, age2),
-
-  If(ageParam = 25,
-    ageParam := DUniform(19,29)
-  ),
-
-  If(ageParam = 35,
-    ageParam := DUniform(30,39)
-  ),
-
-  If(ageParam = 45,
-    ageParam := DUniform(40,49)
-  ),
-
-  If(ageParam = 55,
-    ageParam := DUniform(50,59)
-  ),
-
-  If(ageParam = 65,
-    ageParam := DUniform(60,69)
-  ),
-
-  If(ageParam = 75,
-    ageParam := DUniform(70,79)
-  ),
-
-  Return(ageParam)
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
 DefineFunction([getAttractions], [Various], 0, 0, [4DS[Do(
   Var(
     [attractionsRef],
@@ -977,15 +946,6 @@ Do(
     Trace([Found no valid route to target ], Name(targetRef), [ (internal id: ], targetRef, [ id: ], target, [)])
   ),
   Return(channel)
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([setEntryLabels2], [Various], 0, 0, [4DS[Do(
-  SetLabel([hasFastPass], fastPass, i),
-  SetLabel([entryTime], Time, i),
-  SetLabel([exitTime], getExitTime, i),
-  SetLabel([age], getAge, i),
-  SetLabel([height], getHeight(Label([age], i)), i),
-  SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
-  getAttractions
 )]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
 DefineFunction([connectSchedule], [Various], 0, 0, [4DS[Do(
   Var([spawnerReferences], vbValue, VectorCreate(c, [spawnerReferencesVector], vbAtom)),
@@ -1378,6 +1338,46 @@ DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
       )))
     )))
 ]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
+DefineFunction([setEntryLabels], [Various], 0, 0, [4DS[Do(
+  SetLabel([hasFastPass], fastPass, i),
+  SetLabel([entryTime], Time, i),
+  SetLabel([exitTime], getExitTime, i),
+  SetLabel([age], getAge, i),
+  SetLabel([height], getHeight(Label([age], i)), i),
+  SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
+  getAttractions
+)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
+DefineFunction([getAge], [Various], 0, 0, [4DS[Do(
+  EnterDebugger,  
+
+  var([ageParam], vbValue, age2),
+
+  If(ageParam = 25,
+    ageParam := DUniform(19,29)
+  ),
+
+  If(ageParam = 35,
+    ageParam := DUniform(30,39)
+  ),
+
+  If(ageParam = 45,
+    ageParam := DUniform(40,49)
+  ),
+
+  If(ageParam = 55,
+    ageParam := DUniform(50,59)
+  ),
+
+  If(ageParam = 65,
+    ageParam := DUniform(60,69)
+  ),
+
+  If(ageParam = 75,
+    ageParam := DUniform(70,79)
+  ),
+
+  Return(ageParam)
+)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -1418,7 +1418,7 @@ CreateTableColumn(1, 64, [`Function`
 `connectSchedule`
 `getAge`
 `getAttractions`
-`setEntryLabels2`
+`setEntryLabels`
 `setTrainCapacities`
 `setNextAttractionSimple`
 `search`
@@ -1575,9 +1575,9 @@ CreateAtom(a, Up(s), [meanAttractionDownTime_s], 1, false);
 Set(OnInit, [4DS[Dim([refDist_meanAttractionDownTime_s], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [meanAttractionDownTime_s]);
 SetAtt([nrrecords], 3);
-SetAtt([randomnr], 71.3076310424601);
+SetAtt([randomnr], 28.771225123142);
 SetAtt([flag], 1);
-SetAtt([value], 21600);
+SetAtt([value], 1200);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
 SetTextAtt([oldname], [meanAttractionDownTime_sa]);
 SetAtt([textflag], 0);
@@ -2065,7 +2065,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+2
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0

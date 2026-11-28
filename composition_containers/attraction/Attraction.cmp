@@ -27,8 +27,8 @@ SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 1);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 18);
-SetAtt([yCenter2D], 5.5);
+SetAtt([xCenter2D], 22);
+SetAtt([yCenter2D], 22.5);
 SetAtt([xRadius2D], 11);
 SetAtt([yRadius2D], 3.5);
 SetAtt([xCenter3D], 11);
@@ -47,7 +47,7 @@ Set(DdbRec, [>atmname:C:\Temp\ptsd\composition_containers\attraction\Attraction.
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(1);
-SetLoc(7, 1, 0);
+SetLoc(11, 18, 0);
 SetSize(22, 9, 10);
 LockPosition(false);
 LockSize(false);
@@ -60,7 +60,7 @@ CreateTableColumn(1, 100, [`VariableName`
 `id`
 ]);
 CreateTableColumn(2, 150, [`Expression`
-400
+-1
 ]);
 Set(OnCreation, [4DS[
              do(
@@ -362,7 +362,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+1
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -401,7 +401,7 @@ SetExprAtt([speed], [1]);
 SetExprAtt([calculate], [4DS[ do(  setatt(12,+(att(5,c),if(>(att(8,c),0),-(time,att(8,c)),0)),c),  foratomlayerunder(c,   do(    setcs,    setloc(        -(*(xsize(c),/(*(att(3,c),-(-(time,entrytime(cs)),-(att(12,c),ddb([t-blck],cs)))),att(1,c))),xsize(cs)),    /(-(ysize(c),ysize(cs)),2),zsize(c),cs)    )  ) )]4DS]);
 SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [SetNextAttraction(i)]);
 SetAtt([blocked], 0);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([disp cont], 1);
@@ -755,11 +755,9 @@ ConnectLoadAtoms(1, 5, 1, 9, 0);
 ConnectLoadAtoms(0, 4, 1, 5, 0);
 ConnectLoadAtoms(1, 6, 0, 2, 0);
 ConnectLoadAtoms(1, 11, 1, 6, 0);
-ConnectLoadAtoms(1, 7, 1, 15, 0);
 ConnectLoadAtoms(2, 8, 2, 7, 0);
 ConnectLoadAtoms(1, 12, 1, 8, 0);
 ConnectLoadAtoms(1, 13, 2, 8, 0);
 ConnectLoadAtoms(2, 14, 1, 12, 0);
 ConnectLoadAtoms(1, 14, 1, 13, 0);
-ConnectLoadAtoms(1, 16, 1, 14, 0);
 ExecOnCreationOnLoad;

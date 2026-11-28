@@ -29,14 +29,14 @@ SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 0);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 96.1022500880063);
-SetAtt([yCenter2D], 78.7353877464775);
-SetAtt([xRadius2D], 39.1120328642429);
+SetAtt([xCenter2D], 51.0609363727272);
+SetAtt([yCenter2D], 91.5203432629351);
+SetAtt([xRadius2D], 39.081070136279);
 SetAtt([yRadius2D], 41.2426812837366);
-SetAtt([xCenter3D], 40.0299736447633);
+SetAtt([xCenter3D], 40.0609363727272);
 SetAtt([yCenter3D], 43.3623634062607);
 SetAtt([zCenter3D], 10.5);
-SetAtt([Radius3D], 57.6884200349123);
+SetAtt([Radius3D], 57.6674321809772);
 SetAtt([ShowName], 0);
 SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
@@ -49,7 +49,7 @@ Set(DdbRec, [>atmname:C:\Temp\ptsd\composition_containers\attraction\Black Mamba
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(1);
-SetLoc(56.072276443243, 35.2150444835424, 0);
+SetLoc(11, 48, 0);
 SetSize(10, 4, 10);
 LockPosition(false);
 LockSize(false);
@@ -88,8 +88,8 @@ SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 1);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 67.9902172237635);
-SetAtt([yCenter2D], 85.7007157057524);
+SetAtt([xCenter2D], 22.9798662364483);
+SetAtt([yCenter2D], 98.5063130408525);
 SetAtt([xRadius2D], 11);
 SetAtt([yRadius2D], 3.5);
 SetAtt([xCenter3D], 11);
@@ -108,7 +108,7 @@ Set(DdbRec, [>atmname:c:\temp\ptsd\composition_containers\attraction\attraction.
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(2);
-SetLoc(0.917940780520439, 45.9856712222099, 0);
+SetLoc(0.979866236448288, 46.0063130408525, 0);
 SetSize(22, 9, 10);
 LockPosition(false);
 LockSize(false);
@@ -463,7 +463,7 @@ SetExprAtt([speed], [1]);
 SetExprAtt([calculate], [4DS[ do(  setatt(12,+(att(5,c),if(>(att(8,c),0),-(time,att(8,c)),0)),c),  foratomlayerunder(c,   do(    setcs,    setloc(        -(*(xsize(c),/(*(att(3,c),-(-(time,entrytime(cs)),-(att(12,c),ddb([t-blck],cs)))),att(1,c))),xsize(cs)),    /(-(ysize(c),ysize(cs)),2),zsize(c),cs)    )  ) )]4DS]);
 SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [SetNextAttraction(i)]);
 SetAtt([blocked], 0);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([disp cont], 1);
