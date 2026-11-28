@@ -1,0 +1,61 @@
+﻿{10.5.0.3374}
+
+
+{Atom: Composition Container64}
+
+sets;
+AtomByName([Composition Container], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Composition Container'. Inheriting from BaseClass.]));
+CreateAtom(a, s, [Composition Container64], 1, false);
+SetAtt([openatscale], 17);
+SetAtt([displaycontents], 1);
+SetAtt([nrvariables], 0);
+SetAtt([CheckContentInView], 2);
+SetAtt([xCenter2D], 101.35385164246);
+SetAtt([yCenter2D], -22.1802098483313);
+SetAtt([xRadius2D], 48.942653592676);
+SetAtt([yRadius2D], 41.2426812837366);
+SetAtt([xCenter3D], 40.3538516424597);
+SetAtt([yCenter3D], 19.6618102949944);
+SetAtt([zCenter3D], 10.5);
+SetAtt([Radius3D], 64.757903240018);
+SetAtt([ShowName], 0);
+SetAtomSettings([], 8421504, 24626);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CompositionContainer.ico]));
+Set(DdbRec, [>atmname:C:\Temp\ptsd\composition_containers\attraction\Black Mamba.atm.>cmpname:C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp.]);
+SetChannels(1, 0);
+SetChannelRanges(1, 255, 0, 0);
+SetLoadAtomID(1);
+SetLoc(61, -42, 0);
+SetSize(10, 4, 10);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(1, 2);
+CreateTableColumn(0, 64, [``
+1
+]);
+CreateTableColumn(1, 64, [`VariableName`
+]);
+CreateTableColumn(2, 64, [`Expression`
+]);
+Set(OnCreation, [4DS[
+             do(
+              if(
+               not(comparetext(name(c),[])),
+               if(fileexists([C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp]),
+                execfile([C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp]),
+                msg(concat([Cannot locate:],lf,cr,[C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp],lf,cr,[Make sure the *.CMP file is in the directory as stated above]))
+               )
+              ),
+              set(oncreation(c),concat(sbo,[nothing],sbc))
+             )
+            ]4DS]);
+SetStatus(0);
+ExecLateInit;
+ExecOnCreationOnLoad;

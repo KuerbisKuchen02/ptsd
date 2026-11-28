@@ -1,0 +1,4102 @@
+﻿{10.5.0.3374}
+
+
+{Load required atoms}
+
+StoreActiveAtom;
+LoadAtomFromFile([Availability Control], pDir([Atoms\AVAILABILITY\Availability Control.atm]));
+LoadAtomFromFile([Mtbf Mttr Availability], pDir([Atoms\AVAILABILITY\Mtbf Mttr Availability.atm]));
+LoadAtomFromFile([Container], pDir([Atoms\BASIC MODELING\Container.atm]));
+LoadAtomFromFile([Queue], pDir([Atoms\BASIC MODELING\Queue.atm]));
+LoadAtomFromFile([Source], pDir([Atoms\BASIC MODELING\Source.atm]));
+LoadAtomFromFile([Assembler], pDir([Atoms\PROCESSES\Assembler.atm]));
+LoadAtomFromFile([Unpack], pDir([Atoms\PROCESSES\Unpack.atm]));
+LoadAtomFromFile([Composition Container], pDir([Atoms\TOOLS\Composition Container.atm]));
+LoadAtomFromFile([Accumulating Conveyor], pDir([Atoms\TRANSPORT\CONVEYORS\ACCUMULATING\Accumulating Conveyor.atm]));
+LoadAtomFromFile([Left Curved Accumulating Conveyor], pDir([Atoms\TRANSPORT\CONVEYORS\ACCUMULATING\Left Curved Accumulating Conveyor.atm]));
+LoadAtomFromFile([Right Curved Accumulating Conveyor], pDir([Atoms\TRANSPORT\CONVEYORS\ACCUMULATING\Right Curved Accumulating Conveyor.atm]));
+LoadAtomFromFile([Fast Non Accumulating Conveyor], pDir([Atoms\TRANSPORT\CONVEYORS\NONACCUMULATING\Fast Non Accumulating Conveyor.atm]));
+RestoreActiveAtom;
+
+
+{Atom: Composition Container64}
+
+sets;
+AtomByName([Composition Container], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Composition Container'. Inheriting from BaseClass.]));
+CreateAtom(a, s, [Composition Container64], 1, false);
+SetAtt([openatscale], 17);
+SetAtt([displaycontents], 1);
+SetAtt([nrvariables], 0);
+SetAtt([CheckContentInView], 2);
+SetAtt([xCenter2D], 101.35385164246);
+SetAtt([yCenter2D], -22.1802098483313);
+SetAtt([xRadius2D], 48.942653592676);
+SetAtt([yRadius2D], 41.2426812837366);
+SetAtt([xCenter3D], 40.3538516424597);
+SetAtt([yCenter3D], 19.6618102949944);
+SetAtt([zCenter3D], 10.5);
+SetAtt([Radius3D], 64.757903240018);
+SetAtt([ShowName], 0);
+SetAtomSettings([], 8421504, 24626);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CompositionContainer.ico]));
+Set(DdbRec, [>atmname:C:\Temp\ptsd\composition_containers\attraction\Black Mamba.atm.>cmpname:C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp.]);
+SetChannels(1, 0);
+SetChannelRanges(1, 255, 0, 0);
+SetLoadAtomID(1);
+SetLoc(61, -42, 0);
+SetSize(10, 4, 10);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(1, 2);
+CreateTableColumn(0, 64, [``
+1
+]);
+CreateTableColumn(1, 64, [`VariableName`
+]);
+CreateTableColumn(2, 64, [`Expression`
+]);
+Set(OnCreation, [4DS[
+             do(
+              if(
+               not(comparetext(name(c),[])),
+               if(fileexists([C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp]),
+                execfile([C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp]),
+                msg(concat([Cannot locate:],lf,cr,[C:\Temp\ptsd\composition_containers\attraction\Black Mamba.cmp],lf,cr,[Make sure the *.CMP file is in the directory as stated above]))
+               )
+              ),
+              set(oncreation(c),concat(sbo,[nothing],sbc))
+             )
+            ]4DS]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: Attraction300}
+
+sets;
+AtomByName([Composition Container], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Composition Container'. Inheriting from BaseClass.]));
+CreateAtom(a, s, [Attraction300], 1, false);
+SetAtt([openatscale], 17);
+SetAtt([displaycontents], 1);
+SetAtt([nrvariables], 1);
+SetAtt([CheckContentInView], 2);
+SetAtt([xCenter2D], 63.4111980497837);
+SetAtt([yCenter2D], -29.9228911320679);
+SetAtt([xRadius2D], 11);
+SetAtt([yRadius2D], 5.5);
+SetAtt([xCenter3D], 11);
+SetAtt([yCenter3D], 2.5);
+SetAtt([zCenter3D], 1);
+SetAtt([Radius3D], 12.3389626792531);
+SetAtt([ShowName], 0);
+SetAtomSettings([], 8421504, 25650);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CompositionContainer.ico]));
+Set(DdbRec, [>atmname:c:\temp\ptsd\composition_containers\attraction\attraction.atm.>cmpname:c:\temp\ptsd\composition_containers\attraction\attraction.cmp.]);
+SetChannels(1, 0);
+SetChannelRanges(1, 255, 0, 0);
+SetLoadAtomID(2);
+SetLoc(-8.58880195021629, 9.57710886793211, 0);
+SetSize(22, 9, 10);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(1, 2);
+CreateTableColumn(0, 25, [``
+1
+]);
+CreateTableColumn(1, 100, [`VariableName`
+`id`
+]);
+CreateTableColumn(2, 150, [`Expression`
+300
+]);
+Set(OnCreation, [4DS[
+             do(
+              if(
+               not(comparetext(name(c),[])),
+               if(fileexists([C:\Temp\ptsd\composition_containers\attraction\Attraction.cmp]),
+                execfile([C:\Temp\ptsd\composition_containers\attraction\Attraction.cmp]),
+                msg(concat([Cannot locate:],lf,cr,[C:\Temp\ptsd\composition_containers\attraction\Attraction.cmp],lf,cr,[Make sure the *.CMP file is in the directory as stated above]))
+               )
+              ),
+              set(oncreation(c),concat(sbo,[nothing],sbc))
+             )
+            ]4DS]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: EntryStation}
+
+sets;
+AtomByName([Assembler], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Assembler'. Inheriting from BaseClass.]));
+CreateAtom(a, s, [EntryStation], 1, false);
+SetExprAtt([cycletime], [4DS[lognormal(TableFindValue(Model, TableFindString(Up(c), [id], 1, 2), 0, 3),10)]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([exittrigger], [0]);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([curcolref], 1);
+SetExprAtt([4Dscript], [1]);
+SetAtt([finishquant], 33);
+SetAtt([showcontents], 1);
+SetAtt([pack], 1);
+SetExprAtt([In2Trigger], [0]);
+SetAtt([columns], 1);
+SetAtt([3DIcon], 2);
+SetAtt([CutOffMode], 1);
+SetExprAtt([CutOffTime], [120]);
+SetAtt([CutOff], 0);
+SetAtomSettings([], 255, 1200);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([assembler.wrl]), [assembler.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Assembler.ico]));
+SetChannels(2, 1);
+SetChannelRanges(2, 255, 1, 255);
+SetLoadAtomID(3);
+SetChannelRequestCount(1, 0, true, false, 5, 0, [container/order/main product], []);
+SetChannelRequestCount(2, 0, false, true, 0, 0, [], []);
+SetLoc(7, 3, 0);
+SetSize(5, 5, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(2, 20);
+CreateTableColumn(0, 64, [``
+`Input ch1`
+`Input ch2`
+]);
+CreateTableColumn(1, 64, [`Product 1`
+1
+32
+]);
+CreateTableColumn(2, 64, [2
+1
+2
+]);
+CreateTableColumn(3, 64, [3
+1
+3
+]);
+CreateTableColumn(4, 64, [4
+1
+4
+]);
+CreateTableColumn(5, 64, [5
+1
+5
+]);
+CreateTableColumn(6, 64, [6
+1
+6
+]);
+CreateTableColumn(7, 64, [7
+1
+7
+]);
+CreateTableColumn(8, 64, [8
+1
+8
+]);
+CreateTableColumn(9, 64, [9
+1
+9
+]);
+CreateTableColumn(10, 64, [10
+1
+10
+]);
+CreateTableColumn(11, 64, [11
+1
+11
+]);
+CreateTableColumn(12, 64, [12
+1
+12
+]);
+CreateTableColumn(13, 64, [13
+1
+13
+]);
+CreateTableColumn(14, 64, [14
+1
+14
+]);
+CreateTableColumn(15, 64, [15
+1
+15
+]);
+CreateTableColumn(16, 64, [16
+1
+16
+]);
+CreateTableColumn(17, 64, [17
+1
+17
+]);
+CreateTableColumn(18, 64, [18
+1
+18
+]);
+CreateTableColumn(19, 64, [19
+1
+19
+]);
+CreateTableColumn(20, 64, [20
+1
+20
+]);
+SetStatus(1);
+ExecLateInit;
+
+
+{Atom: ExitStation}
+
+sets;
+AtomByName([Unpack], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Unpack'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [ExitStation], 1, false);
+SetExprAtt([nr unpack products], [content(first(c))]);
+SetExprAtt([cycletime], [0]);
+SetAtt([curunpack], 0);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([exittrigger], [0]);
+SetExprAtt([exitpackagetrigger], [0]);
+SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
+SetAtt([3DIcon], 2);
+SetAtt([UnpackOrder], 1);
+SetAtomSettings([], 4194432, 1200);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\server.bmp]), [server]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([disassembler.wrl]), [disassembler.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Unpack.ico]));
+SetChannels(1, 2);
+SetChannelRanges(1, 255, 2, 2);
+SetLoadAtomID(4);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [Contents], []);
+SetChannelRequestCount(2, 0, true, false, 0, 0, [], []);
+SetLoc(17, 3, 0);
+SetSize(4, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(21);
+ExecLateInit;
+
+
+{Atom: Train}
+
+sets;
+AtomByName([Container], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Container'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Train], 1, false);
+SetAtt([AutoReSize], 0);
+SetExprAtt([sx], [1.1]);
+SetExprAtt([sy], [1.1]);
+SetExprAtt([sz], [1]);
+SetAtt([ContainerType], 4);
+SetAtt([UseBoxVisible], 1);
+SetAtomSettings([], 6080220, 1170);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\Pallet.bmp]), [Pallet.bmp]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([pallet-wood.wrl]), [pallet-wood.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+AddModel3D(
+	RegisterModel3D(Model3DDir([pallet-plastic.wrl]), [pallet-plastic.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+AddModel3D(
+	RegisterModel3D(Model3DDir([crate.wrl]), [crate.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Container.ico]));
+Set(DdbRec, [>drawxsize:16.>drawysize:2.>centerpoint:3.2.]);
+SetLoadAtomID(5);
+SetLoc(3, -3, 0);
+SetSize(16, 2, 0.15);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: TrainGenerator}
+
+sets;
+AtomByName([Source], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Source'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [TrainGenerator], 1, false);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetExprAtt([CycleTime], [1]);
+SetExprAtt([CreationTrigger], [{.0|10. Do Nothing.}0]);
+SetExprAtt([ExitTrigger], [0]);
+SetExprAtt([FirstProduct], [0]);
+SetExprAtt([MaxProducts], [4DS[{.~1|~TableFindValue(Model, TableFindString(Up(c), [id], 1, 2), 0, 5)~.}TableFindValue(Model, TableFindString(Up(c), [id], 1, 2), 0, 5)]4DS]);
+SetAtt([Icon3D], 4);
+SetAtomSettings([], 7168771, 176);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\source.bmp]), [source]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([source.wrl]), [source.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+AddModel3D(
+	RegisterModel3D(Model3DDir([source_Resized.wrl]), [Source_Resized.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Source.ico]));
+SetChannels(1, 1);
+SetChannelRanges(1, 1, 1, 255);
+SetLoadAtomID(6);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(7, 1, 0);
+SetSize(5, 2, 2);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(2);
+ExecLateInit;
+
+
+{Atom: AttractionStatus}
+
+sets;
+AtomByName([Availability Control], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Availability Control'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [AttractionStatus], 1, false);
+SetAtt([Available], 1);
+SetAtt([cntlinput], 1);
+SetAtt([cntloutput], 1);
+SetAtt([cntlevents], 1);
+SetAtt([cntlspeedcontainer], 1);
+SetAtt([cntlspeedcontents], 0);
+SetAtt([cntlrotationcont], 1);
+SetAtt([NrDown], 0);
+SetExprAtt([TriggerOnDown], [0]);
+SetExprAtt([TriggerOnUp], [0]);
+SetAtt([3DIcon], 4);
+SetAtomSettings([], 32768, 1200);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([controller.wrl]), [controller.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+AddModel3D(
+	RegisterModel3D(Model3DDir([controller1.wrl]), [controller1.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+AddModel3D(
+	RegisterModel3D(Model3DDir([controller2.wrl]), [controller2.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AvailabilityControl.ico]));
+Set(DdbRec, [>t-atomtype:t028.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(7);
+SetChannelRequestCount(1, 0, true, true, 0, 0, [], []);
+SetLoc(17, 5, 0);
+SetSize(5, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(1, 8);
+CreateTableColumn(0, 64, [``
+1
+]);
+CreateTableColumn(1, 64, [`Oldstatus`
+0
+]);
+CreateTableColumn(2, 64, [`Downtime`
+0
+]);
+CreateTableColumn(3, 64, [`Down`
+0
+]);
+CreateTableColumn(4, 64, [`xs`
+0
+]);
+CreateTableColumn(5, 64, [`ys`
+0
+]);
+CreateTableColumn(6, 64, [`zs`
+0
+]);
+CreateTableColumn(7, 64, [`rot`
+0
+]);
+CreateTableColumn(8, 64, [`color`
+255
+]);
+SetStatus(11);
+ExecLateInit;
+
+
+{Atom: Exit}
+
+sets;
+AtomByName([Fast Non Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Fast Non Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Exit], 1, false);
+SetAtt([length], 1);
+SetAtt([capacity], 10000);
+SetExprAtt([speed], [1]);
+SetExprAtt([calculate], [4DS[ do(  setatt(12,+(att(5,c),if(>(att(8,c),0),-(time,att(8,c)),0)),c),  foratomlayerunder(c,   do(    setcs,    setloc(        -(*(xsize(c),/(*(att(3,c),-(-(time,entrytime(cs)),-(att(12,c),ddb([t-blck],cs)))),att(1,c))),xsize(cs)),    /(-(ysize(c),ysize(cs)),2),zsize(c),cs)    )  ) )]4DS]);
+SetAtt([totblocked], 0);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([blocked], 0);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([disp cont], 1);
+SetAtt([curcap], 10000);
+SetAtt([tmp], 0);
+SetAtt([inputopen], 0);
+SetAtt([Use_Physical], 1);
+SetAtt([IsConveyor], 14);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 10012804, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\FastNonConveyor.ico]));
+Set(DdbRec, [>updatetoed10:1.]);
+SetChannels(2, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(8);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetChannelRequestCount(2, 0, true, true, 0, 0, [], []);
+SetLoc(21, 3, 0);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: AttractionEntry}
+
+sets;
+AtomByName([Fast Non Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Fast Non Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [AttractionEntry], 1, false);
+SetAtt([length], 1);
+SetAtt([capacity], 10000);
+SetExprAtt([speed], [1]);
+SetExprAtt([calculate], [4DS[ do(  setatt(12,+(att(5,c),if(>(att(8,c),0),-(time,att(8,c)),0)),c),  foratomlayerunder(c,   do(    setcs,    setloc(        -(*(xsize(c),/(*(att(3,c),-(-(time,entrytime(cs)),-(att(12,c),ddb([t-blck],cs)))),att(1,c))),xsize(cs)),    /(-(ysize(c),ysize(cs)),2),zsize(c),cs)    )  ) )]4DS]);
+SetAtt([totblocked], 0);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([blocked], 0);
+SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], Model)), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], Model)), 1, 2)]4DS]);
+SetAtt([disp cont], 1);
+SetAtt([curcap], 10000);
+SetAtt([tmp], 0);
+SetAtt([inputopen], 0);
+SetAtt([Use_Physical], 1);
+SetAtt([IsConveyor], 14);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 10012804, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\FastNonConveyor.ico]));
+Set(DdbRec, [>updatetoed10:1.]);
+SetChannels(2, 2);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(9);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetChannelRequestCount(2, 0, true, false, 0, 0, [], []);
+SetLoc(6, 3, 0);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: EmptyTrains}
+
+sets;
+AtomByName([Queue], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Queue'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [EmptyTrains], 1, false);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([Capacity], 10);
+SetExprAtt([EntryTrigger], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetExprAtt([QueueDiscipline], [{.content(c)|Fifo (First In First Out).}content(c)]);
+SetAtt([DrawLoc], 1);
+SetExprAtt([InStrategy], [{.openallic(c)|Any inputchannel.}openallic(c)]);
+SetAtt([3DIcon], 2);
+SetAtt([ShowContents], 1);
+SetAtt([FittingContentCount], 0);
+SetAtt([NameLength3D], 11);
+SetAtomSettings([], 12615680, 4272);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Queue.ico]));
+Set(DdbRec, [>updateversion:10.5.]);
+SetChannels(2, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(10);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetChannelRequestCount(2, 0, true, true, 0, 0, [], []);
+SetLoc(12, 1, 0);
+SetSize(5, 2, 0);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: AttractionFailureMtbfMttr}
+
+sets;
+AtomByName([Mtbf Mttr Availability], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Mtbf Mttr Availability'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [AttractionFailureMtbfMttr], 1, false);
+SetExprAtt([mtbf], [4DS[do(
+  var([failureRate], 
+    vbValue, 
+    1 - TableFindValue(Model, TableFindString(Up(c), [id], 1, 2), 0, 6)
+  ),
+  negexp(hr(3)*(1-failureRate)/failureRate)
+)]4DS]);
+SetExprAtt([mttr], [negexp(meanAttractionDownTime_s)]);
+SetExprAtt([firstdown], [4DS[do(
+  var([failureRate], 
+    vbValue, 
+    1 - TableFindValue(Model, TableFindString(Up(c), [id], 1, 2), 0, 6)
+  ),
+  negexp(hr(3)*(1-failureRate)/failureRate)
+)]4DS]);
+SetAtt([3DIcon], 5);
+SetAtomSettings([], 32768, 1200);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([controller.wrl]), [controller.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+AddModel3D(
+	RegisterModel3D(Model3DDir([controller1.wrl]), [controller1.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+AddModel3D(
+	RegisterModel3D(Model3DDir([controller2.wrl]), [controller2.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\MtbfMtbrAvailability.ico]));
+Set(DdbRec, [>t-atomoutconnect:t028.>t-available:1.]);
+SetChannels(0, 1);
+SetChannelRanges(0, 0, 1, 255);
+SetLoadAtomID(11);
+SetChannelRequestCount(1, 0, true, true, 0, 0, [], []);
+SetLoc(17, 7, 0);
+SetSize(5, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(10);
+ExecLateInit;
+
+
+{Atom: FastTrack}
+
+sets;
+AtomByName([Queue], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Queue'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [FastTrack], 1, false);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([Capacity], 10);
+SetExprAtt([EntryTrigger], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetExprAtt([QueueDiscipline], [{.content(c)|Fifo (First In First Out).}content(c)]);
+SetAtt([DrawLoc], 1);
+SetExprAtt([InStrategy], [{.openallic(c)|Any inputchannel.}openallic(c)]);
+SetAtt([3DIcon], 2);
+SetAtt([ShowContents], 1);
+SetAtt([FittingContentCount], 0);
+SetAtt([NameLength3D], 9);
+SetAtomSettings([], 12615680, 4272);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Queue.ico]));
+Set(DdbRec, [>updateversion:10.5.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(12);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(1, 2, 0);
+SetSize(5, 2, 0);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: NormalQueue}
+
+sets;
+AtomByName([Queue], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Queue'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [NormalQueue], 1, false);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([Capacity], 10);
+SetExprAtt([EntryTrigger], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetExprAtt([QueueDiscipline], [{.content(c)|Fifo (First In First Out).}content(c)]);
+SetAtt([DrawLoc], 1);
+SetExprAtt([InStrategy], [{.openallic(c)|Any inputchannel.}openallic(c)]);
+SetAtt([3DIcon], 2);
+SetAtt([ShowContents], 1);
+SetAtt([FittingContentCount], 0);
+SetAtt([NameLength3D], 11);
+SetAtomSettings([], 12615680, 4272);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Queue.ico]));
+Set(DdbRec, [>updateversion:10.5.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(13);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(1, 4, 0);
+SetSize(5, 2, 0);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: QueueEntry}
+
+sets;
+AtomByName([Fast Non Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Fast Non Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [QueueEntry], 1, false);
+SetAtt([length], 1);
+SetAtt([capacity], 10000);
+SetExprAtt([speed], [1]);
+SetExprAtt([calculate], [4DS[ do(  setatt(12,+(att(5,c),if(>(att(8,c),0),-(time,att(8,c)),0)),c),  foratomlayerunder(c,   do(    setcs,    setloc(        -(*(xsize(c),/(*(att(3,c),-(-(time,entrytime(cs)),-(att(12,c),ddb([t-blck],cs)))),att(1,c))),xsize(cs)),    /(-(ysize(c),ysize(cs)),2),zsize(c),cs)    )  ) )]4DS]);
+SetAtt([totblocked], 0);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([blocked], 0);
+SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetAtt([disp cont], 1);
+SetAtt([curcap], 10000);
+SetAtt([tmp], 0);
+SetAtt([inputopen], 0);
+SetAtt([Use_Physical], 1);
+SetAtt([IsConveyor], 14);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 10012804, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\FastNonConveyor.ico]));
+Set(DdbRec, [>updatetoed10:1.]);
+SetChannels(1, 2);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(14);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetChannelRequestCount(2, 0, true, false, 0, 0, [], []);
+SetLoc(0, 3, 0);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+Up;
+
+
+{Atom: Accumulating Conveyor3}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor3], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], 37.851648071345);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 50);
+SetAtt([Display_Factor], 0.928476690885259);
+SetAtt([Leg_Supports], 17);
+SetExprAtt([Elevation], [20]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(15);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(20.4111980497837, -21.4228911320679, 0);
+SetSize(50, 1, 1);
+Set(RotationAs, 10);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor4}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor4], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -2.54637595292629);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 10);
+SetAtt([Display_Factor], 0.743294146247166);
+SetAtt([Leg_Supports], 4);
+SetExprAtt([Elevation], [-9]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(16);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(72.5387805048377, -4.54734977846968, 15);
+SetSize(10, 1, 1);
+Set(RotationAs, 130);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor6}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor6], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -4.39559259919199);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 11.604407400808);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [5]);
+SetAtt([startangle], 10);
+SetAtt([angle], 120);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 11.4591559026165);
+SetExprAtt([elevation], [-5]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:11.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(17);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(68.7920634578917, -7.78978571062909, 20);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor6}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor6], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], 9);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 25);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 9);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(18);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(14.4111980497837, 38.5771088679321, 0);
+SetSize(25, 1, 1);
+Set(RotationAs, 270);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor7}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor7], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -7.27335374);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 8.72664626);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [5]);
+SetAtt([startangle], 270);
+SetAtt([angle], 100);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 11.4591559026165);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:9.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(19);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(19.4111980497837, -16.4228911320679, 0);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Accumulating Conveyor4}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Accumulating Conveyor4], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 4);
+SetAtt([Display_Factor], 0.8);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [3]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(20);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(61.9284680504347, 9.62586286338052, 6);
+SetSize(4, 1, 1);
+Set(RotationAs, 120);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Accumulating Conveyor4}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Accumulating Conveyor4], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 4);
+SetAtt([Display_Factor], 0.8);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [3]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(21);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(56.4720838535577, 11.0824515135027, 11);
+SetSize(4, 1, 1);
+Set(RotationAs, 300);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor10}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor10], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -8.146018366);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 7.853981634);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [30]);
+SetAtt([startangle], 310);
+SetAtt([angle], -15);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 1.90985931710274);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:8.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(22);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(88.2965052351357, 21.8654958796687, 6);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor11}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor11], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -9.40618338102932);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 6.59381661897068);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [2]);
+SetAtt([startangle], 120);
+SetAtt([angle], 180);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 28.6478897565412);
+SetExprAtt([elevation], [2]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:7.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(23);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(58.2185869645327, 12.0905598052777, 9);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Accumulating Conveyor4}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Accumulating Conveyor4], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 4);
+SetAtt([Display_Factor], 0.8);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [-3]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(24);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(58.4819432785737, 7.60955508006741, 14);
+SetSize(4, 1, 1);
+Set(RotationAs, 300);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor13}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor13], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -9.40618338102932);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 6.59381661897068);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [2]);
+SetAtt([startangle], 120);
+SetAtt([angle], -180);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 28.6478897565412);
+SetExprAtt([elevation], [-2]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:7.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(25);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(59.6142934858797, 3.62397704506292, 11);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Accumulating Conveyor4 (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 4);
+SetAtt([Display_Factor], 0.8);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [-3]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(26);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(58.7375387046487, 3.1386497137137, 9);
+SetSize(4, 1, 1);
+Set(RotationAs, 120);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Accumulating Conveyor4 (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 5);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(27);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(56.7288266923277, 6.58591301413252, 6);
+SetSize(5, 1, 1);
+Set(RotationAs, 120);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -2.5);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 13.5);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 5);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(28);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(50.5033003147697, 22.3294261735864, 11);
+SetSize(13.5, 1, 1);
+Set(RotationAs, 120);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], 10.2488094968134);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 25);
+SetAtt([Display_Factor], 0.952424147199324);
+SetAtt([Leg_Supports], 9);
+SetExprAtt([Elevation], [-8]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(29);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(43.7534688357267, 33.9986031716689, 11);
+SetSize(25, 1, 1);
+Set(RotationAs, 120);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -13.1715728752538);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 2);
+SetAtt([Display_Factor], 0.707106781186548);
+SetAtt([Leg_Supports], 1);
+SetExprAtt([Elevation], [2]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(30);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(53.1289483904837, 13.9091506511904, 6);
+SetSize(2, 1, 1);
+Set(RotationAs, 100);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor19}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor19], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], 2.40970454296567);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 18.4097045429657);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [5]);
+SetAtt([startangle], 160);
+SetAtt([angle], 190);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 11.4591559026165);
+SetExprAtt([elevation], [8]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:17.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(31);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(22.3571859188377, 56.080987655092, 3);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], 9.70992026436488);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 25);
+SetAtt([Display_Factor], 0.972387301980518);
+SetAtt([Leg_Supports], 9);
+SetExprAtt([Elevation], [-6]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(32);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(21.5310386326164, 51.125223881565, 11);
+SetSize(25, 1, 1);
+Set(RotationAs, -10);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -14);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 2);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 1);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(33);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(25.9804480299352, 60.0624714354053, 3);
+SetSize(2, 1, 1);
+Set(RotationAs, 160);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 5);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(34);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(46.1256413199007, 46.7750266687944, 5);
+SetSize(5, 1, 1);
+Set(RotationAs, -10);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor23}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor23], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -3.62007529520243);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 12.3799247047976);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [7]);
+SetAtt([startangle], 170);
+SetAtt([angle], -100);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 8.18511135901176);
+SetExprAtt([elevation], [2]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:13.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(35);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(50.0140269640837, 39.9904477843083, 5);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -12.8377223398316);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 3);
+SetAtt([Display_Factor], 0.948683298050514);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [1]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(36);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(55.6574175823477, 37.8664787178859, 7);
+SetSize(3, 1, 1);
+Set(RotationAs, 250);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor25}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor25], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -8.7378524411721);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 7.2621475588279);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [8]);
+SetAtt([startangle], 250);
+SetAtt([angle], 50);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 7.16197243913529);
+SetExprAtt([elevation], [2]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:7.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(37);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(62.1173025313767, 32.2748490967788, 8);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor26}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor26], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], 0.155494421403514);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 15);
+SetAtt([Display_Factor], 0.928476690885259);
+SetAtt([Leg_Supports], 6);
+SetExprAtt([Elevation], [-6]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(38);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(55.1639711633327, 28.298828296829, 10);
+SetSize(15, 1, 1);
+Set(RotationAs, 300);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor27}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor27], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -0.510066126580842);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 15.4899338734192);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [7]);
+SetAtt([startangle], 120);
+SetAtt([angle], -120);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 8.18511135901176);
+SetExprAtt([elevation], [5]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:15.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(39);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(62.4793386831877, 3.63636603439231, 9);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor28}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor28], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -12);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 4);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(40);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(62.4210961163047, -2.40258418722078, 14);
+SetSize(4, 1, 1);
+Set(RotationAs, 180);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor29}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor29], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -1.60044102650581);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 14.3995589734942);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [30]);
+SetAtt([startangle], 0);
+SetAtt([angle], -25);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 1.90985931710274);
+SetExprAtt([elevation], [-6]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:14.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(41);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(58.4111980497837, 26.5771088679321, 14);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor30}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor30], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], 0.209260008675205);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 16.2092600086752);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [15]);
+SetAtt([startangle], 340);
+SetAtt([angle], -60);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 3.81971863420549);
+SetExprAtt([elevation], [-4]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:16.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(42);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(51.0849364101887, 13.3731953431852, 8);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor31}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor31], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], 0.378451859898494);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 16.3784518598985);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [7]);
+SetAtt([startangle], 180);
+SetAtt([angle], 130);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 8.18511135901176);
+SetExprAtt([elevation], [-4]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:16.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(43);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(25.4404563754797, 12.1033007525838, 9);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Right Curved Accumulating Conveyor31}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Right Curved Accumulating Conveyor31], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -1.16911504107863);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 14.8308849589214);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [10]);
+SetAtt([startangle], 100);
+SetAtt([angle], 80);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 5.72957795130823);
+SetExprAtt([elevation], [5]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:14.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(44);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(27.4550765752797, 9.07962784962732, 4);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor33}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor33], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -14);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 2);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 1);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(45);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(27.4601139128207, 19.1141636450775, 9);
+SetSize(2, 1, 1);
+Set(RotationAs, 180);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Right Curved Accumulating Conveyor31 (1)}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Right Curved Accumulating Conveyor31 (1)], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -5.10677866175815);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 10.8932213382419);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [20]);
+SetAtt([startangle], 310);
+SetAtt([angle], 30);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 2.86478897565412);
+SetExprAtt([elevation], [3]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:11.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(46);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(35.4052427597347, 20.4604305741377, 5);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Accumulating Conveyor33}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Accumulating Conveyor33], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -4.81966011250105);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 10);
+SetAtt([Display_Factor], 0.894427190999916);
+SetAtt([Leg_Supports], 4);
+SetExprAtt([Elevation], [-5]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(47);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(28.5196271315217, 1.67805772693831, 8);
+SetSize(10, 1, 1);
+Set(RotationAs, 340);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor36}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor36], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -0.292036732);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 15.707963268);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [5]);
+SetAtt([startangle], 70);
+SetAtt([angle], -180);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 11.4591559026165);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:16.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(48);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(35.2065219674257, -9.29480185499419, 3);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor37}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor37], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11.8768943743823);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 4);
+SetAtt([Display_Factor], 0.970142500145332);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [1]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(49);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(40.3699919823557, -6.91076954407619, 2);
+SetSize(4, 1, 1);
+Set(RotationAs, 250);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Left Curved Accumulating Conveyor36}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Left Curved Accumulating Conveyor36], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -8.0826123306226);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 7.9173876693774);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [5]);
+SetAtt([startangle], 160);
+SetAtt([angle], -90);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 11.4591559026165);
+SetExprAtt([elevation], [-1]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:8.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(50);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(36.5931904986497, -5.51889983518049, 3);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor39}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor39], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 5);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(51);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(38.4918318130077, 1.07885986613111, 9);
+SetSize(5, 1, 1);
+Set(RotationAs, 60);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor40}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor40], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -9.96546871903195);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 6.03453128096805);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [10]);
+SetAtt([startangle], 250);
+SetAtt([angle], -30);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 5.72957795130823);
+SetExprAtt([elevation], [3]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:6.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(52);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(39.8849959224467, -11.0900876368396, 3);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor41}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor41], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -8.4013957093299);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 7.5986042906701);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [20]);
+SetAtt([startangle], 40);
+SetAtt([angle], 20);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 2.86478897565412);
+SetExprAtt([elevation], [3]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:7.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(53);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(21.1612993627787, 11.0350143690593, 6);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor42}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor42], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -1.98760196714577);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 14.0123980328542);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [15]);
+SetAtt([startangle], 60);
+SetAtt([angle], 50);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 3.81971863420549);
+SetExprAtt([elevation], [-5]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:14.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(54);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(28.0179629009217, 12.9101236579008, 9);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor43}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor43], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 5);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(55);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(42.0497488677497, 18.1953182597645, 4);
+SetSize(5, 1, 1);
+Set(RotationAs, 120);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor44}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor44], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -3.4336293856);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 12.5663706144);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [12]);
+SetAtt([startangle], 300);
+SetAtt([angle], -60);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 4.77464829275686);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:13.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(56);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(48.9959858953957, 28.0973950554617, 4);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor45}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor45], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -0.165224661245198);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 15.8347753387548);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [5]);
+SetAtt([startangle], 210);
+SetAtt([angle], -180);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 11.4591559026165);
+SetExprAtt([elevation], [-2]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:16.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(57);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(46.2106161266567, 35.9754768987186, 3);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor46}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor46], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -13);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 3);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(58);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(39.3988959118727, 33.5467155580409, 4);
+SetSize(3, 1, 1);
+Set(RotationAs, 60);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor47}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor47], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -10.6693745412961);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 5.33062545870388);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [10]);
+SetAtt([startangle], 240);
+SetAtt([angle], -30);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 5.72957795130823);
+SetExprAtt([elevation], [-1]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:6.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(59);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(48.7226161956787, 31.6701162275858, 4);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor48}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor48], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -10.6693745412961);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 5.33062545870388);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [5]);
+SetAtt([startangle], 30);
+SetAtt([angle], -60);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 11.4591559026165);
+SetExprAtt([elevation], [-1]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:6.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(60);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(43.5965037681167, 34.4896729127504, 1);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor49}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor49], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -13);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 3);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(61);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(48.1882905885577, 32.5417192620225, 1);
+SetSize(3, 1, 1);
+Set(RotationAs, 210);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor50}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor50], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -9.018682992);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 6.981317008);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [10]);
+SetAtt([startangle], 120);
+SetAtt([angle], 40);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 5.72957795130823);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:7.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(62);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(22.5784459784627, 50.6481456444599, 3);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor51}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor51], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -12.509341496);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 3.490658504);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [10]);
+SetAtt([startangle], 300);
+SetAtt([angle], -20);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 5.72957795130823);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:4.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(63);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(61.9993597082797, 15.4788861018605, 6);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor52}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor52], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -8.4013957093299);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 7.5986042906701);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [20]);
+SetAtt([startangle], 100);
+SetAtt([angle], 20);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 2.86478897565412);
+SetExprAtt([elevation], [3]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:7.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(64);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(33.1152960211037, 12.4299051393755, 8);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Copy of Copy of Copy of Copy of Copy of Accumulating Conveyor4 (1) (1)], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 5);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(65);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(28.7888598088177, 45.5320928459987, 0);
+SetSize(5, 1, 1);
+Set(RotationAs, 170);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor54}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor54], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -2.037365984);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 13.962634016);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [8]);
+SetAtt([startangle], 170);
+SetAtt([angle], 100);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 7.16197243913529);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:14.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(66);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(22.43739265576, 38.5337354172952, 0);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Left Curved Accumulating Conveyor55}
+
+sets;
+AtomByName([Left Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Left Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Left Curved Accumulating Conveyor55], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -9.018682992);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 6.981317008);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 1);
+SetExprAtt([radius], [10]);
+SetAtt([startangle], 330);
+SetAtt([angle], -40);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do( setatt(17, 10,c), setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 5.72957795130823);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calclocations], [4DS[if( <>(content(c),0), do(  setatt(   3,   min(    att(7,c),    +(     -(att(7,c),att(10,c)),     *(      att(1,c),      -(time,att(5,c))     )    )   ),   c  ),  foratomlayerunder(   c,   do(    setcs,    if(     >(att(13,c),0),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),xsize(cs)),att(7,c))))),     set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))    ),    RotationAs(cs):= 180,    setloc((xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)) + ysize(cs),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),    setatt(3,-(att(3,c),productspacing(att([spacingrule], c),xsize(cs),att([spacing], c))),c)   )  ) ))]4DS]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 7);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\LeftCurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:7.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(67);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(46.1159501690417, 38.8211163231171, 0);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Right Curved Accumulating Conveyor56}
+
+sets;
+AtomByName([Right Curved Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Right Curved Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Right Curved Accumulating Conveyor56], 1, false);
+SetExprAtt([speed], [1]);
+SetExprAtt([traveltime], [/(att(7,c),att(1,c))]);
+SetAtt([tempmaxloc], -5.528024488);
+SetExprAtt([curloc], [min(att(3,c),*(att(1,c),-(time,entrytime(cs))))]);
+SetAtt([exittime], 0);
+SetAtt([curcontent], 0);
+SetAtt([length], 10.471975512);
+SetExprAtt([sendto], [{.~1|~1~.}1]);
+SetAtt([timeofentry], 0);
+SetAtt([exitlength], 16);
+SetExprAtt([radius], [10]);
+SetAtt([startangle], 110);
+SetAtt([angle], 60);
+SetExprAtt([endangle], [+(att(12,c),att(13,c))]);
+SetExprAtt([setanglestep], [do(setatt(17,10,c),setatt(20,*(*(att(11,c),att(17,c)),0.017444444),c))]);
+SetAtt([curangle], 0);
+SetAtt([anglestep], 5.72957795130823);
+SetExprAtt([elevation], [0]);
+SetAtt([3diconcode], 3);
+SetAtt([iconlength], 0);
+SetAtt([curzsize], 0);
+SetExprAtt([calc locations], [ if(  <>(content(c),0),  do(   setatt(    3,    min(     att(7,c),     +(      -(att(7,c),att(10,c)),      *(       att(1,c),       -(time,att(5,c))      )     )    )    ,c   ),   foratomlayerunder(    c,    do(     setcs,     if(      >(att(13,c),0),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(-(att(4,c),0),att(7,c))))),      set(rotationac(cs),+(att(12,c),*(att(13,c),/(att(4,c),att(7,c)))))     ),     setloc(-(xSize(cs)),-(-(/(ysize(c),2),/(ysize(cs),2)),att(11,c)),+(*(att(18,c),/(att(4,c),att(7,c))),zsize(c)),cs),     setatt(3,-(att(3,c),xsize(cs)),c)    )   )  ) )]);
+SetExprAtt([entrytrigger], [0]);
+SetExprAtt([spacing], [0]);
+SetExprAtt([lengthcalc], [SQRT( +(  SQR(*(*(0.01745329252,abs(ATT(13,C))),att(11,c))),  SQR(att(18,c)) ))]);
+SetExprAtt([exittrigger], [0]);
+SetAtt([spacingrule], 1);
+SetExprAtt([legspacing], [1]);
+SetAtt([IsConveyor], 6);
+SetAtomSettings([], 11249415, 1202);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+AddModel3D(
+	RegisterModel3D(Model3DDir([Industrial\Conveyors\SpiralPart1.wrl]), [SpiralPart1.wrl], 0, 0, 0, 1, 1, -1, -90, 90, 0), a);
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+AddTexture(
+	RegisterTexture(TexturesDir([conveyor_belt1.png]), [conveyor_belt1.png], 256, 256, 255, 255, 0, 0, 0, 0), a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\CurvedConveyor.ico]));
+Set(DdbRec, [>numberofsupports:11.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(68);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(27.0345745459199, 35.6938874986954, 0);
+SetSize(1, 1, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Accumulating Conveyor57}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Accumulating Conveyor57], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -12);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 4);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(69);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(37.6837816592307, 35.6349661001004, 0);
+SetSize(4, 1, 1);
+Set(RotationAs, 110);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Accumulating Conveyor26}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Accumulating Conveyor26], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -11);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 5);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(70);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(62.7030466720457, 15.2840020903386, 4);
+SetSize(5, 1, 1);
+Set(RotationAs, 300);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Copy of Accumulating Conveyor26}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Copy of Accumulating Conveyor26], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], -8.92893218813452);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 5);
+SetAtt([Display_Factor], 0.707106781186548);
+SetAtt([Leg_Supports], 2);
+SetExprAtt([Elevation], [5]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(71);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(65.2302074227477, 10.9403112218715, 4);
+SetSize(5, 1, 1);
+Set(RotationAs, 300);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+
+
+{Atom: Copy of Accumulating Conveyor6}
+
+sets;
+AtomByName([Accumulating Conveyor], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [Copy of Accumulating Conveyor6], 1, false);
+SetExprAtt([Speed], [1]);
+SetExprAtt([TravelTimeC], [Length / Speed]);
+SetAtt([TempMaxLoc], 14);
+SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
+SetAtt([ExitTime], 0);
+SetAtt([CurContent], 0);
+SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([SendTo], [{.~1|~1~.}1]);
+SetAtt([TimeOfEntry], 0);
+SetAtt([ExitLength], 16);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetExprAtt([EntryTrigger], [0]);
+SetAtt([Capacity], 10000);
+SetAtt([SpacingRule], 1);
+SetExprAtt([Spacing], [0]);
+SetExprAtt([ExitTrigger], [0]);
+SetAtt([Use_Physical], 1);
+SetAtt([Input_Length], 30);
+SetAtt([Display_Factor], 1);
+SetAtt([Leg_Supports], 11);
+SetExprAtt([Elevation], [0]);
+SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetAtt([IsConveyor], 5);
+SetAtt([Transparency], 0);
+SetAtomSettings([], 11249415, 1072);
+Set(Icon(a), 
+	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Set(DdbRec, [>legdist:3.]);
+SetChannels(1, 1);
+SetChannelRanges(1, 255, 1, 255);
+SetLoadAtomID(72);
+SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
+SetLoc(14.4111980497837, 13.5771088679321, 0);
+SetSize(30, 1, 1);
+Set(RotationAs, 270);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetStatus(13);
+ExecLateInit;
+Up;
+
+{Saved Model3D settings.}
+
+ConnectLoadAtoms(1, 3, 1, 72, 0);
+ConnectLoadAtoms(1, 10, 1, 3, 0);
+ConnectLoadAtoms(1, 9, 2, 3, 0);
+ConnectLoadAtoms(1, 4, 1, 8, 0);
+ConnectLoadAtoms(1, 18, 1, 4, 0);
+ConnectLoadAtoms(2, 4, 2, 10, 0);
+ConnectLoadAtoms(1, 6, 1, 10, 0);
+ConnectLoadAtoms(0, 5, 1, 6, 0);
+ConnectLoadAtoms(1, 7, 0, 3, 0);
+ConnectLoadAtoms(1, 11, 1, 7, 0);
+ConnectLoadAtoms(2, 9, 2, 8, 0);
+ConnectLoadAtoms(1, 12, 1, 9, 0);
+ConnectLoadAtoms(1, 13, 2, 9, 0);
+ConnectLoadAtoms(2, 14, 1, 12, 0);
+ConnectLoadAtoms(1, 14, 1, 13, 0);
+ConnectLoadAtoms(1, 15, 1, 17, 0);
+ConnectLoadAtoms(1, 19, 1, 15, 0);
+ConnectLoadAtoms(1, 16, 1, 22, 0);
+ConnectLoadAtoms(1, 17, 1, 16, 0);
+ConnectLoadAtoms(1, 66, 1, 18, 0);
+ConnectLoadAtoms(1, 72, 1, 19, 0);
+ConnectLoadAtoms(1, 20, 1, 23, 0);
+ConnectLoadAtoms(1, 22, 1, 20, 0);
+ConnectLoadAtoms(1, 21, 1, 24, 0);
+ConnectLoadAtoms(1, 23, 1, 21, 0);
+ConnectLoadAtoms(1, 24, 1, 25, 0);
+ConnectLoadAtoms(1, 25, 1, 26, 0);
+ConnectLoadAtoms(1, 26, 1, 27, 0);
+ConnectLoadAtoms(1, 27, 1, 63, 0);
+ConnectLoadAtoms(1, 28, 1, 29, 0);
+ConnectLoadAtoms(1, 64, 1, 28, 0);
+ConnectLoadAtoms(1, 29, 1, 62, 0);
+ConnectLoadAtoms(1, 30, 1, 64, 0);
+ConnectLoadAtoms(1, 63, 1, 30, 0);
+ConnectLoadAtoms(1, 31, 1, 32, 0);
+ConnectLoadAtoms(1, 33, 1, 31, 0);
+ConnectLoadAtoms(1, 32, 1, 34, 0);
+ConnectLoadAtoms(1, 62, 1, 33, 0);
+ConnectLoadAtoms(1, 34, 1, 35, 0);
+ConnectLoadAtoms(1, 35, 1, 36, 0);
+ConnectLoadAtoms(1, 36, 1, 37, 0);
+ConnectLoadAtoms(1, 37, 1, 38, 0);
+ConnectLoadAtoms(1, 38, 1, 70, 0);
+ConnectLoadAtoms(1, 39, 1, 40, 0);
+ConnectLoadAtoms(1, 71, 1, 39, 0);
+ConnectLoadAtoms(1, 40, 1, 41, 0);
+ConnectLoadAtoms(1, 41, 1, 42, 0);
+ConnectLoadAtoms(1, 42, 1, 44, 0);
+ConnectLoadAtoms(1, 43, 1, 46, 0);
+ConnectLoadAtoms(1, 45, 1, 43, 0);
+ConnectLoadAtoms(1, 44, 1, 45, 0);
+ConnectLoadAtoms(1, 46, 1, 47, 0);
+ConnectLoadAtoms(1, 47, 1, 50, 0);
+ConnectLoadAtoms(1, 48, 1, 52, 0);
+ConnectLoadAtoms(1, 49, 1, 48, 0);
+ConnectLoadAtoms(1, 50, 1, 49, 0);
+ConnectLoadAtoms(1, 51, 1, 54, 0);
+ConnectLoadAtoms(1, 53, 1, 51, 0);
+ConnectLoadAtoms(1, 52, 1, 53, 0);
+ConnectLoadAtoms(1, 54, 1, 55, 0);
+ConnectLoadAtoms(1, 55, 1, 56, 0);
+ConnectLoadAtoms(1, 56, 1, 58, 0);
+ConnectLoadAtoms(1, 57, 1, 61, 0);
+ConnectLoadAtoms(1, 59, 1, 57, 0);
+ConnectLoadAtoms(1, 58, 1, 59, 0);
+ConnectLoadAtoms(1, 60, 1, 67, 0);
+ConnectLoadAtoms(1, 61, 1, 60, 0);
+ConnectLoadAtoms(1, 65, 1, 66, 0);
+ConnectLoadAtoms(1, 68, 1, 65, 0);
+ConnectLoadAtoms(1, 67, 1, 69, 0);
+ConnectLoadAtoms(1, 69, 1, 68, 0);
+ConnectLoadAtoms(1, 70, 1, 71, 0);
+ExecOnCreationOnLoad;
