@@ -63,15 +63,15 @@ PreregisterFunction([checkConveyors], 0, 0);
 PreregisterFunction([initApple], 0, 0);
 PreregisterFunction([updateApple], 0, 0);
 PreregisterFunction([SetNextAttraction], 1, 1);
-PreregisterFunction([getCategory], 1, 1);
 PreregisterFunction([setEntryLabels], 0, 0);
 PreregisterFunction([getAge], 0, 0);
-PreregisterFunction([setNextAttractionSimple], 1, 1);
 PreregisterFunction([SetNextAttractionComplex], 1, 1);
 PreregisterFunction([indexPOI], 0, 0);
-PreregisterFunction([initalize], 0, 0);
 PreregisterFunction([dynamic_reports], 0, 0);
 PreregisterFunction([getExpectedWaitingTimeFromAttraction], 1, 1);
+PreregisterFunction([getCategory], 1, 1);
+PreregisterFunction([setNextAttractionSimple], 1, 1);
+PreregisterFunction([initalize], 0, 0);
 PreregisterFunction([meanAttractionDownTime_s], 0, 0);
 PreregisterFunction([fastPass], 0, 0);
 PreregisterFunction([age2], 0, 0);
@@ -54661,7 +54661,7 @@ SetAtt([yCenter3D], 5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 5.5);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -55002,7 +55002,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -55437,7 +55437,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -55626,7 +55626,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -55762,7 +55762,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 12.0623380818148);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -55813,7 +55813,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 0);
+SetAtt([CutOff], 1);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -56196,7 +56196,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -56521,7 +56521,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -56572,7 +56572,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 1);
+SetAtt([CutOff], 0);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -56841,7 +56841,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-22
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -56955,7 +56955,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -57144,7 +57144,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -57280,7 +57280,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -57600,7 +57600,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-22
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -58039,7 +58039,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -58359,7 +58359,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-2
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -58468,7 +58468,7 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Bolles Riesenrad], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Bolles Riesenrad], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 0);
+SetAtt([tmp], 0.181676501859329);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
@@ -58513,7 +58513,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -58798,7 +58798,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -58849,7 +58849,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 0);
+SetAtt([CutOff], 1);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -59118,7 +59118,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+1
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -59232,7 +59232,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -59421,7 +59421,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -59605,7 +59605,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -59849,7 +59849,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -60093,7 +60093,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -60337,7 +60337,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -60581,7 +60581,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -60825,7 +60825,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -61069,7 +61069,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -61432,6 +61432,40 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 29, [39;1
+403;3
+104;2
+101;3
+401;3
+12;3
+30;1
+202;1
+35;1
+20;3
+300;1
+23;3
+105;2
+103;3
+33;1
+501;1
+106;2
+203;3
+500;1
+36;2
+27;3
+32;1
+11;2
+201;3
+200;1
+400;3
+301;1
+402;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -61564,7 +61598,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E022a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 29.935922);
+SetAtt([TempMaxLoc], 28.935922);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -61618,7 +61652,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E022a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.0656648625394958);
+SetAtt([TempMaxLoc], 9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -61959,6 +61993,66 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 55, [403;4
+13;4
+101;4
+10;3
+609;2
+12;4
+16;2
+607;2
+20;4
+300;4
+23;4
+105;1
+15;2
+603;2
+103;4
+33;4
+24;4
+26;4
+500;4
+17;2
+606;2
+601;2
+600;2
+32;4
+102;4
+100;2
+37;4
+400;4
+612;2
+301;4
+402;4
+605;2
+104;1
+401;4
+18;4
+30;4
+202;4
+14;4
+608;2
+610;2
+106;1
+203;4
+604;2
+501;4
+36;1
+27;4
+602;2
+11;1
+19;4
+22;4
+25;4
+201;4
+200;4
+611;2
+34;4
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -62039,7 +62133,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E054a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 16);
+SetAtt([TempMaxLoc], 19);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -62062,7 +62156,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65393, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -62164,7 +62258,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -62195,7 +62289,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E013b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 24.861544);
+SetAtt([TempMaxLoc], 25.861544);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -62218,7 +62312,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -62344,7 +62438,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E057a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12);
+SetAtt([TempMaxLoc], 9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -62529,6 +62623,55 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 44, [605;3
+39;1
+403;1
+13;3
+101;3
+104;2
+10;3
+401;1
+12;3
+607;3
+38;1
+35;1
+20;1
+300;1
+23;1
+105;2
+103;3
+15;3
+603;3
+14;3
+610;3
+608;3
+106;2
+203;1
+604;3
+36;2
+17;3
+601;3
+27;1
+600;3
+11;3
+102;3
+25;3
+602;3
+606;3
+201;1
+100;3
+37;3
+200;1
+400;3
+612;3
+301;1
+402;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -62811,7 +62954,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E059a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.887075);
+SetAtt([TempMaxLoc], 12.887075);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -62913,7 +63056,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E012b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 36);
+SetAtt([TempMaxLoc], 32);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63050,6 +63193,60 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 49, [403;1
+13;1
+10;1
+609;4
+12;1
+16;4
+607;4
+20;1
+300;1
+23;1
+105;1
+15;4
+603;4
+103;1
+33;1
+26;1
+24;1
+500;1
+17;3
+606;4
+601;4
+600;4
+32;1
+102;1
+100;4
+37;1
+612;4
+400;1
+301;1
+402;1
+605;4
+104;1
+401;1
+30;1
+202;1
+610;4
+608;4
+501;1
+203;1
+604;4
+106;1
+36;1
+602;4
+11;1
+19;1
+201;1
+200;1
+611;4
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -63290,7 +63487,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E013a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.861544);
+SetAtt([TempMaxLoc], 13.3709321789226);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63344,7 +63541,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E013a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 24);
+SetAtt([TempMaxLoc], 29);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63859,7 +64056,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Emilies Chocoladen & Candy-Wer 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 10.850128);
+SetAtt([TempMaxLoc], 6.850128);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -64349,6 +64546,55 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 44, [605;2
+39;3
+403;2
+13;2
+101;2
+104;3
+401;2
+609;2
+18;2
+16;2
+607;2
+202;2
+105;3
+15;2
+603;2
+103;2
+24;2
+106;3
+610;2
+608;2
+26;2
+604;2
+500;2
+501;2
+36;3
+606;2
+601;2
+600;2
+17;2
+602;2
+102;2
+11;1
+22;2
+27;2
+25;2
+19;2
+14;2
+100;2
+37;2
+200;2
+400;2
+612;2
+611;2
+402;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -64428,7 +64674,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E045a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9);
+SetAtt([TempMaxLoc], 8.4433905525443);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -64529,7 +64775,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E048b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 4.00000000007577);
+SetAtt([TempMaxLoc], 6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -64826,7 +65072,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E054b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.2784972013799);
+SetAtt([TempMaxLoc], 6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65057,6 +65303,43 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 32, [39;2
+403;2
+104;3
+101;2
+401;2
+12;2
+30;2
+202;2
+20;2
+35;2
+300;2
+23;2
+105;3
+103;2
+33;2
+501;2
+106;3
+203;2
+500;2
+36;1
+27;2
+32;2
+11;3
+102;3
+201;2
+100;3
+200;2
+400;2
+612;3
+301;2
+402;2
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -65184,7 +65467,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E053b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12);
+SetAtt([TempMaxLoc], 11);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65447,7 +65730,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E046a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65549,7 +65832,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E045b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9);
+SetAtt([TempMaxLoc], 10);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65687,6 +65970,54 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 43, [605;2
+39;3
+403;3
+104;2
+101;3
+401;3
+609;2
+12;3
+30;3
+202;3
+607;2
+20;3
+300;3
+23;3
+105;1
+103;3
+603;2
+33;3
+501;3
+106;2
+610;2
+203;3
+604;2
+500;3
+608;2
+36;3
+606;2
+601;2
+27;3
+600;2
+602;2
+102;2
+11;2
+32;3
+201;3
+100;2
+200;3
+400;3
+612;2
+301;3
+611;2
+402;3
+34;3
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -66494,7 +66825,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path from Bolles Flugschule 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.687600999936356);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -66632,6 +66963,62 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 51, [39;1
+403;3
+13;3
+101;3
+609;3
+16;3
+607;3
+20;1
+300;1
+23;1
+105;1
+15;3
+603;3
+103;3
+33;1
+26;3
+500;1
+17;3
+606;3
+601;3
+600;3
+32;1
+102;3
+100;3
+37;3
+400;3
+612;3
+301;1
+402;3
+605;3
+104;3
+401;1
+18;3
+30;1
+202;1
+501;1
+610;3
+608;3
+203;1
+604;3
+106;3
+36;1
+27;3
+602;3
+11;3
+25;3
+22;3
+19;3
+201;1
+200;1
+611;3
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -66711,7 +67098,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E047b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20);
+SetAtt([TempMaxLoc], 19);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -67075,7 +67462,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E048a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8);
+SetAtt([TempMaxLoc], 9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -67415,6 +67802,59 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 48, [605;4
+39;2
+403;4
+13;4
+101;4
+104;1
+401;4
+609;4
+18;4
+16;4
+607;4
+202;4
+300;2
+105;2
+15;4
+603;4
+103;4
+24;4
+106;3
+610;4
+608;4
+26;4
+604;4
+203;2
+500;4
+36;2
+606;4
+601;4
+600;4
+17;4
+602;4
+102;4
+22;4
+27;4
+25;4
+11;4
+19;4
+201;2
+100;4
+37;4
+501;4
+200;2
+400;4
+612;4
+611;4
+301;2
+402;4
+14;4
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -67531,6 +67971,66 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 55, [403;1
+13;1
+101;3
+10;1
+609;3
+12;3
+607;3
+20;1
+35;1
+300;1
+23;1
+105;1
+103;2
+603;3
+24;1
+33;1
+26;1
+29;3
+500;1
+606;3
+601;3
+600;3
+32;1
+102;1
+37;1
+612;3
+400;1
+301;1
+21;1
+402;1
+605;3
+104;1
+401;1
+18;1
+30;1
+31;1
+202;1
+38;1
+14;1
+501;1
+610;3
+608;3
+203;1
+604;3
+106;1
+27;1
+602;3
+22;1
+11;1
+25;1
+201;1
+28;3
+200;1
+611;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -67730,7 +68230,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E049a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 22);
+SetAtt([TempMaxLoc], 21);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -67753,7 +68253,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 58367, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -67933,7 +68433,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E056b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 34.003378);
+SetAtt([TempMaxLoc], 33.003378);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -67956,7 +68456,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65393, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -68071,6 +68571,72 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 61, [403;3
+13;1
+101;2
+10;1
+609;2
+12;2
+16;1
+607;2
+20;3
+35;1
+300;1
+23;3
+105;1
+103;1
+603;2
+15;1
+33;3
+24;3
+26;1
+29;2
+500;3
+17;1
+606;2
+601;2
+600;2
+32;3
+102;1
+100;1
+37;1
+400;3
+612;2
+301;1
+21;3
+402;3
+605;2
+104;1
+401;3
+18;3
+30;3
+31;3
+202;3
+38;1
+14;1
+106;1
+610;2
+608;2
+501;3
+604;2
+203;3
+36;1
+27;3
+602;2
+11;1
+25;3
+19;3
+22;1
+201;1
+28;2
+200;3
+611;2
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -68293,7 +68859,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -68395,7 +68961,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -68474,7 +69040,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E064b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 33.183766);
+SetAtt([TempMaxLoc], 34.3468629998222);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -68497,7 +69063,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -68528,7 +69094,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E064b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -68582,7 +69148,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E064b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6);
+SetAtt([TempMaxLoc], 5.17336775718657);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -68719,6 +69285,69 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 58, [39;1
+403;4
+13;2
+101;3
+10;2
+12;3
+16;2
+607;3
+35;1
+20;4
+300;1
+23;4
+105;1
+103;3
+15;2
+33;4
+603;3
+24;4
+26;5
+500;4
+17;2
+606;3
+601;3
+32;4
+600;3
+102;2
+100;2
+37;5
+400;4
+612;3
+301;1
+402;4
+605;3
+104;2
+401;4
+18;4
+30;4
+202;4
+38;1
+14;1
+106;2
+610;3
+501;4
+203;5
+604;3
+608;3
+36;1
+27;5
+11;2
+602;3
+25;4
+19;4
+22;5
+201;5
+28;3
+200;1
+611;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -69102,7 +69731,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E058b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15.384776);
+SetAtt([TempMaxLoc], 16.384776);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -69125,7 +69754,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -69258,7 +69887,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E051a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 22);
+SetAtt([TempMaxLoc], 23);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -69462,7 +70091,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E073b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 33.345564);
+SetAtt([TempMaxLoc], 32.345564);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -69600,6 +70229,51 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 40, [605;2
+403;1
+13;1
+101;2
+104;1
+401;1
+609;2
+12;2
+30;1
+202;1
+607;2
+20;1
+300;1
+105;1
+103;3
+603;2
+24;1
+501;1
+610;2
+608;2
+106;1
+604;2
+500;1
+203;1
+606;2
+601;2
+600;2
+27;1
+602;2
+102;1
+201;1
+100;1
+28;2
+200;1
+612;2
+400;1
+301;1
+611;2
+402;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -69799,7 +70473,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E051b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19);
+SetAtt([TempMaxLoc], 14);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -69900,7 +70574,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E052a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19);
+SetAtt([TempMaxLoc], 23);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70104,7 +70778,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Wellenflug 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 29.0631294116266);
+SetAtt([TempMaxLoc], 13.3353583028293);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70242,6 +70916,66 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 55, [403;1
+13;1
+101;3
+10;1
+609;3
+12;2
+607;3
+20;1
+35;1
+300;1
+23;1
+105;1
+103;1
+603;3
+24;1
+33;1
+26;1
+29;3
+500;1
+606;3
+601;3
+600;3
+32;1
+102;1
+37;1
+612;3
+400;1
+301;1
+21;1
+402;1
+605;3
+104;1
+401;1
+18;1
+30;1
+31;1
+202;1
+38;1
+14;1
+501;1
+610;3
+608;3
+203;1
+604;3
+106;1
+27;1
+602;3
+22;1
+11;1
+25;1
+201;1
+28;3
+200;1
+611;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -70441,7 +71175,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E056a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 33.003378);
+SetAtt([TempMaxLoc], 31.003378);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70645,7 +71379,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E077b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20);
+SetAtt([TempMaxLoc], 21);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70668,7 +71402,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -70747,7 +71481,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Annie Himmelreich 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.026752);
+SetAtt([TempMaxLoc], 1.026752);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70885,6 +71619,64 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 53, [39;4
+403;4
+13;2
+101;4
+10;1
+12;4
+16;1
+607;1
+20;4
+300;4
+23;4
+105;1
+103;4
+603;1
+15;1
+33;4
+24;4
+26;4
+500;4
+17;1
+606;1
+601;1
+32;4
+600;1
+102;3
+100;1
+37;4
+400;4
+612;1
+301;4
+402;4
+605;1
+104;1
+401;4
+18;4
+30;4
+202;4
+14;4
+106;1
+501;4
+608;1
+203;4
+604;4
+610;1
+27;4
+11;1
+602;1
+19;4
+22;4
+25;4
+201;4
+200;4
+34;4
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -71085,7 +71877,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E057b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11);
+SetAtt([TempMaxLoc], 9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -71391,7 +72183,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E058a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 43);
+SetAtt([TempMaxLoc], 41);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -71547,7 +72339,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Waffelbaeckerei 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6);
+SetAtt([TempMaxLoc], 2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -71786,6 +72578,48 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 37, [605;3
+39;1
+13;3
+101;3
+104;3
+10;3
+12;3
+607;3
+38;1
+35;1
+300;1
+14;2
+103;3
+603;3
+15;3
+105;1
+610;3
+608;3
+203;1
+604;3
+36;1
+17;3
+601;3
+600;3
+606;3
+11;3
+102;3
+25;3
+602;3
+201;1
+100;3
+37;3
+200;1
+400;3
+612;3
+301;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -72345,7 +73179,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Restaurant unter den Linden 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 4.279993);
+SetAtt([TempMaxLoc], -0.720007);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72483,6 +73317,68 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 57, [403;1
+13;1
+101;2
+10;1
+609;3
+12;1
+16;3
+607;3
+20;1
+35;1
+300;1
+23;1
+105;1
+103;1
+603;3
+24;1
+33;1
+26;1
+29;3
+500;1
+606;3
+601;3
+600;3
+32;1
+102;1
+100;3
+37;1
+612;3
+400;1
+301;1
+21;1
+402;1
+605;3
+104;1
+401;1
+18;1
+30;1
+31;1
+202;1
+38;1
+14;1
+501;1
+610;3
+608;3
+203;1
+604;3
+106;1
+27;1
+602;3
+22;1
+11;1
+25;1
+201;1
+28;3
+200;1
+611;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -72682,7 +73578,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E077a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19);
+SetAtt([TempMaxLoc], 20);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72705,7 +73601,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -72783,7 +73679,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Maus au Chocolat 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.511898);
+SetAtt([TempMaxLoc], 8.511898);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72885,7 +73781,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E076b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27.161111);
+SetAtt([TempMaxLoc], 28.161111);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72962,7 +73858,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65507, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -73041,7 +73937,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Maus au Chocolat 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.1791970822234);
+SetAtt([TempMaxLoc], -0.450710000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -83140,7 +84036,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -83460,7 +84356,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+22
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -83569,7 +84465,7 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Crazy Bats], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Crazy Bats], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 0);
+SetAtt([tmp], 44.1692350587909);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
@@ -84844,7 +85740,7 @@ SetExprAtt([exittrigger], [0]);
 SetAtt([spacingrule], 1);
 SetExprAtt([legspacing], [1]);
 SetAtt([IsConveyor], 6);
-SetAtomSettings([], 65280, 1202);
+SetAtomSettings([], 255, 1202);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 AddModel3D(
@@ -90346,7 +91242,7 @@ SetExprAtt([exittrigger], [0]);
 SetAtt([spacingrule], 1);
 SetExprAtt([legspacing], [1]);
 SetAtt([IsConveyor], 7);
-SetAtomSettings([], 65280, 1202);
+SetAtomSettings([], 255, 1202);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 AddModel3D(
@@ -92604,7 +93500,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -93251,7 +94147,7 @@ SetExprAtt([exittrigger], [0]);
 SetAtt([spacingrule], 1);
 SetExprAtt([legspacing], [1]);
 SetAtt([IsConveyor], 7);
-SetAtomSettings([], 65280, 1202);
+SetAtomSettings([], 255, 1202);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 AddModel3D(
@@ -93764,7 +94660,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -94084,7 +94980,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+22
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -94193,12 +95089,12 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Winjas Force], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Winjas Force], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 40.851542143304);
+SetAtt([tmp], 13.4072848691139);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -94238,7 +95134,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -94465,7 +95361,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -94516,7 +95412,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 1);
+SetAtt([CutOff], 0);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -94785,7 +95681,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+1
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -94839,7 +95735,7 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [{.~1|~1~.}1]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 0);
+SetAtt([tmp], 2503.47351979974);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
@@ -95224,7 +96120,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -95275,7 +96171,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 0);
+SetAtt([CutOff], 1);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -95544,7 +96440,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+22
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -95983,7 +96879,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -96417,7 +97313,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -96742,7 +97638,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -96793,7 +97689,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 1);
+SetAtt([CutOff], 0);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -97176,7 +98072,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -97404,7 +98300,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -97501,7 +98397,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -98124,7 +99020,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -98260,7 +99156,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -98694,7 +99590,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -98734,7 +99630,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -99019,7 +99915,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -99339,7 +100235,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-2
+22
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -99448,12 +100344,12 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Die fröhliche Bienchenjagd], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Die fröhliche Bienchenjagd], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 0);
+SetAtt([tmp], 5.49922681560565);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -99493,7 +100389,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -99681,7 +100577,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -99778,7 +100674,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -99829,7 +100725,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 0);
+SetAtt([CutOff], 1);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -100098,7 +100994,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-22
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -100207,7 +101103,7 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Wözls Duck Washer], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Wözls Duck Washer], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 27.6204530299001);
+SetAtt([tmp], 52.8225816478734);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
@@ -100252,7 +101148,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -100401,7 +101297,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -100537,7 +101433,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -100857,7 +101753,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+22
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -101011,7 +101907,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -101296,7 +102192,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -101347,7 +102243,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 1);
+SetAtt([CutOff], 0);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -101725,12 +102621,12 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Wupis Wabi Wipper], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Wupis Wabi Wipper], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 0);
+SetAtt([tmp], 99.8689504875801);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -101958,7 +102854,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -102055,7 +102951,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -102106,7 +103002,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 1);
+SetAtt([CutOff], 0);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -102375,7 +103271,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+22
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -102484,12 +103380,12 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Bumper Klumpen], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Bumper Klumpen], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 13.9402815606518);
+SetAtt([tmp], 0);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -102717,7 +103613,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -102862,7 +103758,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -103106,7 +104002,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -103469,6 +104365,69 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 58, [403;3
+13;3
+101;3
+10;3
+609;1
+12;3
+16;3
+607;3
+20;3
+35;3
+300;3
+23;3
+105;3
+103;3
+603;1
+24;3
+15;3
+26;3
+33;3
+29;3
+500;3
+17;3
+606;3
+601;1
+600;1
+102;3
+100;3
+37;3
+400;3
+612;2
+301;3
+21;3
+402;3
+605;3
+104;3
+401;3
+18;3
+30;3
+31;3
+202;3
+38;3
+14;3
+608;3
+610;1
+501;3
+203;3
+604;3
+106;3
+36;3
+27;3
+602;2
+11;3
+22;3
+25;3
+201;3
+200;3
+611;1
+34;3
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -103571,7 +104530,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65450, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -103602,7 +104561,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E094b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23);
+SetAtt([TempMaxLoc], 25);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -103812,7 +104771,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E091b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5);
+SetAtt([TempMaxLoc], 4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -103968,7 +104927,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E001a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15);
+SetAtt([TempMaxLoc], 14.7246432135641);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -103991,7 +104950,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -104147,7 +105106,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -104177,7 +105136,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E089b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2);
+SetAtt([TempMaxLoc], 1);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -104367,6 +105326,55 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 44, [605;1
+403;1
+101;1
+104;1
+10;1
+401;1
+609;1
+30;1
+607;1
+202;1
+20;1
+38;1
+300;1
+23;1
+105;1
+103;1
+603;1
+15;1
+33;1
+608;1
+106;1
+610;1
+203;1
+604;1
+500;1
+501;1
+36;1
+606;1
+601;1
+600;1
+14;1
+11;1
+102;1
+602;1
+25;1
+201;1
+100;1
+200;1
+612;2
+400;1
+301;1
+611;1
+402;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -104525,7 +105533,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E090a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 39.6017661107156);
+SetAtt([TempMaxLoc], 36.547727);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -104579,7 +105587,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.9246623514344);
+SetAtt([TempMaxLoc], 23.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -104632,7 +105640,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 42.204581);
+SetAtt([TempMaxLoc], 43.204581);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -104686,7 +105694,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090a 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 24.5168433029378);
+SetAtt([TempMaxLoc], 26);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -104888,7 +105896,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Wakobato 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2.46321181252899);
+SetAtt([TempMaxLoc], 4.83346638431358);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105026,6 +106034,71 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 60, [403;2
+13;3
+101;2
+10;3
+609;1
+12;2
+16;3
+607;1
+20;2
+35;2
+300;2
+23;2
+105;3
+103;2
+603;1
+24;2
+15;3
+26;2
+33;2
+29;2
+500;2
+17;3
+606;4
+601;1
+600;1
+32;2
+102;3
+100;3
+37;2
+612;1
+400;2
+301;2
+21;2
+402;2
+605;1
+104;3
+401;2
+18;2
+30;2
+31;2
+202;2
+38;2
+14;2
+501;2
+610;1
+608;1
+203;2
+604;2
+106;3
+36;3
+27;2
+602;1
+11;3
+22;2
+25;2
+201;2
+28;2
+200;2
+611;1
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -105266,7 +106339,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E088a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.918839);
+SetAtt([TempMaxLoc], 11.918839);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105320,7 +106393,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E088a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27);
+SetAtt([TempMaxLoc], 41.6694169915504);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105374,7 +106447,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E088a 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105476,7 +106549,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E067a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.386437);
+SetAtt([TempMaxLoc], 9.386437);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105499,7 +106572,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -105530,7 +106603,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E067a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.899495);
+SetAtt([TempMaxLoc], 8.899495);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105553,7 +106626,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -105584,7 +106657,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E067a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.5);
+SetAtt([TempMaxLoc], 7.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105740,7 +106813,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.35952388646393);
+SetAtt([TempMaxLoc], 11.020815);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105763,7 +106836,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65393, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -105794,7 +106867,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 16);
+SetAtt([TempMaxLoc], 17);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105848,7 +106921,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062b 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.071068);
+SetAtt([TempMaxLoc], 4.071068);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105950,7 +107023,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Wolkes Luftpost 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.558574);
+SetAtt([TempMaxLoc], 18.9442908315055);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106052,7 +107125,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Wolkes Luftpost 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 32.227196);
+SetAtt([TempMaxLoc], 41.227196);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106202,7 +107275,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E001b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.0204905279627);
+SetAtt([TempMaxLoc], 13);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106256,7 +107329,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E001b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13);
+SetAtt([TempMaxLoc], 14);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106596,6 +107669,63 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 52, [403;3
+13;3
+101;3
+609;1
+12;3
+16;1
+607;1
+20;3
+35;3
+300;3
+23;3
+103;3
+603;1
+24;3
+33;3
+26;3
+29;1
+500;3
+606;1
+601;1
+600;1
+32;3
+102;3
+100;1
+37;3
+612;1
+400;3
+301;3
+21;3
+402;3
+605;1
+401;3
+18;3
+30;3
+31;3
+202;3
+38;3
+14;3
+501;3
+610;1
+608;1
+203;3
+604;1
+27;3
+602;1
+22;3
+25;3
+201;3
+28;2
+200;3
+611;1
+34;3
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -106755,7 +107885,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E068b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.271179);
+SetAtt([TempMaxLoc], 11.271179);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106778,7 +107908,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 58367, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -106982,7 +108112,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65393, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -107252,6 +108382,66 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 55, [403;4
+13;4
+101;4
+609;2
+12;4
+16;2
+607;2
+20;4
+35;4
+300;4
+23;4
+105;2
+103;4
+603;2
+24;4
+33;4
+26;4
+29;3
+500;4
+606;2
+601;2
+600;2
+32;4
+102;4
+100;2
+37;4
+612;2
+400;4
+301;4
+21;4
+402;4
+605;2
+104;2
+401;4
+18;4
+30;4
+31;4
+202;4
+38;4
+14;4
+501;4
+610;2
+608;2
+203;4
+604;1
+106;2
+27;4
+602;2
+22;4
+25;4
+201;4
+28;4
+200;4
+611;2
+34;4
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -107492,7 +108682,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Der lustigen Papagei 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.837995);
+SetAtt([TempMaxLoc], 21.837995);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -107594,7 +108784,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E067b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.5);
+SetAtt([TempMaxLoc], 7.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -107617,7 +108807,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 58367, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -107671,7 +108861,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65507, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -107702,7 +108892,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E067b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8.386437);
+SetAtt([TempMaxLoc], 10.386437);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -107929,7 +109119,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -108008,7 +109198,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Der lustigen Papagei 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 24.7267038344257);
+SetAtt([TempMaxLoc], 7.67883);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108247,6 +109437,69 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 58, [403;4
+13;4
+101;4
+10;4
+609;3
+12;4
+16;4
+607;1
+20;4
+35;4
+300;4
+23;4
+105;4
+103;4
+603;3
+24;4
+15;4
+26;4
+33;4
+29;4
+500;4
+17;4
+606;4
+601;3
+600;3
+102;4
+100;4
+37;4
+612;3
+400;4
+301;4
+21;4
+402;4
+605;2
+104;4
+401;4
+18;4
+30;4
+31;4
+202;4
+38;4
+14;4
+610;3
+501;4
+608;4
+203;4
+604;4
+106;4
+36;4
+27;4
+602;3
+11;4
+22;4
+25;4
+201;4
+200;4
+611;3
+34;4
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -108380,7 +109633,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E088b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 34.45791572928);
+SetAtt([TempMaxLoc], 55);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108433,7 +109686,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E088b 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.7170994664833);
+SetAtt([TempMaxLoc], 7.918839);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108535,7 +109788,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Die fröhliche Bienchenjagd 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.81239620132054);
+SetAtt([TempMaxLoc], 25);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108731,7 +109984,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E089a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8);
+SetAtt([TempMaxLoc], 6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108754,7 +110007,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65450, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -108785,7 +110038,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E089a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.82179782413598);
+SetAtt([TempMaxLoc], 2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108988,7 +110241,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Die fröhliche Bienchenjagd 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13);
+SetAtt([TempMaxLoc], 20);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109219,6 +110472,70 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 59, [403;2
+13;2
+101;2
+10;2
+609;3
+12;2
+16;2
+607;3
+20;2
+35;2
+300;2
+23;2
+105;2
+103;2
+603;3
+24;2
+15;2
+26;2
+33;2
+29;2
+500;2
+17;2
+606;2
+601;3
+600;3
+32;2
+102;2
+100;2
+37;2
+612;3
+400;2
+301;2
+21;2
+402;2
+605;3
+104;2
+401;2
+18;2
+30;2
+31;2
+202;2
+38;2
+14;2
+501;2
+608;1
+610;3
+203;2
+604;2
+106;2
+36;2
+27;2
+602;3
+11;2
+22;2
+25;2
+201;2
+200;2
+611;3
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -109346,7 +110663,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E092a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19);
+SetAtt([TempMaxLoc], 18);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109399,7 +110716,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E092a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13);
+SetAtt([TempMaxLoc], 11.5354511231404);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109741,6 +111058,58 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 47, [605;1
+403;1
+101;1
+104;1
+10;1
+401;1
+609;1
+30;1
+31;1
+202;1
+607;1
+20;1
+38;1
+300;1
+23;1
+105;1
+103;1
+603;1
+24;1
+15;1
+106;1
+610;1
+608;1
+203;1
+604;1
+500;1
+501;1
+33;1
+606;1
+601;1
+600;1
+36;1
+602;2
+102;1
+11;1
+14;1
+25;1
+27;1
+201;1
+100;1
+200;1
+400;1
+612;3
+301;1
+611;1
+402;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -109820,7 +111189,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E091a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13);
+SetAtt([TempMaxLoc], 17);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109873,7 +111242,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E091a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.48614639447926);
+SetAtt([TempMaxLoc], 5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109927,7 +111296,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E091a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5);
+SetAtt([TempMaxLoc], 1.42876053352101);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109981,7 +111350,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E091a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2.38471248683352);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110083,7 +111452,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Würmling Express 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.79994310461769);
+SetAtt([TempMaxLoc], 7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110185,7 +111554,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E090b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 28.5);
+SetAtt([TempMaxLoc], 23.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110239,7 +111608,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 49.204581);
+SetAtt([TempMaxLoc], 45.204581);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110293,7 +111662,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21);
+SetAtt([TempMaxLoc], 20);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110347,7 +111716,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090b 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 42.547727);
+SetAtt([TempMaxLoc], 40.547727);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110449,7 +111818,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Würmling Express 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110587,6 +111956,65 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 54, [403;3
+13;3
+101;3
+10;3
+609;5
+12;3
+16;3
+607;3
+20;3
+35;3
+300;3
+23;3
+105;3
+103;3
+603;1
+24;3
+15;3
+26;3
+500;3
+17;3
+606;3
+601;2
+600;6
+102;3
+100;3
+37;3
+612;3
+400;3
+301;3
+21;3
+402;3
+605;3
+104;3
+401;3
+18;3
+30;3
+31;3
+202;3
+38;3
+608;3
+610;3
+501;3
+203;3
+604;3
+106;3
+27;3
+602;3
+11;3
+22;3
+25;3
+201;3
+200;3
+611;4
+34;3
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -110872,7 +112300,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E093a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11);
+SetAtt([TempMaxLoc], 14);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -111057,6 +112485,67 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 56, [403;1
+13;1
+101;1
+10;1
+609;2
+12;1
+16;1
+607;1
+20;1
+35;1
+300;1
+23;1
+105;1
+103;1
+603;2
+24;1
+15;1
+26;1
+29;1
+500;1
+17;1
+606;1
+601;2
+600;2
+102;1
+100;1
+37;1
+612;1
+400;1
+301;1
+21;1
+402;1
+605;1
+104;1
+401;1
+18;1
+30;1
+31;1
+202;1
+38;1
+14;1
+608;1
+610;3
+501;1
+203;1
+604;1
+106;1
+27;1
+602;1
+11;1
+22;1
+25;1
+201;1
+200;1
+611;2
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -111332,7 +112821,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E094a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 22);
+SetAtt([TempMaxLoc], 21);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -111386,7 +112875,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E094a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.591790779369346);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -114472,7 +115961,7 @@ SetExprAtt([exittrigger], [0]);
 SetAtt([spacingrule], 1);
 SetExprAtt([legspacing], [1]);
 SetAtt([IsConveyor], 7);
-SetAtomSettings([], 65280, 1202);
+SetAtomSettings([], 255, 1202);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 AddModel3D(
@@ -123826,7 +125315,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -124260,7 +125749,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -124300,7 +125789,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -124390,7 +125879,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -124575,7 +126064,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -124819,7 +126308,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -125182,6 +126671,61 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 50, [403;1
+13;1
+101;4
+10;1
+609;4
+12;1
+16;4
+607;4
+20;1
+300;1
+23;1
+105;1
+15;3
+603;4
+103;1
+33;1
+24;1
+500;1
+17;1
+606;4
+601;4
+600;4
+32;1
+102;1
+100;5
+37;1
+612;4
+400;1
+301;1
+402;1
+605;4
+104;1
+401;1
+30;1
+202;1
+610;4
+608;4
+501;1
+203;1
+604;4
+106;1
+36;1
+602;4
+11;1
+19;1
+201;1
+28;4
+200;1
+611;4
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -125463,7 +127007,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E024b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 22);
+SetAtt([TempMaxLoc], 26);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -125929,7 +127473,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E061a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15.2973923166624);
+SetAtt([TempMaxLoc], 16.561553);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -126031,7 +127575,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to F.L.Y 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.807621);
+SetAtt([TempMaxLoc], 11.807621);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -126133,7 +127677,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Restaurant Uhrwerk 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.101773);
+SetAtt([TempMaxLoc], 14.101773);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -126235,7 +127779,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from F.L.Y 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.4879816970072);
+SetAtt([TempMaxLoc], 11.990516);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -126373,6 +127917,43 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 32, [605;2
+13;1
+104;1
+101;2
+10;1
+401;1
+609;2
+16;3
+607;2
+300;1
+105;1
+15;1
+603;2
+106;1
+610;2
+608;2
+203;1
+604;2
+36;1
+606;2
+601;2
+600;2
+17;1
+602;2
+102;1
+11;1
+100;1
+28;2
+612;2
+400;1
+611;2
+301;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -126572,7 +128153,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E061b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.561553);
+SetAtt([TempMaxLoc], 14.561553);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -126781,7 +128362,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15);
+SetAtt([TempMaxLoc], 15.8633111789159);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -126835,7 +128416,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.020815);
+SetAtt([TempMaxLoc], 7.020815);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -126889,7 +128470,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062a 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.825199782786541);
+SetAtt([TempMaxLoc], 1.094209);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -127093,7 +128674,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Zum Kohleschipper 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.188835);
+SetAtt([TempMaxLoc], 4.188835);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -133397,7 +134978,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -135770,7 +137351,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -136471,7 +138052,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -136850,7 +138431,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -136905,7 +138486,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -136945,7 +138526,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -137094,7 +138675,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -137230,7 +138811,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -137664,7 +139245,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -137989,7 +139570,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -138040,7 +139621,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 1);
+SetAtt([CutOff], 0);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -138423,7 +140004,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -138796,7 +140377,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -139040,7 +140621,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -139284,7 +140865,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -139528,7 +141109,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -139772,7 +141353,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -140016,7 +141597,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -140260,7 +141841,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -140623,6 +142204,46 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 35, [605;2
+13;2
+101;2
+10;2
+401;5
+16;2
+607;2
+300;1
+103;2
+603;2
+15;2
+24;5
+26;4
+608;2
+610;2
+203;1
+604;2
+17;2
+606;2
+601;2
+27;5
+600;2
+602;2
+22;3
+102;2
+11;2
+201;1
+100;2
+37;2
+28;2
+200;1
+400;5
+612;2
+301;1
+402;5
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -140958,7 +142579,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E034a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.730501);
+SetAtt([TempMaxLoc], 12.730501);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141060,7 +142681,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E072a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.83236779288583);
+SetAtt([TempMaxLoc], -0.696699);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141114,7 +142735,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E072a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.264706);
+SetAtt([TempMaxLoc], -0.735294);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141474,7 +143095,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E065a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.264706);
+SetAtt([TempMaxLoc], 20.264706);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141576,7 +143197,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Restaurante Cocorico 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 10.934165);
+SetAtt([TempMaxLoc], 9.934165);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141678,7 +143299,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from La Dulce 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.494839);
+SetAtt([TempMaxLoc], 5.494839);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141816,6 +143437,60 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 49, [39;2
+403;1
+13;4
+101;4
+10;4
+16;4
+607;4
+20;1
+300;2
+23;1
+105;2
+103;4
+603;4
+15;4
+24;4
+26;4
+500;1
+17;4
+606;4
+601;4
+600;4
+102;4
+100;4
+37;4
+400;4
+612;4
+301;2
+21;1
+402;1
+605;4
+104;2
+401;1
+202;1
+38;1
+608;4
+501;1
+106;2
+203;1
+604;4
+610;4
+36;2
+27;4
+602;4
+22;4
+11;4
+201;3
+28;4
+200;1
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -142212,7 +143887,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E005a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 16.1875);
+SetAtt([TempMaxLoc], 14.1875);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -142266,7 +143941,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E005a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.849242);
+SetAtt([TempMaxLoc], 1.849242);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -142422,7 +144097,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E002a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 4.071068);
+SetAtt([TempMaxLoc], 5.071068);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -142716,6 +144391,67 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 56, [39;1
+403;3
+13;1
+101;3
+10;1
+609;3
+12;3
+607;3
+35;1
+300;1
+23;3
+105;1
+103;1
+603;3
+15;1
+24;3
+26;1
+33;3
+500;3
+17;1
+606;3
+601;3
+600;3
+32;3
+102;1
+100;1
+37;1
+612;3
+400;3
+301;1
+402;3
+605;3
+104;1
+401;3
+30;4
+18;3
+31;3
+202;3
+38;1
+610;3
+501;3
+106;1
+203;3
+604;3
+608;3
+36;1
+27;3
+602;3
+11;1
+25;3
+22;1
+19;3
+201;1
+200;2
+611;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -142956,7 +144692,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E006a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 22.001202);
+SetAtt([TempMaxLoc], 21.001202);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -143160,7 +144896,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E016a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 36.607583);
+SetAtt([TempMaxLoc], 35.607583);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -143633,7 +145369,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Colorado Adventure 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.4574252036214);
+SetAtt([TempMaxLoc], 10.894096);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -143771,6 +145507,69 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 58, [39;1
+403;3
+13;2
+101;2
+10;2
+609;2
+12;2
+16;2
+607;2
+20;3
+300;2
+23;1
+105;2
+103;2
+603;2
+15;2
+24;2
+26;2
+29;2
+500;3
+17;2
+606;2
+601;2
+600;2
+32;1
+102;2
+100;2
+37;2
+400;3
+612;2
+301;2
+21;3
+402;3
+605;2
+104;2
+401;3
+18;3
+30;3
+31;3
+202;1
+38;1
+14;2
+501;1
+608;2
+106;2
+203;1
+604;2
+610;2
+36;2
+27;2
+602;2
+11;2
+19;3
+25;2
+201;2
+28;2
+200;1
+611;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -144125,7 +145924,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E010b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.0428147311181);
+SetAtt([TempMaxLoc], 5.504536);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144250,7 +146049,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -144365,6 +146164,49 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 38, [605;2
+39;2
+403;2
+13;2
+101;2
+104;2
+401;2
+16;2
+607;2
+38;2
+202;2
+300;2
+105;2
+103;2
+603;2
+608;2
+501;2
+610;2
+203;2
+604;2
+500;2
+36;2
+606;2
+601;2
+600;2
+602;2
+102;2
+11;2
+201;1
+100;2
+28;2
+200;2
+400;2
+612;2
+301;2
+21;2
+402;2
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -144919,6 +146761,68 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 57, [403;4
+13;3
+101;3
+10;3
+609;3
+12;3
+16;3
+607;3
+20;4
+300;1
+23;5
+105;3
+103;3
+603;3
+15;3
+33;5
+26;1
+24;2
+29;3
+500;4
+17;3
+606;3
+601;3
+600;3
+32;5
+102;3
+100;3
+37;1
+400;4
+612;3
+301;1
+21;4
+402;4
+605;3
+104;3
+401;4
+18;4
+30;4
+31;4
+202;5
+14;3
+106;3
+610;3
+608;3
+501;5
+604;3
+203;5
+36;3
+27;1
+602;3
+11;3
+19;4
+25;3
+201;1
+28;3
+200;5
+611;3
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -145200,7 +147104,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E066b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.50133);
+SetAtt([TempMaxLoc], 20.50133);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145404,7 +147308,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E063a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.755263);
+SetAtt([TempMaxLoc], 19.755263);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145506,7 +147410,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E010a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.504536);
+SetAtt([TempMaxLoc], 11.4292717350012);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145608,7 +147512,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E023a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27.256456);
+SetAtt([TempMaxLoc], 26.256456);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145848,6 +147752,43 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 32, [39;1
+403;2
+13;1
+104;1
+10;1
+401;2
+16;1
+202;2
+38;3
+20;2
+300;1
+23;2
+105;1
+103;1
+15;1
+106;1
+26;1
+501;2
+203;2
+500;2
+17;1
+22;1
+102;1
+11;1
+201;1
+100;1
+37;1
+200;3
+21;2
+301;1
+402;2
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -145927,7 +147868,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E003b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 45.565366);
+SetAtt([TempMaxLoc], 46.565366);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -146029,7 +147970,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E078a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20);
+SetAtt([TempMaxLoc], 21);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -146482,6 +148423,47 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 36, [605;2
+39;1
+101;2
+104;2
+609;2
+12;2
+16;2
+607;2
+202;1
+38;1
+23;1
+103;2
+603;2
+33;1
+15;2
+608;2
+610;2
+501;1
+203;1
+604;2
+106;2
+24;2
+606;2
+601;2
+600;2
+27;2
+602;2
+32;1
+102;2
+25;2
+11;2
+100;2
+200;1
+612;2
+400;3
+611;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -146885,7 +148867,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E018a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.875);
+SetAtt([TempMaxLoc], 11.875);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -146939,7 +148921,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E018a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27.875);
+SetAtt([TempMaxLoc], 26.875);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147077,6 +149059,59 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 48, [605;3
+39;4
+403;4
+101;3
+104;3
+401;4
+609;3
+12;3
+18;4
+16;3
+607;3
+202;4
+20;4
+38;4
+23;2
+105;1
+103;3
+603;3
+33;4
+15;3
+608;3
+610;3
+501;4
+203;1
+604;3
+500;4
+106;3
+26;1
+606;3
+601;3
+600;3
+27;3
+602;3
+32;4
+102;3
+25;3
+24;3
+11;3
+201;1
+100;3
+37;1
+200;4
+612;3
+400;3
+611;3
+301;1
+402;4
+21;4
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -147544,7 +149579,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -147623,7 +149658,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E019b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.00142);
+SetAtt([TempMaxLoc], 19.00142);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147863,6 +149898,63 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 52, [403;3
+13;2
+101;2
+10;2
+609;2
+12;2
+16;2
+607;2
+20;3
+23;3
+105;2
+103;2
+603;2
+15;2
+33;3
+24;3
+29;2
+500;3
+17;2
+606;2
+601;2
+600;2
+32;3
+102;2
+100;2
+400;3
+612;2
+21;3
+402;3
+605;2
+104;2
+401;3
+18;3
+30;3
+31;3
+202;3
+14;2
+106;2
+501;3
+610;2
+608;2
+604;2
+203;3
+36;2
+27;3
+602;2
+11;2
+25;1
+19;3
+28;2
+200;3
+611;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -148164,7 +150256,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E064a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7);
+SetAtt([TempMaxLoc], 6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -148241,7 +150333,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65393, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -148272,7 +150364,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E064a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 36.183766);
+SetAtt([TempMaxLoc], 34.183766);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -148295,7 +150387,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -148374,7 +150466,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E063b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.9548239997977);
+SetAtt([TempMaxLoc], 20.755263);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -148476,7 +150568,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Churros Mexico 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8.040576);
+SetAtt([TempMaxLoc], 7.040576);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -148614,6 +150706,24 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 13, [203;3
+403;3
+27;2
+600;3
+401;3
+201;1
+37;1
+400;3
+300;1
+301;1
+402;3
+24;3
+26;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -148813,7 +150923,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E065b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.264706);
+SetAtt([TempMaxLoc], 18.264706);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -148867,7 +150977,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E065b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.636057);
+SetAtt([TempMaxLoc], 2.636057);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -149071,7 +151181,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E066a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.50133);
+SetAtt([TempMaxLoc], 18.50133);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -149310,6 +151420,44 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 33, [605;2
+13;2
+101;2
+10;2
+401;1
+16;2
+607;2
+300;2
+103;2
+603;2
+15;2
+610;2
+608;2
+26;1
+203;1
+604;2
+17;2
+606;2
+601;2
+600;2
+27;1
+602;2
+22;1
+102;2
+11;2
+201;1
+100;2
+37;3
+28;2
+200;1
+612;2
+400;1
+611;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -149664,7 +151812,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E073a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 32.345564);
+SetAtt([TempMaxLoc], -0.654435999999997);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -149868,7 +152016,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Bar del Sol 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.699235);
+SetAtt([TempMaxLoc], 13.699235);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -150006,6 +152154,60 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 49, [39;1
+403;3
+13;1
+101;3
+10;1
+12;3
+16;1
+607;3
+20;3
+300;1
+23;3
+105;1
+103;1
+603;3
+15;1
+33;3
+26;1
+500;3
+17;1
+606;3
+601;3
+600;3
+32;3
+102;1
+100;1
+37;1
+612;3
+400;3
+301;1
+21;3
+402;3
+605;3
+104;1
+401;3
+18;3
+202;3
+38;1
+501;3
+610;3
+608;3
+203;2
+106;1
+604;3
+602;3
+11;1
+25;3
+201;1
+200;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -150234,7 +152436,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E079a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 30);
+SetAtt([TempMaxLoc], 25);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -150336,7 +152538,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Chiapas - DIE Wasserbahn 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -150359,7 +152561,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 58367, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -152909,7 +155111,7 @@ SetExprAtt([exittrigger], [0]);
 SetAtt([spacingrule], 1);
 SetExprAtt([legspacing], [1]);
 SetAtt([IsConveyor], 6);
-SetAtomSettings([], 65280, 1202);
+SetAtomSettings([], 255, 1202);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 AddModel3D(
@@ -155432,7 +157634,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -155867,7 +158069,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -156134,7 +158336,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -156185,7 +158387,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 0);
+SetAtt([CutOff], 1);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -156454,7 +158656,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-22
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -156568,7 +158770,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -156608,7 +158810,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -156757,7 +158959,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -156796,7 +158998,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -156941,7 +159143,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -157185,7 +159387,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -157429,7 +159631,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -157673,7 +159875,7 @@ SetAtt([yCenter3D], 3.50000001862645);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -157917,7 +160119,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -158280,6 +160482,50 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 39, [605;2
+39;1
+403;3
+13;2
+104;1
+101;2
+10;2
+401;3
+30;3
+18;3
+31;3
+202;3
+38;3
+35;4
+300;1
+105;1
+103;2
+15;2
+33;3
+501;3
+106;1
+203;2
+500;3
+36;1
+17;2
+601;2
+32;3
+600;2
+11;2
+102;2
+19;3
+602;2
+201;2
+100;2
+200;3
+612;2
+301;1
+402;3
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -158516,7 +160762,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E021b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158672,7 +160918,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E075b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17);
+SetAtt([TempMaxLoc], 18);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158810,6 +161056,23 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 12, [605;1
+201;1
+39;2
+403;1
+36;3
+104;3
+300;3
+301;3
+105;3
+600;1
+106;3
+501;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -159465,6 +161728,61 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 50, [39;1
+403;1
+13;3
+101;3
+10;3
+12;3
+607;3
+35;1
+300;2
+103;3
+15;3
+603;3
+24;3
+26;3
+33;1
+500;1
+17;3
+606;3
+601;3
+600;3
+32;1
+102;3
+100;3
+37;3
+400;3
+612;3
+301;2
+402;1
+605;3
+401;1
+30;1
+18;1
+31;1
+202;1
+38;1
+14;3
+501;1
+610;3
+608;3
+203;3
+604;3
+27;3
+11;3
+602;3
+25;3
+19;1
+22;3
+201;3
+200;1
+34;4
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -159545,7 +161863,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E021a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 25.073478);
+SetAtt([TempMaxLoc], 27.073478);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159651,7 +161969,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E021a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.830202137515056);
+SetAtt([TempMaxLoc], 0);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159962,7 +162280,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E022b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27);
+SetAtt([TempMaxLoc], 28);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -160219,7 +162537,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E009a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 4.24959600047364);
+SetAtt([TempMaxLoc], 16);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -160403,6 +162721,63 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 52, [39;2
+403;1
+13;1
+101;1
+12;1
+607;1
+35;1
+300;4
+105;3
+103;1
+15;1
+603;1
+24;1
+26;1
+33;1
+500;1
+17;1
+606;1
+601;1
+600;1
+32;1
+102;1
+100;1
+37;1
+400;1
+612;1
+301;5
+402;1
+605;1
+104;3
+401;1
+30;1
+18;1
+31;1
+202;1
+14;1
+106;3
+610;1
+501;1
+203;1
+608;1
+604;1
+36;3
+27;1
+602;1
+11;3
+25;1
+19;1
+22;1
+201;1
+200;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -160520,6 +162895,50 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 39, [39;2
+403;4
+13;2
+104;2
+101;2
+10;2
+401;4
+30;4
+18;4
+31;4
+202;4
+38;1
+35;2
+300;2
+105;2
+103;2
+15;2
+33;4
+106;2
+501;4
+26;3
+500;4
+36;2
+17;2
+601;2
+32;4
+11;2
+102;2
+22;3
+19;4
+201;3
+100;2
+37;3
+200;4
+612;2
+400;4
+301;2
+402;4
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -160741,7 +163160,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E074a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 25);
+SetAtt([TempMaxLoc], 26);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -160795,7 +163214,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E074a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 42.065171);
+SetAtt([TempMaxLoc], 44.065171);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -161455,6 +163874,58 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 47, [605;2
+39;1
+403;3
+13;2
+101;2
+104;2
+10;2
+401;3
+12;2
+607;2
+38;1
+35;1
+20;3
+300;1
+23;3
+105;2
+103;2
+15;2
+603;2
+24;3
+608;2
+610;2
+26;3
+203;3
+106;2
+604;2
+14;2
+17;2
+606;2
+601;2
+27;3
+600;2
+11;2
+102;2
+25;2
+602;2
+22;3
+36;2
+201;3
+100;2
+37;2
+200;1
+400;3
+612;2
+301;1
+402;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -161574,7 +164045,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E009b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17);
+SetAtt([TempMaxLoc], 15.2480328830669);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -161676,7 +164147,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E012a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 36);
+SetAtt([TempMaxLoc], 35);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -161886,7 +164357,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E005b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.825813);
+SetAtt([TempMaxLoc], 22.825813);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -162024,6 +164495,45 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 34, [39;2
+403;3
+13;2
+104;2
+101;2
+10;2
+401;3
+30;3
+18;3
+31;3
+202;3
+38;3
+35;2
+300;2
+105;2
+103;2
+15;2
+33;3
+501;3
+106;2
+500;3
+36;2
+17;2
+601;2
+32;3
+11;2
+102;2
+19;3
+100;2
+200;3
+612;2
+301;2
+402;3
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -162347,7 +164857,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E074b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 38.065171);
+SetAtt([TempMaxLoc], 44.065171);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -162401,7 +164911,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E074b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27);
+SetAtt([TempMaxLoc], 26.7890010496362);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -174360,7 +176870,7 @@ SetExprAtt([exittrigger], [0]);
 SetAtt([spacingrule], 1);
 SetExprAtt([legspacing], [1]);
 SetAtt([IsConveyor], 7);
-SetAtomSettings([], 65280, 1202);
+SetAtomSettings([], 255, 1202);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 AddModel3D(
@@ -176154,7 +178664,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -176588,7 +179098,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -176628,7 +179138,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -178224,7 +180734,7 @@ SetExprAtt([exittrigger], [0]);
 SetAtt([spacingrule], 1);
 SetExprAtt([legspacing], [1]);
 SetAtt([IsConveyor], 6);
-SetAtomSettings([], 65280, 1202);
+SetAtomSettings([], 255, 1202);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 AddModel3D(
@@ -178988,7 +181498,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -179039,7 +181549,7 @@ SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
 SetExprAtt([CutOffTime], [120]);
-SetAtt([CutOff], 1);
+SetAtt([CutOff], 0);
 SetAtomSettings([], 255, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\machines\mach1001.bmp]), [mach1001]));
@@ -179308,7 +181818,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-22
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -179417,12 +181927,12 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Raik], model))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], AtomByName([Attraction Raik], model))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 55.6878425199247);
+SetAtt([tmp], 0);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -179737,7 +182247,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -179981,7 +182491,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -180225,7 +182735,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -180469,7 +182979,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -180832,6 +183342,60 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 49, [403;3
+13;3
+101;3
+10;3
+609;3
+12;3
+607;3
+35;2
+20;2
+300;2
+105;2
+103;3
+603;3
+15;3
+33;4
+24;3
+29;3
+500;4
+606;3
+601;3
+600;3
+102;3
+100;3
+400;3
+612;3
+301;2
+21;3
+402;3
+605;3
+104;3
+401;1
+30;4
+18;3
+31;4
+202;2
+38;2
+501;4
+610;3
+608;3
+203;2
+604;3
+106;3
+27;3
+602;3
+11;3
+19;3
+201;2
+28;3
+200;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -181330,7 +183894,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E007b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 39.343749);
+SetAtt([TempMaxLoc], 40.343749);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -181726,6 +184290,67 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 56, [39;2
+403;4
+13;2
+101;2
+10;2
+609;2
+12;2
+16;2
+607;2
+20;2
+35;2
+300;2
+23;2
+105;2
+103;2
+603;2
+15;2
+24;2
+29;2
+500;1
+17;2
+606;2
+601;2
+600;2
+102;2
+100;2
+37;2
+400;2
+612;2
+301;2
+21;2
+402;4
+605;2
+104;2
+401;1
+18;3
+30;1
+31;1
+202;2
+38;2
+14;2
+608;2
+106;2
+610;2
+203;2
+604;2
+27;2
+602;2
+11;2
+19;2
+25;2
+201;2
+28;2
+200;2
+611;2
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -181966,7 +184591,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E007a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 40.343749);
+SetAtt([TempMaxLoc], 38.234524413641);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -182068,7 +184693,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E027a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 22.172495);
+SetAtt([TempMaxLoc], -0.827504999999999);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -182091,7 +184716,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -182295,7 +184920,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -182326,7 +184951,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.192341);
+SetAtt([TempMaxLoc], 19.192341);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -182380,7 +185005,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 29.003906);
+SetAtt([TempMaxLoc], 30.003906);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -182620,6 +185245,35 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 24, [203;1
+39;1
+403;2
+500;4
+104;1
+101;1
+600;1
+401;4
+19;2
+18;2
+201;1
+202;1
+38;1
+200;1
+20;3
+300;1
+301;1
+105;1
+23;1
+402;2
+35;1
+34;1
+21;2
+608;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -182883,7 +185537,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -183069,7 +185723,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E028b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 25.875271);
+SetAtt([TempMaxLoc], 20.875271);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -183567,6 +186221,67 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 56, [39;1
+403;5
+13;2
+101;2
+10;2
+609;2
+12;2
+16;2
+607;2
+20;1
+35;1
+300;1
+23;1
+105;1
+103;2
+603;2
+15;2
+24;2
+29;2
+500;5
+17;2
+606;2
+601;2
+600;2
+102;2
+100;2
+37;2
+400;2
+612;2
+301;1
+21;4
+402;5
+605;2
+104;2
+401;5
+18;5
+30;5
+31;5
+202;1
+38;1
+14;2
+608;2
+106;2
+610;2
+203;1
+604;2
+27;2
+602;2
+11;2
+19;3
+25;2
+201;1
+28;2
+200;1
+611;2
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -183950,7 +186665,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E083b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.98695466222109);
+SetAtt([TempMaxLoc], 7.614345);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -184027,7 +186742,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65393, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -184058,7 +186773,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E083b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14);
+SetAtt([TempMaxLoc], 12);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -184364,7 +187079,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E027b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.0361823922464);
+SetAtt([TempMaxLoc], 20.172495);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -184706,6 +187421,69 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 58, [39;2
+403;3
+13;2
+101;2
+10;2
+609;2
+12;2
+16;2
+607;2
+20;3
+300;2
+23;2
+105;2
+103;2
+603;2
+15;2
+24;2
+26;2
+29;2
+500;3
+17;2
+606;2
+601;2
+600;2
+32;2
+102;2
+100;2
+37;2
+400;1
+612;2
+301;2
+21;3
+402;3
+605;2
+104;2
+401;3
+18;3
+30;3
+31;3
+202;2
+38;2
+14;2
+501;2
+608;2
+106;2
+203;2
+604;2
+610;2
+36;2
+27;2
+602;2
+11;2
+19;3
+25;2
+201;2
+28;2
+200;2
+611;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -184905,7 +187683,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Taron 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.5);
+SetAtt([TempMaxLoc], 6.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185216,7 +187994,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E083a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.21877573122264);
+SetAtt([TempMaxLoc], 7.614345);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185239,7 +188017,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -185480,7 +188258,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 5.78791845139511);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -185821,7 +188599,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -186255,7 +189033,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -186295,7 +189073,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -186444,7 +189222,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -186580,7 +189358,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -187054,7 +189832,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -187203,7 +189981,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 1200);
+SetAtomSettings([], 12615680, 4272);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -188321,6 +191099,56 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 45, [605;3
+403;2
+101;3
+104;3
+401;1
+30;1
+18;3
+31;1
+607;3
+202;1
+20;3
+35;1
+300;1
+23;3
+105;3
+103;3
+33;1
+603;3
+15;3
+608;3
+106;3
+501;1
+203;3
+610;3
+500;1
+604;3
+14;3
+17;3
+601;3
+600;3
+32;1
+602;3
+102;3
+11;3
+25;3
+606;3
+201;3
+100;3
+200;1
+400;3
+612;3
+301;1
+21;3
+402;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -188615,7 +191443,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E035b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 32.875);
+SetAtt([TempMaxLoc], 31.875);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -188716,7 +191544,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to River Quest 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.953765);
+SetAtt([TempMaxLoc], 8.76404822899888);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -188818,7 +191646,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E036a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.669020169087172);
+SetAtt([TempMaxLoc], 4.67027);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -188872,7 +191700,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E036a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 60.5);
+SetAtt([TempMaxLoc], 56.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189183,7 +192011,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from River Quest 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 25.509751);
+SetAtt([TempMaxLoc], 24.509751);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189206,7 +192034,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65450, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -189321,6 +192149,66 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 55, [39;2
+403;1
+101;2
+609;2
+12;2
+16;2
+607;2
+20;2
+35;2
+300;2
+23;2
+105;2
+103;2
+603;2
+15;2
+33;1
+500;1
+17;2
+606;2
+601;2
+600;2
+32;1
+102;2
+100;2
+37;2
+400;2
+612;2
+301;2
+21;2
+402;4
+605;2
+104;2
+401;2
+30;1
+18;2
+31;1
+202;2
+38;2
+14;2
+106;2
+501;1
+608;2
+203;2
+604;2
+610;2
+27;2
+602;2
+11;2
+25;2
+19;2
+201;2
+28;2
+200;2
+611;2
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -189561,7 +192449,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E036b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 60.5);
+SetAtt([TempMaxLoc], 52.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189716,7 +192604,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E011b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 30.003906);
+SetAtt([TempMaxLoc], 27.003906);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189770,7 +192658,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.192341);
+SetAtt([TempMaxLoc], 12.9957332294256);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189793,7 +192681,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -189824,7 +192712,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.498366);
+SetAtt([TempMaxLoc], 3.08266335466632);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190268,6 +193156,25 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 14, [403;2
+500;1
+32;1
+401;1
+30;1
+31;1
+202;1
+200;1
+35;1
+300;1
+301;1
+33;1
+34;1
+501;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -190623,7 +193530,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E035a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 32.875);
+SetAtt([TempMaxLoc], 31.875);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190677,7 +193584,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E035a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2.182404);
+SetAtt([TempMaxLoc], 1.74026399938119);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191025,6 +193932,52 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 41, [605;2
+39;2
+403;2
+104;2
+101;2
+401;2
+607;2
+202;2
+38;2
+300;2
+23;2
+105;2
+103;2
+603;2
+33;2
+14;2
+501;2
+608;2
+106;2
+203;2
+604;2
+500;2
+610;2
+15;2
+606;2
+601;2
+600;2
+27;2
+602;2
+102;2
+32;2
+19;2
+201;2
+100;2
+200;2
+400;2
+612;2
+21;2
+301;2
+402;1
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -191224,7 +194177,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Mystery Castle 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.5);
+SetAtt([TempMaxLoc], 10.8290416474675);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191325,7 +194278,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E085a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.4624697828816);
+SetAtt([TempMaxLoc], 12);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191529,7 +194482,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Mystery Castle 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27.5);
+SetAtt([TempMaxLoc], 30.5216068710142);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191691,7 +194644,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 5.78791845139511);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -192032,7 +194985,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -192466,7 +195419,7 @@ SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 255, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -192655,7 +195608,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 9);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -192791,7 +195744,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -193598,7 +196551,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -193842,7 +196795,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -194086,7 +197039,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -194330,7 +197283,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -194693,6 +197646,55 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 44, [605;3
+403;4
+101;3
+104;3
+10;3
+401;3
+30;6
+31;5
+202;1
+607;3
+35;1
+300;1
+105;1
+103;3
+33;1
+603;3
+24;3
+501;1
+106;3
+608;3
+203;3
+29;3
+500;2
+604;3
+36;1
+606;3
+601;3
+32;1
+600;3
+11;3
+102;3
+19;3
+602;3
+610;3
+27;3
+201;3
+100;3
+200;1
+400;3
+612;3
+301;1
+21;3
+402;3
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -195015,7 +198017,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E044b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27);
+SetAtt([TempMaxLoc], 25);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -195428,7 +198430,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E031a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3.38849168206882);
+SetAtt([TempMaxLoc], 4.125728);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -196028,6 +199030,51 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 40, [605;1
+39;1
+104;1
+101;1
+10;1
+609;1
+30;3
+607;1
+202;1
+300;1
+23;1
+105;1
+103;1
+603;1
+15;1
+24;1
+106;1
+610;1
+26;1
+203;1
+604;1
+608;1
+17;1
+606;1
+601;1
+600;1
+27;1
+602;1
+102;1
+11;1
+25;1
+22;1
+201;1
+100;1
+37;1
+200;1
+612;1
+301;1
+611;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -196281,7 +199328,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E041a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 90.5);
+SetAtt([TempMaxLoc], 91.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -196389,7 +199436,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E041a 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 29.5);
+SetAtt([TempMaxLoc], 29.9036975629926);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -196893,6 +199940,63 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 52, [39;2
+403;4
+101;3
+609;3
+12;3
+16;3
+607;3
+35;2
+300;2
+23;3
+105;2
+103;3
+603;3
+33;4
+15;3
+26;3
+24;3
+500;4
+606;3
+601;3
+600;3
+32;4
+102;3
+100;3
+37;3
+612;3
+400;3
+301;2
+402;3
+605;3
+104;3
+401;3
+18;3
+31;4
+202;1
+38;2
+608;3
+610;3
+501;4
+203;3
+604;3
+106;3
+36;2
+27;3
+602;3
+11;3
+25;3
+19;3
+201;3
+200;2
+611;3
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -197235,7 +200339,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E016b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 35.607583);
+SetAtt([TempMaxLoc], 33.607583);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -197439,7 +200543,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E071a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.023083);
+SetAtt([TempMaxLoc], 18.023083);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -197541,7 +200645,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Tikal 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.523883);
+SetAtt([TempMaxLoc], 31.2644707774632);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -197679,6 +200783,60 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 49, [39;1
+403;2
+101;1
+10;1
+609;1
+607;1
+300;1
+23;1
+105;1
+103;1
+603;1
+15;1
+24;1
+26;1
+500;2
+17;1
+606;1
+601;1
+600;1
+102;1
+100;1
+37;1
+400;2
+612;1
+301;1
+21;2
+402;2
+605;1
+104;1
+401;2
+30;2
+31;2
+202;1
+610;1
+501;3
+106;1
+203;1
+604;1
+608;1
+27;1
+602;1
+11;1
+25;1
+22;1
+19;2
+201;1
+200;1
+611;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -198417,6 +201575,60 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 49, [39;1
+403;1
+101;1
+10;1
+609;1
+607;1
+300;1
+23;1
+105;1
+103;1
+603;1
+15;1
+24;1
+26;1
+500;1
+17;1
+606;1
+601;1
+600;1
+102;1
+100;1
+37;1
+400;1
+612;1
+301;1
+21;1
+402;1
+605;1
+104;1
+401;1
+30;1
+31;1
+202;1
+610;1
+501;1
+106;1
+203;1
+604;1
+608;1
+27;1
+602;1
+11;1
+25;1
+22;1
+19;1
+201;1
+200;1
+611;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -198779,7 +201991,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from China Town 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 24.120071);
+SetAtt([TempMaxLoc], 23.120071);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -198917,6 +202129,63 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 52, [39;1
+403;3
+101;2
+609;2
+12;2
+16;2
+607;2
+35;1
+20;3
+300;1
+23;2
+105;2
+103;2
+603;2
+33;1
+15;2
+26;2
+24;2
+500;3
+606;2
+601;2
+600;2
+32;1
+102;2
+100;2
+37;2
+612;2
+400;2
+301;1
+21;3
+402;3
+605;2
+104;2
+401;3
+18;3
+202;1
+38;1
+608;2
+610;2
+501;1
+203;2
+604;2
+106;2
+27;2
+602;2
+11;2
+25;2
+19;3
+201;2
+200;1
+611;2
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -199116,7 +202385,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E030b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 22.90532);
+SetAtt([TempMaxLoc], 20.90532);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -199218,7 +202487,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E019a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.00142);
+SetAtt([TempMaxLoc], 18.00142);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -199241,7 +202510,7 @@ SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
 SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 65280, 1072);
+SetAtomSettings([], 65337, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
@@ -199374,7 +202643,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E032a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 40);
+SetAtt([TempMaxLoc], 41);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -199566,6 +202835,29 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 18, [500;4
+403;4
+36;2
+32;2
+401;4
+31;4
+202;2
+200;2
+400;4
+300;2
+301;2
+105;2
+402;4
+33;3
+34;2
+612;2
+501;2
+35;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -200165,7 +203457,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E044a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15);
+SetAtt([TempMaxLoc], 14);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -200459,6 +203751,12 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 1, [501;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -201161,6 +204459,24 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 13, [403;1
+500;1
+601;1
+401;1
+19;1
+30;2
+31;1
+100;1
+400;1
+21;1
+402;1
+106;1
+501;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -201804,6 +205120,51 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 40, [605;1
+403;3
+104;1
+101;1
+401;3
+609;1
+31;3
+16;1
+202;1
+607;1
+35;1
+300;1
+105;1
+103;1
+33;3
+603;1
+501;3
+106;1
+608;1
+203;1
+604;1
+500;3
+610;1
+36;1
+606;1
+601;1
+32;2
+600;1
+602;1
+102;1
+25;1
+11;1
+201;1
+100;1
+37;1
+200;1
+400;1
+612;1
+301;1
+34;1
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -202207,7 +205568,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E086a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17);
+SetAtt([TempMaxLoc], 18);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -202446,6 +205807,52 @@ SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),
    Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
+CreateDataContainer(DCT_HASHMAP, [routeCache], [public], [], 
+	Do(
+		DataContainerDataField(vbValue, [Key], []), 
+		DataContainerDataField(vbValue, [Value], [])));
+SetDataContainerItem(0, 41, [605;2
+403;3
+104;2
+101;2
+401;3
+609;2
+31;3
+16;2
+202;2
+607;2
+35;2
+300;2
+105;2
+103;2
+33;3
+603;2
+501;1
+106;2
+608;2
+203;2
+604;2
+500;3
+610;2
+36;2
+606;2
+601;2
+32;2
+600;2
+602;2
+102;2
+25;2
+11;2
+201;2
+100;2
+37;2
+200;2
+400;2
+612;2
+301;2
+402;3
+34;2
+]);
 SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
@@ -202746,7 +206153,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E086b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17);
+SetAtt([TempMaxLoc], 9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -203019,7 +206426,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 15.708278072405);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 25650);
+SetAtomSettings([], 8421504, 24626);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -203222,7 +206629,7 @@ SetAttribute(r(3), [initalize_Att], vbVariant, [4DS[Do(
   connectSchedule,
   checkConveyors,
   setTrainCapacities,
-  dim([setNextAttractionAlgo], vBValue, 0),
+  dim([setNextAttractionAlgo], vBValue, 1),
   {Walking speed of the visitors on all path conveyors: 1.3 m/s, the layout has 1.011 ED units per metre}
   dim([walkingSpeed], vbValue, 10.3 * 1.011),
   dim([maxVisitors], vbValue, 7000),
@@ -204272,27 +207679,6 @@ DefineFunction([SetNextAttraction], [Various], 1, 1, [IF(
   SetNextAttractionSimple(p(1)),
   SetNextAttractionComplex(p(1))
 )], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
-DefineFunction([getCategory], [Various], 1, 1, [4DS[{ p(1) is age of visitor }
-
-Do(
-  Var([ran_val], vbValue, Random(100)),
-  Var([sum_probabilities], vbValue, 0),
-  Repeat(NCols(tableAttractionCategoryProbabilities),
-    If(p(1) < Cell(0, count, tableAttractionCategoryProbabilities),
-      Do(
-        Var([curr_col], vbValue, count),
-        Repeat(NRows(tableAttractionCategoryProbabilities),
-          Do(
-            sum_probabilities := sum_probabilities + CellAsValue(count, curr_col, tableAttractionCategoryProbabilities),
-            If(sum_probabilities > ran_val,
-              return(CellAsString(count, 0, tableAttractionCategoryProbabilities))
-            ) { End of If }
-          ) { End of Do }
-        ) { End of Repeat}
-      ) { End of Do }
-    ) { End of If }
-  ) { End of Repeat}
-) { End of Do }]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([setEntryLabels], [Various], 0, 0, [4DS[Do(
   SetLabel([hasFastPass], fastPass, i),
   SetLabel([entryTime], Time, i),
@@ -204332,74 +207718,6 @@ DefineFunction([getAge], [Various], 0, 0, [4DS[Do(
   ),
 
   Return(ageParam)
-)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
-DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
-  Var([atom_visitor], vbValue, p(1)),
-  Var([ran_val], vbValue, Random(100)),
-  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
-  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
-  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
-  Var([p_eat], vbValue, 2),
-
-  { Planned exit time has passed: go back to the own entrance and leave the park }
-  if((t_curr > t_leave),
-    Do(
-      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
-      return
-    )
-  ),
-
-  { Higher chance to eat around lunch }
-  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
-
-  if((ran_val < p_eat),
-    { Visitor wants to eat }
-    setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
-
-    { Visitor wants to ride: pick an attraction by popularity }
-    Do(
-      Var([category], vbString),
-      Var([sum_popularity], vbValue, 0),
-      Var([curr_attraction_id], vbValue, 0),
-      Var([tries], vbValue, 0),
-      Var([found], vbValue, 0),
-
-      { At most 30 draws so it can never hang }
-      While(And(Not(found), tries < 30),
-        Do(
-          Inc(tries),
-          ran_val := Random(100),
-          sum_popularity := 0,
-          category := getCategory(Label([age], atom_visitor)),
-          Repeat(NRows(model),
-            Do(
-              If(
-                Not(CompareString(category, CellAsString(count, 15, model))),
-                continue { Skip different categories }
-              ), { End of If }
-              
-              curr_attraction_id := CellAsValue(count, 0, model),
-              sum_popularity := sum_popularity + CellAsValue(count, 10, model),
-              if((sum_popularity > ran_val),
-                Do(
-                  { Not allowed (age/height): try the next attraction in the table }
-                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), break),
-                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
-                  found := 1,
-                  break
-                )
-              )
-            )
-          )
-        )
-      ),
-
-      { No allowed attraction found: send the visitor home }
-      if(Not(found),
-        setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor)
-      )
-    )
-  )
 )]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([SetNextAttractionComplex], [Various], 1, 1, [4DS[Do(
   {EnterDebugger(),}
@@ -204527,21 +207845,6 @@ DefineFunction([indexPOI], [Various], 0, 0, [4DS[Do(
   ),
   Trace([Index successful: Found ], HashMapSize(pois), [ POIs])
 )]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
-DefineFunction([initalize], [Various], 0, 0, [4DS[Do(
-  ReadTableFromFile(Model, [C:\Temp\ptsd\data\ptsd.csv], [;]),
-  ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
-  indexPOI,
-  dim([schedule], vbString, [LongHour]),
-  connectSchedule,
-  checkConveyors,
-  setTrainCapacities,
-  dim([setNextAttractionAlgo], vBValue, 0),
-  {Walking speed of the visitors on all path conveyors: 1.3 m/s, the layout has 1.011 ED units per metre}
-  dim([walkingSpeed], vbValue, 10.3 * 1.011),
-  dim([maxVisitors], vbValue, 7000),
-  dim([tableAttractionCategoryProbabilities], vBAtom, AtomByName([AttractionCategoryProbabilities], Model)),
-  generate_report_textfields
-)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([dynamic_reports], [Various], 0, 0, [4DS[Do(
    Var([Report_Container], vBAtom, AtomByName([Report_Container], Model)),
    Var([poiData], vBValue, AtomDataContainer([pois], Model)),
@@ -204590,6 +207893,110 @@ Do(
   return(Floor(visitors_waiting / (train_capacity * nr_of_trains)) * (ride_time + entry_time))
   
 ) { End of Do }]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getCategory], [Various], 1, 1, [4DS[{ p(1) is age of visitor }
+
+Do(
+  Var([ran_val], vbValue, Random(100)),
+  Var([sum_probabilities], vbValue, 0),
+  Repeat(NCols(tableAttractionCategoryProbabilities),
+    If(p(1) < Cell(0, count, tableAttractionCategoryProbabilities),
+      Do(
+        Var([curr_col], vbValue, count),
+        Repeat(NRows(tableAttractionCategoryProbabilities),
+          Do(
+            sum_probabilities := sum_probabilities + CellAsValue(count, curr_col, tableAttractionCategoryProbabilities),
+            If(sum_probabilities > ran_val,
+              return(CellAsString(count, 0, tableAttractionCategoryProbabilities))
+            ) { End of If }
+          ) { End of Do }
+        ) { End of Repeat}
+      ) { End of Do }
+    ) { End of If }
+  ) { End of Repeat}
+) { End of Do }]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
+  Var([atom_visitor], vbValue, p(1)),
+  Var([ran_val], vbValue, Random(100)),
+  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
+  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
+  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
+  Var([p_eat], vbValue, 2),
+
+  { Planned exit time has passed: go back to the own entrance and leave the park }
+  if((t_curr > t_leave),
+    Do(
+      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+      return
+    )
+  ),
+
+  { Higher chance to eat around lunch }
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+
+  if((ran_val < p_eat),
+    { Visitor wants to eat }
+    setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+
+    { Visitor wants to ride: pick an attraction by popularity }
+    Do(
+      Var([category], vbString),
+      Var([sum_popularity], vbValue, 0),
+      Var([curr_attraction_id], vbValue, 0),
+      Var([tries], vbValue, 0),
+      Var([found], vbValue, 0),
+
+      { At most 30 draws so it can never hang }
+      While(And(Not(found), tries < 30),
+        Do(
+          Inc(tries),
+          ran_val := Random(100),
+          sum_popularity := 0,
+          category := getCategory(Label([age], atom_visitor)),
+          Repeat(NRows(model),
+            Do(
+              If(
+                Not(CompareString(category, CellAsString(count, 15, model))),
+                continue { Skip different categories }
+              ), { End of If }
+              
+              curr_attraction_id := CellAsValue(count, 0, model),
+              sum_popularity := sum_popularity + CellAsValue(count, 10, model),
+              if((sum_popularity > ran_val),
+                Do(
+                  { Not allowed (age/height): try the next attraction in the table }
+                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), break),
+                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
+                  found := 1,
+                  break
+                )
+              )
+            )
+          )
+        )
+      ),
+
+      { No allowed attraction found: send the visitor home }
+      if(Not(found),
+        setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor)
+      )
+    )
+  )
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([initalize], [Various], 0, 0, [4DS[Do(
+  ReadTableFromFile(Model, [C:\Temp\ptsd\data\ptsd.csv], [;]),
+  ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
+  indexPOI,
+  dim([schedule], vbString, [LongHour]),
+  connectSchedule,
+  checkConveyors,
+  setTrainCapacities,
+  dim([setNextAttractionAlgo], vBValue, 1),
+  {Walking speed of the visitors on all path conveyors: 1.3 m/s, the layout has 1.011 ED units per metre}
+  dim([walkingSpeed], vbValue, 10.3 * 1.011),
+  dim([maxVisitors], vbValue, 7000),
+  dim([tableAttractionCategoryProbabilities], vBAtom, AtomByName([AttractionCategoryProbabilities], Model)),
+  generate_report_textfields
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -204841,9 +208248,9 @@ CreateAtom(a, Up(s), [meanAttractionDownTime_s], 1, false);
 Set(OnInit, [4DS[Dim([refDist_meanAttractionDownTime_s], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [meanAttractionDownTime_s]);
 SetAtt([nrrecords], 3);
-SetAtt([randomnr], 69.5288197047404);
+SetAtt([randomnr], 1.77151793228019);
 SetAtt([flag], 1);
-SetAtt([value], 7200);
+SetAtt([value], 1200);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
 SetTextAtt([oldname], [meanAttractionDownTime_sa]);
 SetAtt([textflag], 0);
@@ -204918,7 +208325,7 @@ CreateAtom(a, Up(s), [fastPass], 1, false);
 Set(OnInit, [4DS[Dim([refDist_fastPass], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [fastPass]);
 SetAtt([nrrecords], 2);
-SetAtt([randomnr], 78.5526403219316);
+SetAtt([randomnr], 39.7712907891058);
 SetAtt([flag], 1);
 SetAtt([value], 2);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
@@ -204991,10 +208398,10 @@ if(not(AtomExists), Error([Cannot find mother atom 'Empirical Distribution'. Inh
 CreateAtom(a, Up(s), [age2], 1, false);
 Set(OnInit, [4DS[Dim([refDist_age2], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [age2]);
-SetAtt([nrrecords], 24);
-SetAtt([randomnr], 28.622574560464);
+SetAtt([nrrecords], 21);
+SetAtt([randomnr], 92.4659500100062);
 SetAtt([flag], 1);
-SetAtt([value], 14);
+SetAtt([value], 55);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
 SetTextAtt([oldname], [age3]);
 SetAtt([textflag], 0);
@@ -205040,7 +208447,7 @@ SetSize(8, 2, 1);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
-SetTable(24, 2);
+SetTable(21, 2);
 CreateTableColumn(0, 64, [``
 1
 2
@@ -205063,40 +208470,31 @@ CreateTableColumn(0, 64, [``
 19
 20
 21
-22
-23
-24
 ]);
 CreateTableColumn(1, 64, [`Cumulative%`
+1
 2
 3
 4
 5
-6
-8
-11
+7
+10
 13
-16
-18
-21
+15
+17
+20
 23
-26
-29
-31
-34
-37
-39
+27
+30
+35
 62
-78
+80
 90
 96
 99
 100
 ]);
 CreateTableColumn(2, 64, [`Value`
-1
-2
-3
 4
 5
 6
@@ -205827,7 +209225,7 @@ SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Container.ico]));
-SetLoadAtomID(114859);
+SetLoadAtomID(114991);
 SetLoc(20, 130, 0);
 SetSize(1.1, 1.1, 0.15);
 LockPosition(false);
@@ -205850,9 +209248,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [River Quest], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 403, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [River Quest]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 15750, a, [public], [], false);
+SetTextAtt([Text], [River Quest - avg: 4.44915254237288 min / curr: 19.6875]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -205875,7 +209273,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114860);
+SetLoadAtomID(114992);
 SetLoc(0, 2, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -205898,9 +209296,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Winjas Force], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 600, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Winjas Force]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 58940, a, [public], [], false);
+SetTextAtt([Text], [Winjas Force - avg: 16.6497175141243 min / curr: 46.6666666666667]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -205923,7 +209321,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114861);
+SetLoadAtomID(114993);
 SetLoc(0, 4, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -205946,9 +209344,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Black Mamba], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 300, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Black Mamba]);
+SetTextAtt([Text], [Black Mamba - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -205971,7 +209369,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114862);
+SetLoadAtomID(114994);
 SetLoc(0, 6, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -205994,9 +209392,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Chiapas - DIE Wasserbahn], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 203, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Chiapas - DIE Wasserbahn]);
+SetTextAtt([Text], [Chiapas - DIE Wasserbahn - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206019,7 +209417,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114863);
+SetLoadAtomID(114995);
 SetLoc(0, 8, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206042,9 +209440,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Mystery Castle], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 402, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Mystery Castle]);
+SetTextAtt([Text], [Mystery Castle - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206067,7 +209465,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114864);
+SetLoadAtomID(114996);
 SetLoc(0, 10, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206090,9 +209488,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Talocan], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 201, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Talocan]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 3648, a, [public], [], false);
+SetTextAtt([Text], [Talocan - avg: 1.03050847457627 min / curr: 2.53333333333333]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206115,7 +209513,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114865);
+SetLoadAtomID(114997);
 SetLoc(0, 12, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206138,9 +209536,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Taron], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 400, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Taron]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 34780, a, [public], [], false);
+SetTextAtt([Text], [Taron - avg: 9.82485875706215 min / curr: 29.6]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206163,7 +209561,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114866);
+SetLoadAtomID(114998);
 SetLoc(0, 14, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206186,9 +209584,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [F.L.Y], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 100, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [F.L.Y]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 13098, a, [public], [], false);
+SetTextAtt([Text], [F.L.Y - avg: 3.7 min / curr: 11.8]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206211,7 +209609,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114867);
+SetLoadAtomID(114999);
 SetLoc(0, 16, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206234,9 +209632,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Crazy Bats], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 601, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Crazy Bats]);
+SetTextAtt([Text], [Crazy Bats - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206259,7 +209657,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114868);
+SetLoadAtomID(115000);
 SetLoc(0, 18, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206282,9 +209680,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Raik], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 401, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Raik]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 24900, a, [public], [], false);
+SetTextAtt([Text], [Raik - avg: 7.03389830508475 min / curr: 23.3333333333333]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206307,7 +209705,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114869);
+SetLoadAtomID(115001);
 SetLoc(0, 20, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206330,9 +209728,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Maus au Chocolat], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 101, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Maus au Chocolat]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 4185, a, [public], [], false);
+SetTextAtt([Text], [Maus au Chocolat - avg: 1.18220338983051 min / curr: 7.75]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206355,7 +209753,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114870);
+SetLoadAtomID(115002);
 SetLoc(0, 22, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206378,9 +209776,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Colorado Adventure], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 200, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Colorado Adventure]);
+SetTextAtt([Text], [Colorado Adventure - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206403,7 +209801,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114871);
+SetLoadAtomID(115003);
 SetLoc(0, 24, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206426,9 +209824,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Wakobato], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 612, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Wakobato]);
+SetTextAtt([Text], [Wakobato - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206451,7 +209849,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114872);
+SetLoadAtomID(115004);
 SetLoc(0, 26, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206474,9 +209872,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Das verrückte Hotel Tartüff], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 102, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Das verrückte Hotel Tartüff]);
+SetTextAtt([Text], [Das verrückte Hotel Tartüff - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206499,7 +209897,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114873);
+SetLoadAtomID(115005);
 SetLoc(0, 28, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206522,9 +209920,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Feng Ju Palace], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 500, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Feng Ju Palace]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 1728, a, [public], [], false);
+SetTextAtt([Text], [Feng Ju Palace - avg: 0.488135593220339 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206547,7 +209945,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114874);
+SetLoadAtomID(115006);
 SetLoc(0, 30, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206570,9 +209968,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Wellenflug], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 103, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Wellenflug]);
+SetTextAtt([Text], [Wellenflug - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206595,7 +209993,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114875);
+SetLoadAtomID(115007);
 SetLoc(0, 32, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206618,9 +210016,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Tikal], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 202, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Tikal]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 11160, a, [public], [], false);
+SetTextAtt([Text], [Tikal - avg: 3.15254237288136 min / curr: 12]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206643,7 +210041,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114876);
+SetLoadAtomID(115008);
 SetLoc(0, 34, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206666,9 +210064,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Würmling Express], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 602, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Würmling Express]);
+SetTextAtt([Text], [Würmling Express - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206691,7 +210089,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114877);
+SetLoadAtomID(115009);
 SetLoc(0, 36, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206714,9 +210112,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Wözls Wassertreter], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 608, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Wözls Wassertreter]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 23598, a, [public], [], false);
+SetTextAtt([Text], [Wözls Wassertreter - avg: 6.66610169491526 min / curr: 27.6]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206739,7 +210137,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114878);
+SetLoadAtomID(115010);
 SetLoc(0, 38, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206762,9 +210160,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Deep in Africa - Adventure Trail], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 301, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Deep in Africa - Adventure Trail]);
+SetTextAtt([Text], [Deep in Africa - Adventure Trail - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206787,7 +210185,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114879);
+SetLoadAtomID(115011);
 SetLoc(0, 40, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206810,9 +210208,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Geister Rikscha], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 501, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Geister Rikscha]);
+SetTextAtt([Text], [Geister Rikscha - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206835,7 +210233,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114880);
+SetLoadAtomID(115012);
 SetLoc(0, 42, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206858,9 +210256,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Tittle Tattle Tree], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 603, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Tittle Tattle Tree]);
+SetTextAtt([Text], [Tittle Tattle Tree - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206883,7 +210281,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114881);
+SetLoadAtomID(115013);
 SetLoc(0, 44, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206906,9 +210304,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Pferdekarussel], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 104, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Pferdekarussel]);
+SetTextAtt([Text], [Pferdekarussel - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206931,7 +210329,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114882);
+SetLoadAtomID(115014);
 SetLoc(0, 46, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -206954,9 +210352,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Wirtls Taubenturm], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 607, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Wirtls Taubenturm]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 77882.4, a, [public], [], false);
+SetTextAtt([Text], [Wirtls Taubenturm - avg: 22.0006779661017 min / curr: 66.12]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -206979,7 +210377,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114883);
+SetLoadAtomID(115015);
 SetLoc(0, 48, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207002,9 +210400,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Bolles Riesenrad], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 106, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Bolles Riesenrad]);
+SetTextAtt([Text], [Bolles Riesenrad - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207027,7 +210425,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114884);
+SetLoadAtomID(115016);
 SetLoc(0, 50, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207050,9 +210448,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Bolles Flugschule], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 105, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
-SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Bolles Flugschule]);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
+SetAttribute(r(4), [SumUtil], vbVariant, 8332.8, a, [public], [], false);
+SetTextAtt([Text], [Bolles Flugschule - avg: 2.35389830508475 min / curr: 14.88]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207075,7 +210473,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114885);
+SetLoadAtomID(115017);
 SetLoc(0, 52, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207098,9 +210496,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Der lustigen Papagei], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 604, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Der lustigen Papagei]);
+SetTextAtt([Text], [Der lustigen Papagei - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207123,7 +210521,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114886);
+SetLoadAtomID(115018);
 SetLoc(0, 54, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207146,9 +210544,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Die fröhliche Bienchenjagd], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 605, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Die fröhliche Bienchenjagd]);
+SetTextAtt([Text], [Die fröhliche Bienchenjagd - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207171,7 +210569,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114887);
+SetLoadAtomID(115019);
 SetLoc(0, 56, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207194,9 +210592,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Wözls Duck Washer], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 610, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Wözls Duck Washer]);
+SetTextAtt([Text], [Wözls Duck Washer - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207219,7 +210617,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114888);
+SetLoadAtomID(115020);
 SetLoc(0, 58, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207242,9 +210640,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Wolkes Luftpost], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 606, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Wolkes Luftpost]);
+SetTextAtt([Text], [Wolkes Luftpost - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207267,7 +210665,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114889);
+SetLoadAtomID(115021);
 SetLoc(0, 60, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207290,9 +210688,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Wupis Wabi Wipper], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 611, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Wupis Wabi Wipper]);
+SetTextAtt([Text], [Wupis Wabi Wipper - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207315,7 +210713,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114890);
+SetLoadAtomID(115022);
 SetLoc(0, 62, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -207338,9 +210736,9 @@ SetAttributeName(r(3), [TotalSummands], a);
 SetAttributeName(r(4), [SumUtil], a);
 SetAttribute(r(1), [AttractionName], vbVariant, [Bumper Klumpen], a, [public], [], false);
 SetAttribute(r(2), [AttractionID], vbVariant, 609, a, [public], [], false);
-SetAttribute(r(3), [TotalSummands], vbVariant, 0, a, [public], [], false);
+SetAttribute(r(3), [TotalSummands], vbVariant, 59, a, [public], [], false);
 SetAttribute(r(4), [SumUtil], vbVariant, 0, a, [public], [], false);
-SetTextAtt([Text], [Bumper Klumpen]);
+SetTextAtt([Text], [Bumper Klumpen - avg: 0 min / curr: 0]);
 SetExprAtt([TextColor], [1]);
 SetExprAtt([BackgroundColor], [colorwhite]);
 SetExprAtt([FontSize], [1]);
@@ -207363,7 +210761,7 @@ Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Textbox.ico]));
 SetChannels(1, 0);
 SetChannelRanges(1, 1, 0, 0);
-SetLoadAtomID(114891);
+SetLoadAtomID(115023);
 SetLoc(0, 64, 0);
 SetSize(2.8, 1.4, 0);
 LockPosition(false);
@@ -209652,71 +213050,71 @@ ConnectLoadAtoms(2, 102410, 0, 101094, 0);
 ConnectLoadAtoms(3, 102410, 0, 101088, 0);
 LoadEvent(10, 101082, 1, 0, 0, 0);
 LoadEvent(0, 101117, 1, 0, 0, 0);
-LoadEvent(219172.912382007, 101123, 1, 0, 0, 0);
+LoadEvent(602329.680262823, 101123, 1, 0, 0, 0);
 LoadEvent(0, 101159, 1, 0, 0, 0);
-LoadEvent(115247.13576894, 101165, 1, 0, 0, 0);
+LoadEvent(236964.318371694, 101165, 1, 0, 0, 0);
 LoadEvent(0, 101201, 1, 0, 0, 0);
-LoadEvent(355429.988717207, 101207, 1, 0, 0, 0);
+LoadEvent(57901.2813498363, 101207, 1, 0, 0, 0);
 LoadEvent(0, 101313, 1, 0, 0, 0);
-LoadEvent(85580.328508448, 101319, 1, 0, 0, 0);
+LoadEvent(28752.276254991, 101319, 1, 0, 0, 0);
 LoadEvent(0, 101327, 1, 0, 0, 0);
-LoadEvent(117022.11794777, 101333, 1, 0, 0, 0);
+LoadEvent(46756.4715176699, 101333, 1, 0, 0, 0);
 LoadEvent(0, 101341, 1, 0, 0, 0);
-LoadEvent(650215.427127912, 101347, 1, 0, 0, 0);
+LoadEvent(291543.06925619, 101347, 1, 0, 0, 0);
 LoadEvent(0, 100460, 1, 0, 0, 0);
-LoadEvent(41121.7047864187, 100465, 1, 0, 0, 0);
+LoadEvent(17.6081947841603, 100465, 1, 0, 0, 0);
 LoadEvent(0, 100637, 1, 0, 0, 0);
-LoadEvent(91126.7708166803, 100642, 1, 0, 0, 0);
+LoadEvent(9079.94335177508, 100642, 1, 0, 0, 0);
 LoadEvent(0, 101145, 1, 0, 0, 0);
-LoadEvent(38956.7952114239, 101151, 1, 0, 0, 0);
+LoadEvent(28569.6395922888, 101151, 1, 0, 0, 0);
 LoadEvent(0, 101243, 1, 0, 0, 0);
-LoadEvent(116489.185898419, 101249, 1, 0, 0, 0);
+LoadEvent(2268.15074610733, 101249, 1, 0, 0, 0);
 LoadEvent(0, 101257, 1, 0, 0, 0);
-LoadEvent(2229.64974804622, 101263, 1, 0, 0, 0);
+LoadEvent(5239.36962212796, 101263, 1, 0, 0, 0);
 LoadEvent(0, 101299, 1, 0, 0, 0);
-LoadEvent(11662.7189220461, 101305, 1, 0, 0, 0);
+LoadEvent(41317.6225933545, 101305, 1, 0, 0, 0);
 LoadEvent(0, 101355, 1, 0, 0, 0);
-LoadEvent(61043.1537973168, 101361, 1, 0, 0, 0);
+LoadEvent(82673.8186117096, 101361, 1, 0, 0, 0);
 LoadEvent(0, 101369, 1, 0, 0, 0);
-LoadEvent(27249.7251650944, 101375, 1, 0, 0, 0);
+LoadEvent(6605.40407865173, 101375, 1, 0, 0, 0);
 LoadEvent(0, 101383, 1, 0, 0, 0);
-LoadEvent(4576.25454404883, 101389, 1, 0, 0, 0);
+LoadEvent(35271.7268630975, 101389, 1, 0, 0, 0);
 LoadEvent(0, 101397, 1, 0, 0, 0);
-LoadEvent(11312.2562715695, 101403, 1, 0, 0, 0);
+LoadEvent(29130.5569454898, 101403, 1, 0, 0, 0);
 LoadEvent(0, 101411, 1, 0, 0, 0);
-LoadEvent(66271.4725317814, 101417, 1, 0, 0, 0);
+LoadEvent(2398.35814721648, 101417, 1, 0, 0, 0);
 LoadEvent(0, 101425, 1, 0, 0, 0);
-LoadEvent(62060.9386347115, 101431, 1, 0, 0, 0);
+LoadEvent(44633.1604702731, 101431, 1, 0, 0, 0);
 LoadEvent(0, 101439, 1, 0, 0, 0);
-LoadEvent(33837.8961484627, 101445, 1, 0, 0, 0);
+LoadEvent(69053.6467707104, 101445, 1, 0, 0, 0);
 LoadEvent(0, 100245, 1, 0, 0, 0);
-LoadEvent(20982.0759465454, 100250, 1, 0, 0, 0);
+LoadEvent(29313.0027925804, 100250, 1, 0, 0, 0);
 LoadEvent(0, 100861, 1, 0, 0, 0);
-LoadEvent(10571.3922802596, 100866, 1, 0, 0, 0);
+LoadEvent(21895.3117309319, 100866, 1, 0, 0, 0);
 LoadEvent(0, 101131, 1, 0, 0, 0);
-LoadEvent(2902.25257515922, 101137, 1, 0, 0, 0);
+LoadEvent(5621.09795758274, 101137, 1, 0, 0, 0);
 LoadEvent(0, 101187, 1, 0, 0, 0);
-LoadEvent(31661.8562064777, 101193, 1, 0, 0, 0);
+LoadEvent(67728.0900289961, 101193, 1, 0, 0, 0);
 LoadEvent(0, 101229, 1, 0, 0, 0);
-LoadEvent(3627.88718237674, 101235, 1, 0, 0, 0);
+LoadEvent(146328.210776217, 101235, 1, 0, 0, 0);
 LoadEvent(0, 101014, 1, 0, 0, 0);
-LoadEvent(218295.429927899, 101019, 1, 0, 0, 0);
+LoadEvent(110676.039766308, 101019, 1, 0, 0, 0);
 LoadEvent(0, 101271, 1, 0, 0, 0);
-LoadEvent(318302.766212428, 101277, 1, 0, 0, 0);
+LoadEvent(7685.41314904399, 101277, 1, 0, 0, 0);
 LoadEvent(0, 100015, 1, 0, 0, 0);
-LoadEvent(872.389520548377, 100020, 1, 0, 0, 0);
+LoadEvent(142703.658716277, 100020, 1, 0, 0, 0);
 LoadEvent(0, 100814, 1, 0, 0, 0);
-LoadEvent(155581.905662068, 100819, 1, 0, 0, 0);
+LoadEvent(93441.5087573172, 100819, 1, 0, 0, 0);
 LoadEvent(10, 101094, 1, 0, 0, 0);
 LoadEvent(0, 101103, 1, 0, 0, 0);
-LoadEvent(46003.5641570549, 101109, 1, 0, 0, 0);
+LoadEvent(45590.9895815827, 101109, 1, 0, 0, 0);
 LoadEvent(0, 101173, 1, 0, 0, 0);
-LoadEvent(29778.7914971469, 101179, 1, 0, 0, 0);
+LoadEvent(75230.0801549925, 101179, 1, 0, 0, 0);
 LoadEvent(10, 101088, 1, 0, 0, 0);
 LoadEvent(0, 101215, 1, 0, 0, 0);
-LoadEvent(89518.5400701511, 101221, 1, 0, 0, 0);
+LoadEvent(33177.2469883118, 101221, 1, 0, 0, 0);
 LoadEvent(0, 101285, 1, 0, 0, 0);
-LoadEvent(27789.8998149086, 101291, 1, 0, 0, 0);
+LoadEvent(823119.618495838, 101291, 1, 0, 0, 0);
 LoadEvent(0, 102407, 1, 0, 0, 0);
 LoadEvent(0, 102408, 1, 0, 0, 0);
 LoadEvent(0, 102409, 1, 0, 0, 0);
