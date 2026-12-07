@@ -62,16 +62,16 @@ PreregisterFunction([checkConveyors], 0, 0);
 PreregisterFunction([initApple], 0, 0);
 PreregisterFunction([updateApple], 0, 0);
 PreregisterFunction([SetNextAttraction], 1, 1);
-PreregisterFunction([setEntryLabels], 0, 0);
 PreregisterFunction([getAge], 0, 0);
-PreregisterFunction([SetNextAttractionComplex], 1, 1);
 PreregisterFunction([indexPOI], 0, 0);
 PreregisterFunction([getCategory], 1, 1);
-PreregisterFunction([setNextAttractionSimple], 1, 1);
 PreregisterFunction([dynamic_reports], 0, 0);
 PreregisterFunction([getExpectedWaitingTimeFromAttraction], 1, 1);
 PreregisterFunction([dynamic_reports_new], 0, 0);
 PreregisterFunction([initalize], 0, 0);
+PreregisterFunction([setEntryLabels], 0, 0);
+PreregisterFunction([SetNextAttractionComplex], 1, 1);
+PreregisterFunction([setNextAttractionSimple], 1, 1);
 PreregisterFunction([meanAttractionDownTime_s], 0, 0);
 PreregisterFunction([fastPass], 0, 0);
 PreregisterFunction([age2], 0, 0);
@@ -56144,7 +56144,7 @@ SetAtt([yCenter3D], 5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 5.5);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -56485,7 +56485,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -57253,7 +57253,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -58020,7 +58020,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -58787,7 +58787,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -59554,7 +59554,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -60321,7 +60321,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -61136,7 +61136,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -61380,7 +61380,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -61624,7 +61624,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -61868,7 +61868,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -62112,7 +62112,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -62356,7 +62356,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -62600,7 +62600,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -83554,7 +83554,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -94186,7 +94186,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -94895,7 +94895,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -95662,7 +95662,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -96429,7 +96429,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -97196,7 +97196,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -97963,7 +97963,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -98730,7 +98730,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -99497,7 +99497,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -100264,7 +100264,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -101031,7 +101031,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -101798,7 +101798,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -102565,7 +102565,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -103380,7 +103380,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -103624,7 +103624,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -123508,7 +123508,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -124265,7 +124265,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -124509,7 +124509,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -135030,7 +135030,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -135739,7 +135739,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -136506,7 +136506,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -137273,7 +137273,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -138088,7 +138088,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -138332,7 +138332,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -138576,7 +138576,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -138820,7 +138820,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -139064,7 +139064,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -139308,7 +139308,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -139552,7 +139552,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -152845,7 +152845,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -153555,7 +153555,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -154370,7 +154370,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -154614,7 +154614,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -154858,7 +154858,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -155102,7 +155102,7 @@ SetAtt([yCenter3D], 3.50000001862645);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -155346,7 +155346,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -173543,7 +173543,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -176385,7 +176385,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -177142,7 +177142,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -177386,7 +177386,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -177630,7 +177630,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -177874,7 +177874,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -181842,7 +181842,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 5.78791845139511);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -182183,7 +182183,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -182950,7 +182950,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -186047,7 +186047,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 5.78791845139511);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -186388,7 +186388,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -187155,7 +187155,7 @@ SetAtt([yCenter3D], 4.5);
 SetAtt([zCenter3D], 1);
 SetAtt([Radius3D], 11.5866302262565);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -187970,7 +187970,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -188214,7 +188214,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -188458,7 +188458,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -188702,7 +188702,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 5.61248608016091);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -195581,7 +195581,7 @@ SetAtt([yCenter3D], 3.5);
 SetAtt([zCenter3D], 0.5);
 SetAtt([Radius3D], 15.708278072405);
 SetAtt([ShowName], 0);
-SetAtomSettings([], 8421504, 24626);
+SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -195957,6 +195957,7 @@ SetAttribute(r(8), [setEntryLabels_Att], vbVariant, [4DS[Do(
   SetLabel([age], getAge, i),
   SetLabel([height], getHeight(Label([age], i)), i),
   SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
+  setLabel([hasEaten], -1, i),
   getAttractions
 )]4DS], a, [public], [], false);
 SetAttribute(r(9), [setTrainCapacities_Att], vbVariant, [4DS[Do(
@@ -195990,12 +195991,15 @@ SetAttribute(r(10), [setNextAttractionSimple_Att], vbVariant, [4DS[Do(
   ),
 
   { Higher chance to eat around lunch }
-  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
 
   if((ran_val < p_eat),
     { Visitor wants to eat }
-    setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
-
+    Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
+    
     { Visitor wants to ride: pick an attraction by popularity }
     Do(
       Var([category], vbString),
@@ -196174,11 +196178,14 @@ SetAttribute(r(14), [SetNextAttractionComplex_Att], vbVariant, [4DS[Do(
   ),
 
   { Higher chance to eat around lunch }
-  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
 
   if((ran_val < p_eat),
     { Visitor wants to eat }
-    setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+    Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
 
     { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }
     Do(
@@ -196823,15 +196830,6 @@ DefineFunction([SetNextAttraction], [Various], 1, 1, [IF(
   SetNextAttractionSimple(p(1)),
   SetNextAttractionComplex(p(1))
 )], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
-DefineFunction([setEntryLabels], [Various], 0, 0, [4DS[Do(
-  SetLabel([hasFastPass], fastPass, i),
-  SetLabel([entryTime], Time, i),
-  SetLabel([exitTime], getExitTime, i),
-  SetLabel([age], getAge, i),
-  SetLabel([height], getHeight(Label([age], i)), i),
-  SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
-  getAttractions
-)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([getAge], [Various], 0, 0, [4DS[Do(
   EnterDebugger,  
 
@@ -196862,107 +196860,6 @@ DefineFunction([getAge], [Various], 0, 0, [4DS[Do(
   ),
 
   Return(ageParam)
-)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
-DefineFunction([SetNextAttractionComplex], [Various], 1, 1, [4DS[Do(
-  {EnterDebugger(),}
-  Var([atom_visitor], vbValue, p(1)),
-  Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
-  Var([ran_val], vbValue, Random(100)),
-  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
-  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),      { set by getExitTime when the visitor was created }
-  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
-  Var([p_eat], vbValue, 2),
-
-  { Visitor's planned exit time has passed: go back to the own entrance and leave the park }
-  if((t_curr > t_leave),
-    Do(
-      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
-      return
-    )
-  ),
-
-  { Higher chance to eat around lunch }
-  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
-
-  if((ran_val < p_eat),
-    { Visitor wants to eat }
-    setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
-
-    { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }
-    Do(
-      Var([category], vbString),
-      Var([sum_popularity], vbValue, 0),
-      Var([curr_attraction_id], vbValue, 0),
-      Var([curr_probability], vbValue, 0),
-      Var([tries], vbValue, 0),
-      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [v1], vbValue)),
-      Var([possible_attractions_options], vBValue, VectorCreate(atom_visitor, [v2], vBValue)),
-
-      { Collect up to 3 different allowed attractions; stop after 30 passes so it can never hang }
-      While(And(VectorSize(possible_attractions_options) < 3, tries < 30),
-        Do(
-          Inc(tries),
-          category := getCategory(Label([age], atom_visitor)),
-          ran_val := Random(100),
-          sum_popularity := 0,
-          Repeat(NRows(model),
-            Do(
-              If(
-                Not(CompareString(category, CellAsString(count, 15, model))),
-                continue { Skip different categories }
-              ), { End of If }
-              
-              curr_attraction_id := CellAsValue(count, 0, model),
-              curr_probability := CellAsValue(count, 10, model),
-              sum_popularity := sum_popularity + curr_probability,
-              if((sum_popularity > ran_val),
-                Do(
-                  { Check if visitor can visit this attraction }
-                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), break),
-                  { Already pulled before }
-                  if(VectorAny(chosen_attractions_vector, curr_attraction_id), break),
-                  { Already one of the options }
-                  if(VectorAny(possible_attractions_options, curr_attraction_id), break),
-                  { Valid attraction found, add it to the possible options }
-                  VectorAdd(possible_attractions_options, curr_attraction_id),
-                  break
-                )
-              )
-            )
-          )
-        )
-      ),
-
-      VectorDestroy(chosen_attractions_vector),
-
-      { No allowed attraction found: send the visitor home }
-      If(VectorSize(possible_attractions_options) = 0,
-        Do(
-          VectorDestroy(possible_attractions_options),
-          setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
-          Return
-        )
-      ),
-
-      { Choose the option with the shortest expected waiting time }
-      Var([best_choice], vBValue, VectorItem(possible_attractions_options, 0)),
-      Var([best_utilization], vBValue, getExpectedWaitingTimeFromAttraction(VectorItem(possible_attractions_options, 0))),
-      VectorForAllItems(possible_attractions_options,
-        Do(
-          Var([curr_utilization], vBValue, getExpectedWaitingTimeFromAttraction(v)),
-          If(curr_utilization < best_utilization,
-            Do(
-              best_choice := v,
-              best_utilization := curr_utilization
-            )
-          )
-        )
-      ),
-
-      VectorDestroy(possible_attractions_options),
-      setLabel([nextAttraction], best_choice, atom_visitor)
-    )
-  )
 )]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([indexPOI], [Various], 0, 0, [4DS[Do(
   
@@ -197010,74 +196907,6 @@ Do(
     ) { End of If }
   ) { End of Repeat}
 ) { End of Do }]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
-DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
-  Var([atom_visitor], vbValue, p(1)),
-  Var([ran_val], vbValue, Random(100)),
-  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
-  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
-  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
-  Var([p_eat], vbValue, 2),
-
-  { Planned exit time has passed: go back to the own entrance and leave the park }
-  if((t_curr > t_leave),
-    Do(
-      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
-      return
-    )
-  ),
-
-  { Higher chance to eat around lunch }
-  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
-
-  if((ran_val < p_eat),
-    { Visitor wants to eat }
-    setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
-
-    { Visitor wants to ride: pick an attraction by popularity }
-    Do(
-      Var([category], vbString),
-      Var([sum_popularity], vbValue, 0),
-      Var([curr_attraction_id], vbValue, 0),
-      Var([tries], vbValue, 0),
-      Var([found], vbValue, 0),
-
-      { At most 30 draws so it can never hang }
-      While(And(Not(found), tries < 30),
-        Do(
-          Inc(tries),
-          ran_val := Random(100),
-          sum_popularity := 0,
-          category := getCategory(Label([age], atom_visitor)),
-          Repeat(NRows(model),
-            Do(
-              If(
-                Not(CompareString(category, CellAsString(count, 15, model))),
-                continue { Skip different categories }
-              ), { End of If }
-              
-              curr_attraction_id := CellAsValue(count, 0, model),
-              sum_popularity := sum_popularity + CellAsValue(count, 10, model),
-              if((sum_popularity > ran_val),
-                Do(
-                  { Not allowed (age/height): try the next attraction in the table }
-                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), break),
-                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
-                  found := 1,
-                  break
-                )
-              )
-            )
-          )
-        )
-      ),
-
-      { No allowed attraction found: send the visitor home }
-      if(Not(found),
-        setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor)
-      )
-    )
-  )
-)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([dynamic_reports], [Various], 0, 0, [4DS[Do(
   {Sample the expected waiting time of every attraction and store it in AttractionReport:
    row 2 = running average (min), row 3 = current value (min)}
@@ -197183,6 +197012,191 @@ DefineFunction([initalize], [Various], 0, 0, [4DS[Do(
   dim([report_sample_cnt], vbValue, 0),
   SetTable(1, NRows(Model), tableAttractionUtilization),
   Repeat(NRows(Model), setCell(0, count, CellAsString(count, 1, Model), tableAttractionUtilization))
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([setEntryLabels], [Various], 0, 0, [4DS[Do(
+  SetLabel([hasFastPass], fastPass, i),
+  SetLabel([entryTime], Time, i),
+  SetLabel([exitTime], getExitTime, i),
+  SetLabel([age], getAge, i),
+  SetLabel([height], getHeight(Label([age], i)), i),
+  SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
+  setLabel([hasEaten], -1, i),
+  getAttractions
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([SetNextAttractionComplex], [Various], 1, 1, [4DS[Do(
+  {EnterDebugger(),}
+  Var([atom_visitor], vbValue, p(1)),
+  Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
+  Var([ran_val], vbValue, Random(100)),
+  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
+  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),      { set by getExitTime when the visitor was created }
+  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
+  Var([p_eat], vbValue, 2),
+
+  { Visitor's planned exit time has passed: go back to the own entrance and leave the park }
+  if((t_curr > t_leave),
+    Do(
+      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+      return
+    )
+  ),
+
+  { Higher chance to eat around lunch }
+  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+
+  if((ran_val < p_eat),
+    { Visitor wants to eat }
+    Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
+
+    { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }
+    Do(
+      Var([category], vbString),
+      Var([sum_popularity], vbValue, 0),
+      Var([curr_attraction_id], vbValue, 0),
+      Var([curr_probability], vbValue, 0),
+      Var([tries], vbValue, 0),
+      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [v1], vbValue)),
+      Var([possible_attractions_options], vBValue, VectorCreate(atom_visitor, [v2], vBValue)),
+
+      { Collect up to 3 different allowed attractions; stop after 30 passes so it can never hang }
+      While(And(VectorSize(possible_attractions_options) < 3, tries < 30),
+        Do(
+          Inc(tries),
+          category := getCategory(Label([age], atom_visitor)),
+          ran_val := Random(100),
+          sum_popularity := 0,
+          Repeat(NRows(model),
+            Do(
+              If(
+                Not(CompareString(category, CellAsString(count, 15, model))),
+                continue { Skip different categories }
+              ), { End of If }
+              
+              curr_attraction_id := CellAsValue(count, 0, model),
+              curr_probability := CellAsValue(count, 10, model),
+              sum_popularity := sum_popularity + curr_probability,
+              if((sum_popularity > ran_val),
+                Do(
+                  { Check if visitor can visit this attraction }
+                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), break),
+                  { Already pulled before }
+                  if(VectorAny(chosen_attractions_vector, curr_attraction_id), break),
+                  { Already one of the options }
+                  if(VectorAny(possible_attractions_options, curr_attraction_id), break),
+                  { Valid attraction found, add it to the possible options }
+                  VectorAdd(possible_attractions_options, curr_attraction_id),
+                  break
+                )
+              )
+            )
+          )
+        )
+      ),
+
+      VectorDestroy(chosen_attractions_vector),
+
+      { No allowed attraction found: send the visitor home }
+      If(VectorSize(possible_attractions_options) = 0,
+        Do(
+          VectorDestroy(possible_attractions_options),
+          setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+          Return
+        )
+      ),
+
+      { Choose the option with the shortest expected waiting time }
+      Var([best_choice], vBValue, VectorItem(possible_attractions_options, 0)),
+      Var([best_utilization], vBValue, getExpectedWaitingTimeFromAttraction(VectorItem(possible_attractions_options, 0))),
+      VectorForAllItems(possible_attractions_options,
+        Do(
+          Var([curr_utilization], vBValue, getExpectedWaitingTimeFromAttraction(v)),
+          If(curr_utilization < best_utilization,
+            Do(
+              best_choice := v,
+              best_utilization := curr_utilization
+            )
+          )
+        )
+      ),
+
+      VectorDestroy(possible_attractions_options),
+      setLabel([nextAttraction], best_choice, atom_visitor)
+    )
+  )
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
+  Var([atom_visitor], vbValue, p(1)),
+  Var([ran_val], vbValue, Random(100)),
+  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
+  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
+  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
+  Var([p_eat], vbValue, 2),
+
+  { Planned exit time has passed: go back to the own entrance and leave the park }
+  if((t_curr > t_leave),
+    Do(
+      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+      return
+    )
+  ),
+
+  { Higher chance to eat around lunch }
+  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+
+  if((ran_val < p_eat),
+    { Visitor wants to eat }
+    Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
+    
+    { Visitor wants to ride: pick an attraction by popularity }
+    Do(
+      Var([category], vbString),
+      Var([sum_popularity], vbValue, 0),
+      Var([curr_attraction_id], vbValue, 0),
+      Var([tries], vbValue, 0),
+      Var([found], vbValue, 0),
+
+      { At most 30 draws so it can never hang }
+      While(And(Not(found), tries < 30),
+        Do(
+          Inc(tries),
+          ran_val := Random(100),
+          sum_popularity := 0,
+          category := getCategory(Label([age], atom_visitor)),
+          Repeat(NRows(model),
+            Do(
+              If(
+                Not(CompareString(category, CellAsString(count, 15, model))),
+                continue { Skip different categories }
+              ), { End of If }
+              
+              curr_attraction_id := CellAsValue(count, 0, model),
+              sum_popularity := sum_popularity + CellAsValue(count, 10, model),
+              if((sum_popularity > ran_val),
+                Do(
+                  { Not allowed (age/height): try the next attraction in the table }
+                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), break),
+                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
+                  found := 1,
+                  break
+                )
+              )
+            )
+          )
+        )
+      ),
+
+      { No allowed attraction found: send the visitor home }
+      if(Not(found),
+        setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor)
+      )
+    )
+  )
 )]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
@@ -200737,70 +200751,73 @@ ConnectLoadAtoms(1, 102408, 1, 102410, 0);
 ConnectLoadAtoms(1, 102410, 0, 101082, 0);
 ConnectLoadAtoms(2, 102410, 0, 101094, 0);
 ConnectLoadAtoms(3, 102410, 0, 101088, 0);
+LoadEvent(10, 101082, 1, 0, 0, 0);
 LoadEvent(0, 101117, 1, 0, 0, 0);
-LoadEvent(0, 101123, 1, 0, 0, 0);
+LoadEvent(36869.4982603181, 101123, 1, 0, 0, 0);
 LoadEvent(0, 101159, 1, 0, 0, 0);
-LoadEvent(0, 101165, 1, 0, 0, 0);
+LoadEvent(13852.6341192167, 101165, 1, 0, 0, 0);
 LoadEvent(0, 101201, 1, 0, 0, 0);
-LoadEvent(0, 101207, 1, 0, 0, 0);
+LoadEvent(135169.104860564, 101207, 1, 0, 0, 0);
 LoadEvent(0, 101313, 1, 0, 0, 0);
-LoadEvent(0, 101319, 1, 0, 0, 0);
+LoadEvent(232337.944824388, 101319, 1, 0, 0, 0);
 LoadEvent(0, 101327, 1, 0, 0, 0);
-LoadEvent(0, 101333, 1, 0, 0, 0);
+LoadEvent(39188.3073225286, 101333, 1, 0, 0, 0);
 LoadEvent(0, 101341, 1, 0, 0, 0);
-LoadEvent(0, 101347, 1, 0, 0, 0);
+LoadEvent(1724.90742932518, 101347, 1, 0, 0, 0);
 LoadEvent(0, 100460, 1, 0, 0, 0);
-LoadEvent(0, 100465, 1, 0, 0, 0);
+LoadEvent(69294.1947235888, 100465, 1, 0, 0, 0);
 LoadEvent(0, 100637, 1, 0, 0, 0);
-LoadEvent(0, 100642, 1, 0, 0, 0);
+LoadEvent(24464.2132279039, 100642, 1, 0, 0, 0);
 LoadEvent(0, 101145, 1, 0, 0, 0);
-LoadEvent(0, 101151, 1, 0, 0, 0);
+LoadEvent(13600.4314697392, 101151, 1, 0, 0, 0);
 LoadEvent(0, 101243, 1, 0, 0, 0);
-LoadEvent(0, 101249, 1, 0, 0, 0);
+LoadEvent(52151.8693689244, 101249, 1, 0, 0, 0);
 LoadEvent(0, 101257, 1, 0, 0, 0);
-LoadEvent(0, 101263, 1, 0, 0, 0);
+LoadEvent(12438.6752129404, 101263, 1, 0, 0, 0);
 LoadEvent(0, 101299, 1, 0, 0, 0);
-LoadEvent(0, 101305, 1, 0, 0, 0);
+LoadEvent(30036.5335026961, 101305, 1, 0, 0, 0);
 LoadEvent(0, 101355, 1, 0, 0, 0);
-LoadEvent(0, 101361, 1, 0, 0, 0);
+LoadEvent(9724.67309635646, 101361, 1, 0, 0, 0);
 LoadEvent(0, 101369, 1, 0, 0, 0);
-LoadEvent(0, 101375, 1, 0, 0, 0);
+LoadEvent(13142.2913821917, 101375, 1, 0, 0, 0);
 LoadEvent(0, 101383, 1, 0, 0, 0);
-LoadEvent(0, 101389, 1, 0, 0, 0);
+LoadEvent(51483.5747493043, 101389, 1, 0, 0, 0);
 LoadEvent(0, 101397, 1, 0, 0, 0);
-LoadEvent(0, 101403, 1, 0, 0, 0);
+LoadEvent(232712.339344304, 101403, 1, 0, 0, 0);
 LoadEvent(0, 101411, 1, 0, 0, 0);
-LoadEvent(0, 101417, 1, 0, 0, 0);
+LoadEvent(123448.132544005, 101417, 1, 0, 0, 0);
 LoadEvent(0, 101425, 1, 0, 0, 0);
-LoadEvent(0, 101431, 1, 0, 0, 0);
+LoadEvent(220548.441019022, 101431, 1, 0, 0, 0);
 LoadEvent(0, 101439, 1, 0, 0, 0);
-LoadEvent(0, 101445, 1, 0, 0, 0);
+LoadEvent(18100.6486035155, 101445, 1, 0, 0, 0);
 LoadEvent(0, 100245, 1, 0, 0, 0);
-LoadEvent(0, 100250, 1, 0, 0, 0);
+LoadEvent(71262.569682495, 100250, 1, 0, 0, 0);
 LoadEvent(0, 100861, 1, 0, 0, 0);
-LoadEvent(0, 100866, 1, 0, 0, 0);
+LoadEvent(52778.0876175696, 100866, 1, 0, 0, 0);
 LoadEvent(0, 101131, 1, 0, 0, 0);
-LoadEvent(0, 101137, 1, 0, 0, 0);
+LoadEvent(7569.99227630968, 101137, 1, 0, 0, 0);
 LoadEvent(0, 101187, 1, 0, 0, 0);
-LoadEvent(0, 101193, 1, 0, 0, 0);
+LoadEvent(13687.7998013499, 101193, 1, 0, 0, 0);
 LoadEvent(0, 101229, 1, 0, 0, 0);
-LoadEvent(0, 101235, 1, 0, 0, 0);
+LoadEvent(94050.0235008095, 101235, 1, 0, 0, 0);
 LoadEvent(0, 101014, 1, 0, 0, 0);
-LoadEvent(0, 101019, 1, 0, 0, 0);
+LoadEvent(57972.3365320974, 101019, 1, 0, 0, 0);
 LoadEvent(0, 101271, 1, 0, 0, 0);
-LoadEvent(0, 101277, 1, 0, 0, 0);
+LoadEvent(107496.831842678, 101277, 1, 0, 0, 0);
 LoadEvent(0, 100015, 1, 0, 0, 0);
-LoadEvent(0, 100020, 1, 0, 0, 0);
+LoadEvent(64820.4359479652, 100020, 1, 0, 0, 0);
 LoadEvent(0, 100814, 1, 0, 0, 0);
-LoadEvent(0, 100819, 1, 0, 0, 0);
+LoadEvent(30729.0843976974, 100819, 1, 0, 0, 0);
+LoadEvent(10, 101094, 1, 0, 0, 0);
 LoadEvent(0, 101103, 1, 0, 0, 0);
-LoadEvent(0, 101109, 1, 0, 0, 0);
+LoadEvent(54683.3208552584, 101109, 1, 0, 0, 0);
 LoadEvent(0, 101173, 1, 0, 0, 0);
-LoadEvent(0, 101179, 1, 0, 0, 0);
+LoadEvent(97685.2193767942, 101179, 1, 0, 0, 0);
+LoadEvent(10, 101088, 1, 0, 0, 0);
 LoadEvent(0, 101215, 1, 0, 0, 0);
-LoadEvent(0, 101221, 1, 0, 0, 0);
+LoadEvent(131172.915226257, 101221, 1, 0, 0, 0);
 LoadEvent(0, 101285, 1, 0, 0, 0);
-LoadEvent(0, 101291, 1, 0, 0, 0);
+LoadEvent(382334.182742393, 101291, 1, 0, 0, 0);
 LoadEvent(0, 102407, 1, 0, 0, 0);
 LoadEvent(0, 102408, 1, 0, 0, 0);
 LoadEvent(0, 102409, 1, 0, 0, 0);

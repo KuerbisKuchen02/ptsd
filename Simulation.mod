@@ -195991,9 +195991,9 @@ SetAttribute(r(10), [setNextAttractionSimple_Att], vbVariant, [4DS[Do(
   ),
 
   { Higher chance to eat around lunch }
-  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
 
-  if((ran_val < p_eat),
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
     { Visitor wants to eat }
     Do(
       setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
@@ -196178,9 +196178,9 @@ SetAttribute(r(14), [SetNextAttractionComplex_Att], vbVariant, [4DS[Do(
   ),
 
   { Higher chance to eat around lunch }
-  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
 
-  if((ran_val < p_eat),
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
     { Visitor wants to eat }
     Do(
       setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
@@ -197042,9 +197042,9 @@ DefineFunction([SetNextAttractionComplex], [Various], 1, 1, [4DS[Do(
   ),
 
   { Higher chance to eat around lunch }
-  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
 
-  if((ran_val < p_eat),
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
     { Visitor wants to eat }
     Do(
       setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
@@ -197144,9 +197144,9 @@ DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
   ),
 
   { Higher chance to eat around lunch }
-  if((AND((Label([hasEaten], atom_visitor) = -1), (t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
 
-  if((ran_val < p_eat),
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
     { Visitor wants to eat }
     Do(
       setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
@@ -200753,71 +200753,71 @@ ConnectLoadAtoms(2, 102410, 0, 101094, 0);
 ConnectLoadAtoms(3, 102410, 0, 101088, 0);
 LoadEvent(10, 101082, 1, 0, 0, 0);
 LoadEvent(0, 101117, 1, 0, 0, 0);
-LoadEvent(36869.4982603181, 101123, 1, 0, 0, 0);
+LoadEvent(84684.915969988, 101123, 1, 0, 0, 0);
 LoadEvent(0, 101159, 1, 0, 0, 0);
-LoadEvent(13852.6341192167, 101165, 1, 0, 0, 0);
+LoadEvent(15106.6523972427, 101165, 1, 0, 0, 0);
 LoadEvent(0, 101201, 1, 0, 0, 0);
-LoadEvent(135169.104860564, 101207, 1, 0, 0, 0);
+LoadEvent(426261.423129739, 101207, 1, 0, 0, 0);
 LoadEvent(0, 101313, 1, 0, 0, 0);
-LoadEvent(232337.944824388, 101319, 1, 0, 0, 0);
+LoadEvent(38408.0652179049, 101319, 1, 0, 0, 0);
 LoadEvent(0, 101327, 1, 0, 0, 0);
-LoadEvent(39188.3073225286, 101333, 1, 0, 0, 0);
+LoadEvent(107302.803962758, 101333, 1, 0, 0, 0);
 LoadEvent(0, 101341, 1, 0, 0, 0);
-LoadEvent(1724.90742932518, 101347, 1, 0, 0, 0);
+LoadEvent(607380.093566403, 101347, 1, 0, 0, 0);
 LoadEvent(0, 100460, 1, 0, 0, 0);
-LoadEvent(69294.1947235888, 100465, 1, 0, 0, 0);
+LoadEvent(14296.6232751079, 100465, 1, 0, 0, 0);
 LoadEvent(0, 100637, 1, 0, 0, 0);
-LoadEvent(24464.2132279039, 100642, 1, 0, 0, 0);
+LoadEvent(156187.785202991, 100642, 1, 0, 0, 0);
 LoadEvent(0, 101145, 1, 0, 0, 0);
-LoadEvent(13600.4314697392, 101151, 1, 0, 0, 0);
+LoadEvent(7230.17983016044, 101151, 1, 0, 0, 0);
 LoadEvent(0, 101243, 1, 0, 0, 0);
-LoadEvent(52151.8693689244, 101249, 1, 0, 0, 0);
+LoadEvent(102589.612421041, 101249, 1, 0, 0, 0);
 LoadEvent(0, 101257, 1, 0, 0, 0);
-LoadEvent(12438.6752129404, 101263, 1, 0, 0, 0);
+LoadEvent(1147.68118326592, 101263, 1, 0, 0, 0);
 LoadEvent(0, 101299, 1, 0, 0, 0);
-LoadEvent(30036.5335026961, 101305, 1, 0, 0, 0);
+LoadEvent(63571.6640829322, 101305, 1, 0, 0, 0);
 LoadEvent(0, 101355, 1, 0, 0, 0);
-LoadEvent(9724.67309635646, 101361, 1, 0, 0, 0);
+LoadEvent(71674.1320863243, 101361, 1, 0, 0, 0);
 LoadEvent(0, 101369, 1, 0, 0, 0);
-LoadEvent(13142.2913821917, 101375, 1, 0, 0, 0);
+LoadEvent(91984.918693068, 101375, 1, 0, 0, 0);
 LoadEvent(0, 101383, 1, 0, 0, 0);
-LoadEvent(51483.5747493043, 101389, 1, 0, 0, 0);
+LoadEvent(348.054217389207, 101389, 1, 0, 0, 0);
 LoadEvent(0, 101397, 1, 0, 0, 0);
-LoadEvent(232712.339344304, 101403, 1, 0, 0, 0);
+LoadEvent(209753.551096198, 101403, 1, 0, 0, 0);
 LoadEvent(0, 101411, 1, 0, 0, 0);
-LoadEvent(123448.132544005, 101417, 1, 0, 0, 0);
+LoadEvent(78561.6391429369, 101417, 1, 0, 0, 0);
 LoadEvent(0, 101425, 1, 0, 0, 0);
-LoadEvent(220548.441019022, 101431, 1, 0, 0, 0);
+LoadEvent(112250.35516286, 101431, 1, 0, 0, 0);
 LoadEvent(0, 101439, 1, 0, 0, 0);
-LoadEvent(18100.6486035155, 101445, 1, 0, 0, 0);
+LoadEvent(16691.1005494132, 101445, 1, 0, 0, 0);
 LoadEvent(0, 100245, 1, 0, 0, 0);
-LoadEvent(71262.569682495, 100250, 1, 0, 0, 0);
+LoadEvent(89362.0231992593, 100250, 1, 0, 0, 0);
 LoadEvent(0, 100861, 1, 0, 0, 0);
-LoadEvent(52778.0876175696, 100866, 1, 0, 0, 0);
+LoadEvent(326695.166965225, 100866, 1, 0, 0, 0);
 LoadEvent(0, 101131, 1, 0, 0, 0);
-LoadEvent(7569.99227630968, 101137, 1, 0, 0, 0);
+LoadEvent(18911.6596531855, 101137, 1, 0, 0, 0);
 LoadEvent(0, 101187, 1, 0, 0, 0);
-LoadEvent(13687.7998013499, 101193, 1, 0, 0, 0);
+LoadEvent(40358.9427842874, 101193, 1, 0, 0, 0);
 LoadEvent(0, 101229, 1, 0, 0, 0);
-LoadEvent(94050.0235008095, 101235, 1, 0, 0, 0);
+LoadEvent(238884.606939832, 101235, 1, 0, 0, 0);
 LoadEvent(0, 101014, 1, 0, 0, 0);
-LoadEvent(57972.3365320974, 101019, 1, 0, 0, 0);
+LoadEvent(10807.9260227082, 101019, 1, 0, 0, 0);
 LoadEvent(0, 101271, 1, 0, 0, 0);
-LoadEvent(107496.831842678, 101277, 1, 0, 0, 0);
+LoadEvent(88442.1777427702, 101277, 1, 0, 0, 0);
 LoadEvent(0, 100015, 1, 0, 0, 0);
-LoadEvent(64820.4359479652, 100020, 1, 0, 0, 0);
+LoadEvent(69647.054736056, 100020, 1, 0, 0, 0);
 LoadEvent(0, 100814, 1, 0, 0, 0);
-LoadEvent(30729.0843976974, 100819, 1, 0, 0, 0);
+LoadEvent(92491.513593268, 100819, 1, 0, 0, 0);
 LoadEvent(10, 101094, 1, 0, 0, 0);
 LoadEvent(0, 101103, 1, 0, 0, 0);
-LoadEvent(54683.3208552584, 101109, 1, 0, 0, 0);
+LoadEvent(7814.86562823863, 101109, 1, 0, 0, 0);
 LoadEvent(0, 101173, 1, 0, 0, 0);
-LoadEvent(97685.2193767942, 101179, 1, 0, 0, 0);
+LoadEvent(93517.3234070444, 101179, 1, 0, 0, 0);
 LoadEvent(10, 101088, 1, 0, 0, 0);
 LoadEvent(0, 101215, 1, 0, 0, 0);
-LoadEvent(131172.915226257, 101221, 1, 0, 0, 0);
+LoadEvent(221435.38087767, 101221, 1, 0, 0, 0);
 LoadEvent(0, 101285, 1, 0, 0, 0);
-LoadEvent(382334.182742393, 101291, 1, 0, 0, 0);
+LoadEvent(79124.3751762032, 101291, 1, 0, 0, 0);
 LoadEvent(0, 102407, 1, 0, 0, 0);
 LoadEvent(0, 102408, 1, 0, 0, 0);
 LoadEvent(0, 102409, 1, 0, 0, 0);
