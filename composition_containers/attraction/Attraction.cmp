@@ -93,7 +93,15 @@ SetExprAtt([4Dscript], [1]);
 SetAtt([finishquant], 17);
 SetAtt([showcontents], 1);
 SetAtt([pack], 1);
-SetExprAtt([In2Trigger], [0]);
+SetExprAtt([In2Trigger], [4DS[Do(
+  {Count every visitor entering the attraction (channel 2) in the AttractionReport table}
+  Var([attId], vbValue, Value(TableFindString(Up(c), [id], 1, 2))),
+  Repeat(NRows(Model),
+    If(CellAsValue(count, 0, Model) = attId,
+      SetCell(1, count, CellAsValue(1, count, tableAttractionReport) + 1, tableAttractionReport)
+    )
+  )
+)]4DS]);
 SetAtt([columns], 1);
 SetAtt([3DIcon], 2);
 SetAtt([CutOffMode], 1);
@@ -447,7 +455,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], Model)), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], Model)), 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], up(c))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], up(c))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
