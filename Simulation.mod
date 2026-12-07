@@ -68,10 +68,10 @@ PreregisterFunction([getCategory], 1, 1);
 PreregisterFunction([dynamic_reports], 0, 0);
 PreregisterFunction([getExpectedWaitingTimeFromAttraction], 1, 1);
 PreregisterFunction([dynamic_reports_new], 0, 0);
-PreregisterFunction([initalize], 0, 0);
 PreregisterFunction([setEntryLabels], 0, 0);
 PreregisterFunction([SetNextAttractionComplex], 1, 1);
 PreregisterFunction([setNextAttractionSimple], 1, 1);
+PreregisterFunction([initalize], 0, 0);
 PreregisterFunction([meanAttractionDownTime_s], 0, 0);
 PreregisterFunction([fastPass], 0, 0);
 PreregisterFunction([age2], 0, 0);
@@ -143,7 +143,6 @@ LockSize(false);
 DisableIconRotation(false);
 SetTable(1, 32);
 CreateTableColumn(0, 64, [``
-1
 ]);
 CreateTableColumn(1, 64, [`Taron`
 0
@@ -152,7 +151,7 @@ CreateTableColumn(2, 0, [`F.L.Y`
 0
 ]);
 CreateTableColumn(3, 0, [`River Quest`
--1
+0
 ]);
 CreateTableColumn(4, 0, [`Black Mamba`
 0
@@ -197,7 +196,7 @@ CreateTableColumn(17, 0, [`Feng Ju Palace`
 0
 ]);
 CreateTableColumn(18, 0, [`Würmling Express`
-0
+-1
 ]);
 CreateTableColumn(19, 0, [`Deep in Africa - Adventure Trail`
 0
@@ -206,13 +205,13 @@ CreateTableColumn(20, 0, [`Pferdekarussel`
 0
 ]);
 CreateTableColumn(21, 0, [`Tittle Tattle Tree`
-0
+-1
 ]);
 CreateTableColumn(22, 0, [`Geister Rikscha`
 0
 ]);
 CreateTableColumn(23, 0, [`Wözls Wassertreter`
-0
+-1
 ]);
 CreateTableColumn(24, 0, [`Wirtls Taubenturm`
 0
@@ -230,13 +229,13 @@ CreateTableColumn(28, 0, [`Die fröhliche Bienchenjagd`
 0
 ]);
 CreateTableColumn(29, 0, [`Wözls Duck Washer`
--1
+0
 ]);
 CreateTableColumn(30, 0, [`Wolkes Luftpost`
 0
 ]);
 CreateTableColumn(31, 0, [`Wupis Wabi Wipper`
-0
+-1
 ]);
 CreateTableColumn(32, 0, [`Bumper Klumpen`
 0
@@ -56665,7 +56664,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -57202,7 +57201,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -57432,7 +57431,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -57581,7 +57580,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+22
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -57969,7 +57968,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -58199,7 +58198,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -58736,7 +58735,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -58966,7 +58965,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -59503,7 +59502,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -59733,7 +59732,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -60270,7 +60269,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -60500,7 +60499,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -61037,7 +61036,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -62928,7 +62927,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 011 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.8);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63095,7 +63094,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E022a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 25.9359219999999);
+SetAtt([TempMaxLoc], 29.135922);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63149,7 +63148,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E022a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999812);
+SetAtt([TempMaxLoc], 9.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63203,7 +63202,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E022a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999883);
+SetAtt([TempMaxLoc], 7.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63305,7 +63304,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E033b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15.9);
+SetAtt([TempMaxLoc], 15.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63570,7 +63569,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E054a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.9);
+SetAtt([TempMaxLoc], 18.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63672,7 +63671,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E013b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 28.8);
+SetAtt([TempMaxLoc], 28.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63726,7 +63725,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E013b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 26.761544);
+SetAtt([TempMaxLoc], 23.6120772168521);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63875,7 +63874,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E057a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.10000000000002);
+SetAtt([TempMaxLoc], 13.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -63929,7 +63928,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E057a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.099999999999967);
+SetAtt([TempMaxLoc], 12.1);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -64079,7 +64078,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 027 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -64193,7 +64192,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E081b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 62.8);
+SetAtt([TempMaxLoc], 62.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -64498,7 +64497,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E012b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -2.56877852322646E-13);
+SetAtt([TempMaxLoc], 36.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65018,7 +65017,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E024a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.9);
+SetAtt([TempMaxLoc], 18.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65370,7 +65369,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E053a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15.8);
+SetAtt([TempMaxLoc], 15.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65472,7 +65471,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E033a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.9);
+SetAtt([TempMaxLoc], 15);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65574,7 +65573,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 041 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.8);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65688,7 +65687,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E045a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.9);
+SetAtt([TempMaxLoc], 9.80000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -65789,7 +65788,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E048b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.9);
+SetAtt([TempMaxLoc], 6.52030182508904);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -66086,7 +66085,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E054b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.9);
+SetAtt([TempMaxLoc], 20.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -66497,7 +66496,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E053b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 4.9);
+SetAtt([TempMaxLoc], 4.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -67229,7 +67228,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E046b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.9);
+SetAtt([TempMaxLoc], 7.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -67492,7 +67491,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path to Bolles Flugschule 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.799999999999999);
+SetAtt([TempMaxLoc], 0.0999999999999994);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -68335,7 +68334,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E048a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.8);
+SetAtt([TempMaxLoc], 8.50000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -68870,7 +68869,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E049a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 16.2999999999994);
+SetAtt([TempMaxLoc], 64.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -68971,7 +68970,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Copy of Path E052b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.9);
+SetAtt([TempMaxLoc], 23.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -69337,7 +69336,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E049b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 67.4);
+SetAtt([TempMaxLoc], 67.1000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -69812,7 +69811,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E064b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.9);
+SetAtt([TempMaxLoc], 13.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70009,7 +70008,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E058b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.2999999999999);
+SetAtt([TempMaxLoc], 24.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70219,7 +70218,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E051a 01 (1)], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.9);
+SetAtt([TempMaxLoc], 13.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70273,7 +70272,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E051a 01 (1)], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8.84243848904891);
+SetAtt([TempMaxLoc], 7.90000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -70792,7 +70791,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Copy of Path E052a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.9);
+SetAtt([TempMaxLoc], 22.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -71103,7 +71102,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E056a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.9);
+SetAtt([TempMaxLoc], 9.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -71565,7 +71564,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 050 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72092,7 +72091,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E058a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999723);
+SetAtt([TempMaxLoc], 15.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72354,7 +72353,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path from Waffelbaeckerei 01 (1)], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.1);
+SetAtt([TempMaxLoc], 2.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72455,7 +72454,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Intersection 050 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72523,7 +72522,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Intersection 050 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72638,7 +72637,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 051 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.898266441636952);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72752,7 +72751,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E059b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999599);
+SetAtt([TempMaxLoc], 15.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -72806,7 +72805,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E059b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999848);
+SetAtt([TempMaxLoc], 8.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -73207,7 +73206,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E077a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 26.9);
+SetAtt([TempMaxLoc], 26.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -73408,7 +73407,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E076b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.9);
+SetAtt([TempMaxLoc], 17.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -83733,7 +83732,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -84211,7 +84210,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -94365,7 +94364,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -94843,7 +94842,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -95074,7 +95073,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -95611,7 +95610,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -95841,7 +95840,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -96378,7 +96377,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -96608,7 +96607,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -96757,7 +96756,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-1
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -97145,7 +97144,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -97375,7 +97374,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -97524,7 +97523,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+1
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -97912,7 +97911,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -98142,7 +98141,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -98679,7 +98678,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -98909,7 +98908,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -99446,7 +99445,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -99676,7 +99675,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -100213,7 +100212,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -100443,7 +100442,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -100980,7 +100979,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -101210,7 +101209,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -101747,7 +101746,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -101977,7 +101976,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -102514,7 +102513,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -102744,7 +102743,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -103281,7 +103280,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -104120,7 +104119,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E094b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 26.9);
+SetAtt([TempMaxLoc], 26.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -104222,7 +104221,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E091b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.9);
+SetAtt([TempMaxLoc], 6.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -104330,7 +104329,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E091b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.3);
+SetAtt([TempMaxLoc], 5.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105043,7 +105042,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E090a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 42.747727);
+SetAtt([TempMaxLoc], 43.447727);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105097,7 +105096,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.7);
+SetAtt([TempMaxLoc], 24.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105150,7 +105149,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 49.404581);
+SetAtt([TempMaxLoc], 50.104581);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105204,7 +105203,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090a 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27.2);
+SetAtt([TempMaxLoc], 27.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105406,7 +105405,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Wakobato 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8.6);
+SetAtt([TempMaxLoc], 8.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105678,7 +105677,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E088a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 53.8);
+SetAtt([TempMaxLoc], 53.4412845506978);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105834,7 +105833,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E067a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.9);
+SetAtt([TempMaxLoc], 23.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -105990,7 +105989,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E062b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.9);
+SetAtt([TempMaxLoc], 14.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106044,7 +106043,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.9);
+SetAtt([TempMaxLoc], 18.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106098,7 +106097,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E062b 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 4.9);
+SetAtt([TempMaxLoc], 4.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106200,7 +106199,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Wolkes Luftpost 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.06778402403);
+SetAtt([TempMaxLoc], 13.96778402403);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106301,7 +106300,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Wolkes Luftpost 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.9);
+SetAtt([TempMaxLoc], 13.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -106707,7 +106706,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Wözls Wassertreter 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2.7);
+SetAtt([TempMaxLoc], 2.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108062,7 +108061,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E088b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 54.9);
+SetAtt([TempMaxLoc], 53.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108115,7 +108114,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E088b 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 15.9);
+SetAtt([TempMaxLoc], 15.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -108467,7 +108466,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E089a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2.9);
+SetAtt([TempMaxLoc], 2.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109028,7 +109027,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E092a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.3570830446769);
+SetAtt([TempMaxLoc], 17.2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109081,7 +109080,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E092a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.2);
+SetAtt([TempMaxLoc], 13.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109285,7 +109284,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Crazy Bats 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.9);
+SetAtt([TempMaxLoc], 4.21404283709877);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109502,7 +109501,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E091a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.9);
+SetAtt([TempMaxLoc], 17.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109555,7 +109554,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E091a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.2);
+SetAtt([TempMaxLoc], 5.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109609,7 +109608,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E091a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.9);
+SetAtt([TempMaxLoc], 5.1);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109765,7 +109764,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Würmling Express 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.9);
+SetAtt([TempMaxLoc], 7.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109867,7 +109866,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E090b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 29.4);
+SetAtt([TempMaxLoc], 29.2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109921,7 +109920,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 50.104581);
+SetAtt([TempMaxLoc], 49.804581);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -109975,7 +109974,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.9);
+SetAtt([TempMaxLoc], 21.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110029,7 +110028,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E090b 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 43.447727);
+SetAtt([TempMaxLoc], 43.247727);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110131,7 +110130,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Würmling Express 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.8);
+SetAtt([TempMaxLoc], 7.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110234,7 +110233,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 070 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.8);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110554,7 +110553,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E093a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.9);
+SetAtt([TempMaxLoc], 14.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110704,7 +110703,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 071 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.899999999656575);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -110912,7 +110911,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E093b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.9);
+SetAtt([TempMaxLoc], 14.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -111014,7 +111013,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E094a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.9);
+SetAtt([TempMaxLoc], 23.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -111068,7 +111067,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E094a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.25436546294644);
+SetAtt([TempMaxLoc], 1.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -123687,7 +123686,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -124165,7 +124164,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -124951,7 +124950,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E024b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.9);
+SetAtt([TempMaxLoc], 19.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -125254,7 +125253,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E061a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.9);
+SetAtt([TempMaxLoc], 6.30000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -125308,7 +125307,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E061a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.461553);
+SetAtt([TempMaxLoc], 16.661553);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -125410,7 +125409,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to F.L.Y 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.9);
+SetAtt([TempMaxLoc], 1.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -125559,7 +125558,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from F.L.Y 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.9);
+SetAtt([TempMaxLoc], 0.199999999999999);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -125778,7 +125777,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E061b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.9);
+SetAtt([TempMaxLoc], 18.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -135209,7 +135208,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -135687,7 +135686,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -135918,7 +135917,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -136455,7 +136454,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -136685,7 +136684,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -137222,7 +137221,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -137452,7 +137451,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -137989,7 +137988,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -139994,7 +139993,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E034a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.100000000000012);
+SetAtt([TempMaxLoc], 7.81747139714945);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -140150,7 +140149,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E072a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999883);
+SetAtt([TempMaxLoc], 7.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -140508,7 +140507,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E065a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.60000000000001);
+SetAtt([TempMaxLoc], 10.050788439429);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -140670,7 +140669,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E065a 02 (1)], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 28.9);
+SetAtt([TempMaxLoc], 27.599791085458);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -140724,7 +140723,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E065a 02 (2)], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2.10000000000001);
+SetAtt([TempMaxLoc], 5.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -140988,7 +140987,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 009 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141102,7 +141101,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E003a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 47.3);
+SetAtt([TempMaxLoc], 46.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141203,7 +141202,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E005a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -4.37150315946155E-14);
+SetAtt([TempMaxLoc], 21.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141257,7 +141256,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E005a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999865);
+SetAtt([TempMaxLoc], 17.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141311,7 +141310,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E005a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0507579999999674);
+SetAtt([TempMaxLoc], 13.649242);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141677,7 +141676,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E006a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 31.9);
+SetAtt([TempMaxLoc], 29.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141880,7 +141879,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E016a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.7);
+SetAtt([TempMaxLoc], 12.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -141982,7 +141981,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E041b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 50.9);
+SetAtt([TempMaxLoc], 50.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -142089,7 +142088,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E041b 06], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.9);
+SetAtt([TempMaxLoc], 12.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -142197,7 +142196,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E041b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8.2);
+SetAtt([TempMaxLoc], 8.1);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -142621,7 +142620,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E082a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.1);
+SetAtt([TempMaxLoc], 12.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -142967,7 +142966,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 022 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -143339,7 +143338,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E063a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -4.37150315946155E-14);
+SetAtt([TempMaxLoc], 21.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -143751,7 +143750,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E003b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 19.9999999999996);
+SetAtt([TempMaxLoc], 46.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144008,7 +144007,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E042a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.8);
+SetAtt([TempMaxLoc], 18.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144062,7 +144061,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E042a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 26.8);
+SetAtt([TempMaxLoc], 26.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144115,7 +144114,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E042a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.9);
+SetAtt([TempMaxLoc], 11.2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144486,7 +144485,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E023b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.0999999999999);
+SetAtt([TempMaxLoc], 26.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144636,7 +144635,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 039 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.8);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144750,7 +144749,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E079b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 31.9);
+SetAtt([TempMaxLoc], 31.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -144899,7 +144898,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E015b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 24.9);
+SetAtt([TempMaxLoc], 24.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145001,7 +145000,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E019b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.8);
+SetAtt([TempMaxLoc], 18.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145150,7 +145149,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 053 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145311,7 +145310,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E064a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999919);
+SetAtt([TempMaxLoc], 6.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145365,7 +145364,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E064a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -4.37150315946155E-14);
+SetAtt([TempMaxLoc], 21.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145527,7 +145526,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Copy of Path E064a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.9);
+SetAtt([TempMaxLoc], 1.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145635,7 +145634,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E064a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -2.95041768794135E-14);
+SetAtt([TempMaxLoc], 20.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145689,7 +145688,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E064a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.099999999999967);
+SetAtt([TempMaxLoc], 13.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145791,7 +145790,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E063b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.9);
+SetAtt([TempMaxLoc], 21.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -145892,7 +145891,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Intersection 053 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -146338,7 +146337,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E065b 01 (1)], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -1.4319101460103E-13);
+SetAtt([TempMaxLoc], 28.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -146541,7 +146540,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E066a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 14.6999999999999);
+SetAtt([TempMaxLoc], 19.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -146914,7 +146913,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E072b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.8);
+SetAtt([TempMaxLoc], 21.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147020,7 +147019,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E072b 01 (1)], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -2.56877852322646E-13);
+SetAtt([TempMaxLoc], 36.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147073,7 +147072,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E072b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999812);
+SetAtt([TempMaxLoc], 9.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147268,7 +147267,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Intersection 059 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147647,7 +147646,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E079a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 31.7);
+SetAtt([TempMaxLoc], 31.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147749,7 +147748,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Chiapas - DIE Wasserbahn 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3.4);
+SetAtt([TempMaxLoc], 3.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -147802,7 +147801,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path from Chiapas - DIE Wasserbahn 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3.9);
+SetAtt([TempMaxLoc], 3.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -153024,7 +153023,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -153174,7 +153173,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-0
+1
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -153328,7 +153327,7 @@ SetAtt([3DIcon], 2);
 SetAtt([ShowContents], 1);
 SetAtt([FittingContentCount], 0);
 SetAtt([NameLength3D], 11);
-SetAtomSettings([], 12615680, 4272);
+SetAtomSettings([], 12615680, 1200);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\queue.bmp]), [queue]));
 SetMaterial(
@@ -153503,7 +153502,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -153734,7 +153733,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -153883,7 +153882,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-1
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -154271,7 +154270,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -155674,7 +155673,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 006 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -155789,7 +155788,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E017a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.048429);
+SetAtt([TempMaxLoc], 17.848429);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -155891,7 +155890,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E021b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27.873478);
+SetAtt([TempMaxLoc], 27.973478);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -156101,7 +156100,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E075b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.8);
+SetAtt([TempMaxLoc], 18.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -156412,7 +156411,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E020b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.3);
+SetAtt([TempMaxLoc], 21.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -156615,7 +156614,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E017b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 10.648429);
+SetAtt([TempMaxLoc], 18.048429);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -156859,7 +156858,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 021 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -156974,7 +156973,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E021a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0265220000001289);
+SetAtt([TempMaxLoc], 27.973478);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -157080,7 +157079,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Copy of Path E021a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -6.38378239159465E-16);
+SetAtt([TempMaxLoc], 0.841330000203914);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -157337,7 +157336,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E022b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.9);
+SetAtt([TempMaxLoc], 9.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -157499,7 +157498,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E022b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.7);
+SetAtt([TempMaxLoc], 7.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -157648,7 +157647,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E009a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.9);
+SetAtt([TempMaxLoc], 17.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -157797,7 +157796,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Intersection 021 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158130,7 +158129,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E074a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.2999999999999);
+SetAtt([TempMaxLoc], 25.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158184,7 +158183,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E074a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0348290000003726);
+SetAtt([TempMaxLoc], 43.365171);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158286,7 +158285,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E042b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.7);
+SetAtt([TempMaxLoc], 23.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158340,7 +158339,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E042b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.9);
+SetAtt([TempMaxLoc], 17.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158394,7 +158393,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E042b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.9);
+SetAtt([TempMaxLoc], 8.50000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158448,7 +158447,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E042b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 12.9);
+SetAtt([TempMaxLoc], 12.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158502,7 +158501,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E042b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.8);
+SetAtt([TempMaxLoc], 9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158809,7 +158808,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 026 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -158963,7 +158962,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E009b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999865);
+SetAtt([TempMaxLoc], 17.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159065,7 +159064,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E012a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 36.8);
+SetAtt([TempMaxLoc], 36.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159167,7 +159166,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E005b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.749242);
+SetAtt([TempMaxLoc], 13.649242);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159221,7 +159220,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E005b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 18.8);
+SetAtt([TempMaxLoc], 18.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159275,7 +159274,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E005b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 20.8936795062616);
+SetAtt([TempMaxLoc], 19.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159378,7 +159377,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 060 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -0.0999999999999999);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159634,7 +159633,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E075a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], -6.38378239159465E-16);
+SetAtt([TempMaxLoc], 17.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159736,7 +159735,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E074b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 44.665171);
+SetAtt([TempMaxLoc], 44.965171);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -159790,7 +159789,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E074b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 27.6);
+SetAtt([TempMaxLoc], 27.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -160136,7 +160135,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E081a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 49.0999999999998);
+SetAtt([TempMaxLoc], 60.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -173722,7 +173721,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -174200,7 +174199,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -176564,7 +176563,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -177042,7 +177041,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -178419,7 +178418,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E039a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.9);
+SetAtt([TempMaxLoc], 6.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -178473,7 +178472,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E039a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.7);
+SetAtt([TempMaxLoc], 13.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -178832,7 +178831,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Raik 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3.81072301154834);
+SetAtt([TempMaxLoc], 4.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -178935,7 +178934,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 015 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.8);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -179152,7 +179151,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E027a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.9);
+SetAtt([TempMaxLoc], 23.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -179355,7 +179354,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.9);
+SetAtt([TempMaxLoc], 23.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -179409,7 +179408,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 29.9);
+SetAtt([TempMaxLoc], 29.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -179729,7 +179728,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E032b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 41.9);
+SetAtt([TempMaxLoc], 41.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -179782,7 +179781,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E032b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 48.9);
+SetAtt([TempMaxLoc], 48.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -180515,7 +180514,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E028a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 25.9);
+SetAtt([TempMaxLoc], 25.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -180775,7 +180774,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E083b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.9);
+SetAtt([TempMaxLoc], 6.88059900913892);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -180829,7 +180828,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E083b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8.9);
+SetAtt([TempMaxLoc], 8.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -180883,7 +180882,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E083b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 31.9999999999997);
+SetAtt([TempMaxLoc], 50.5532073379532);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -181526,7 +181525,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E083a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 47.9);
+SetAtt([TempMaxLoc], 47.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -181580,7 +181579,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E083a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 8.9);
+SetAtt([TempMaxLoc], 8.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -181633,7 +181632,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E083a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.9);
+SetAtt([TempMaxLoc], 9.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -182057,7 +182056,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Input], 1, false);
 SetAtt([Speed], 100);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1);
+SetAtt([TempMaxLoc], 1.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -182362,7 +182361,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -182899,7 +182898,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -183129,7 +183128,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -183278,7 +183277,7 @@ CreateTableColumn(0, 64, [``
 1
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-1
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -183387,7 +183386,7 @@ SetAtt([blocked], 0);
 SetExprAtt([sendto], [4DS[{.~1|~if(Att([Available], AtomByName([AttractionStatus], up(c))), 1, 2)~.}if(Att([Available], AtomByName([AttractionStatus], up(c))), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
-SetAtt([tmp], 0);
+SetAtt([tmp], 16.2098135047709);
 SetAtt([inputopen], 0);
 SetAtt([Use_Physical], 1);
 SetAtt([IsConveyor], 14);
@@ -183666,7 +183665,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -184252,7 +184251,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E036a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 36.9);
+SetAtt([TempMaxLoc], 34.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -184564,7 +184563,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E036b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 36.9);
+SetAtt([TempMaxLoc], 36.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -184719,7 +184718,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 23.8);
+SetAtt([TempMaxLoc], 23.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -184773,7 +184772,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E011b 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3.4);
+SetAtt([TempMaxLoc], 3.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -184875,7 +184874,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Mystery 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 2.9);
+SetAtt([TempMaxLoc], 2.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185031,7 +185030,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E085b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.9);
+SetAtt([TempMaxLoc], 0.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185282,7 +185281,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E031b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 37.8);
+SetAtt([TempMaxLoc], 37.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185384,7 +185383,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E035a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 64.8);
+SetAtt([TempMaxLoc], 64.5);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185581,7 +185580,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path to Mystery Castle 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 5.9);
+SetAtt([TempMaxLoc], 5.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185682,7 +185681,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E085a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.9);
+SetAtt([TempMaxLoc], 17.2);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185736,7 +185735,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E085a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.7);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -185885,7 +185884,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Mystery Castle 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 6.2);
+SetAtt([TempMaxLoc], 6.4);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -186567,7 +186566,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -187104,7 +187103,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -187334,7 +187333,7 @@ SetExprAtt([nr unpack products], [content(first(c))]);
 SetExprAtt([cycletime], [0]);
 SetAtt([curunpack], 0);
 SetExprAtt([entrytrigger], [0]);
-SetExprAtt([exittrigger], [0]);
+SetExprAtt([exittrigger], [4DS[Do(Var([ridesRef], vbValue, AtomDataContainer([attractions], i)), Var([rideId], vbValue, Label([nextAttraction], i)), HashMapSetItem(ridesRef, rideId, HashMapItem(ridesRef, rideId) + 1))]4DS]);
 SetExprAtt([exitpackagetrigger], [0]);
 SetExprAtt([instrategy], [{.openallic(c)|1. Any inputchannel.}openallic(c)]);
 SetAtt([3DIcon], 2);
@@ -187871,7 +187870,7 @@ SetAtt([totblocked], 0);
 SetExprAtt([entrytrigger], [0]);
 SetExprAtt([exittrigger], [0]);
 SetAtt([blocked], 0);
-SetExprAtt([sendto], [4DS[{.~1|~If(Label([hasFastPass], first(c)) = 1, 1, 2)~.}If(Label([hasFastPass], first(c)) = 1, 1, 2)]4DS]);
+SetExprAtt([sendto], [4DS[{.~1|~If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)~.}If(And(Label([hasFastPass], first(c)) = 1, HashMapItem(AtomDataContainer([attractions], first(c)), Label([nextAttraction], first(c))) = 0), 1, 2)]4DS]);
 SetAtt([disp cont], 1);
 SetAtt([curcap], 10000);
 SetAtt([tmp], 0);
@@ -189145,7 +189144,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E044b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 9.8);
+SetAtt([TempMaxLoc], 9.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189360,7 +189359,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E044b 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 3.80000000000001);
+SetAtt([TempMaxLoc], 3.70000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189664,7 +189663,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E031a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 38.9);
+SetAtt([TempMaxLoc], 38.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -189961,7 +189960,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Intersection 001 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.899999999656575);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190312,7 +190311,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E041a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 30.7);
+SetAtt([TempMaxLoc], 28.3);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190366,7 +190365,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E041a 04], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 49.9);
+SetAtt([TempMaxLoc], 49.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190420,7 +190419,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E041a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 64.9);
+SetAtt([TempMaxLoc], 64.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190576,7 +190575,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E029a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.8);
+SetAtt([TempMaxLoc], 11.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190630,7 +190629,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E029a 02], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 10.8);
+SetAtt([TempMaxLoc], 10.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190732,7 +190731,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E008b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.9);
+SetAtt([TempMaxLoc], 13.1);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -190996,7 +190995,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E016b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 11.9);
+SetAtt([TempMaxLoc], 11.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191206,7 +191205,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Copy of Path E030a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.1);
+SetAtt([TempMaxLoc], 6.00000000000001);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191572,7 +191571,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E008a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 13.9);
+SetAtt([TempMaxLoc], 13.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191823,7 +191822,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E014b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 44.9);
+SetAtt([TempMaxLoc], 44.6);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -191973,7 +191972,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E014a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 44.8);
+SetAtt([TempMaxLoc], 44.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -192284,7 +192283,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E030b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 21.8);
+SetAtt([TempMaxLoc], 21.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -192648,7 +192647,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, Up(s), [Path E032a 03], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.8);
+SetAtt([TempMaxLoc], 7.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -193020,7 +193019,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E087b 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.9);
+SetAtt([TempMaxLoc], 17.7);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -193737,7 +193736,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E037a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 7.7);
+SetAtt([TempMaxLoc], 7.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -194985,7 +194984,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Intersection 066 Center], 1, false);
 SetExprAtt([Speed], [100]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0.8);
+SetAtt([TempMaxLoc], 0.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -195356,7 +195355,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path E087a 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 17.9);
+SetAtt([TempMaxLoc], 17.8);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -195458,7 +195457,7 @@ if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inhe
 CreateAtom(a, s, [Path from Geister Rikscha 01], 1, false);
 SetExprAtt([Speed], [walkingSpeed]);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 1.7);
+SetAtt([TempMaxLoc], 1.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
@@ -196982,37 +196981,6 @@ DefineFunction([dynamic_reports_new], [Various], 0, 0, [4DS[Do(
   ) { End of Repeat }
 ) { End of Do }
 ]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
-DefineFunction([initalize], [Various], 0, 0, [4DS[Do(
-  ReadTableFromFile(Model, [C:\Temp\ptsd\data\ptsd.csv], [;]),
-  ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
-  indexPOI,
-  dim([schedule], vbString, [LongHour]),
-  connectSchedule,
-  checkConveyors,
-  setTrainCapacities,
-  dim([setNextAttractionAlgo], vBValue, 0),
-  {Walking speed of the visitors on all path conveyors: 1.3 m/s, the layout has 1.011 ED units per metre}
-  dim([walkingSpeed], vbValue, 10.3 * 1.011),
-  dim([maxVisitors], vbValue, 7000),
-  dim([tableAttractionCategoryProbabilities], vbAtom, AtomByName([AttractionCategoryProbabilities], Model)),
-  dim([tableAttractionUtilization], vbAtom, AtomByName([AttractionUtilization], Model)),
-  dim([tableAttractionReport], vbAtom, AtomByName([AttractionReport], Model)),
-  SetTable(3, NRows(Model), tableAttractionReport),
-  setCell(0, 0, [Data key], tableAttractionReport),
-  setCell(1, 0, [Visitors entered], tableAttractionReport),
-  setCell(2, 0, [Avg waiting time (min)], tableAttractionReport),
-  setCell(3, 0, [Current waiting time (min)], tableAttractionReport),
-  Repeat(NRows(Model), Do(
-    setCell(0, count, CellAsString(count, 1, Model), tableAttractionReport),
-    setCell(1, count, 0, tableAttractionReport),
-    setCell(2, count, 0, tableAttractionReport),
-    setCell(3, count, 0, tableAttractionReport)
-  )),
-  dim([report_row_cnt], vbValue, 0),
-  dim([report_sample_cnt], vbValue, 0),
-  SetTable(1, NRows(Model), tableAttractionUtilization),
-  Repeat(NRows(Model), setCell(0, count, CellAsString(count, 1, Model), tableAttractionUtilization))
-)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([setEntryLabels], [Various], 0, 0, [4DS[Do(
   SetLabel([hasFastPass], fastPass, i),
   SetLabel([entryTime], Time, i),
@@ -197197,6 +197165,37 @@ DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
       )
     )
   )
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([initalize], [Various], 0, 0, [4DS[Do(
+  ReadTableFromFile(Model, [C:\Temp\ptsd\data\ptsd.csv], [;]),
+  ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
+  indexPOI,
+  dim([schedule], vbString, [LongHour]),
+  connectSchedule,
+  checkConveyors,
+  setTrainCapacities,
+  dim([setNextAttractionAlgo], vBValue, 0),
+  {Walking speed of the visitors on all path conveyors: 1.3 m/s, the layout has 1.011 ED units per metre}
+  dim([walkingSpeed], vbValue, 10.3 * 1.011),
+  dim([maxVisitors], vbValue, 7000),
+  dim([tableAttractionCategoryProbabilities], vbAtom, AtomByName([AttractionCategoryProbabilities], Model)),
+  dim([tableAttractionUtilization], vbAtom, AtomByName([AttractionUtilization], Model)),
+  dim([tableAttractionReport], vbAtom, AtomByName([AttractionReport], Model)),
+  SetTable(3, NRows(Model), tableAttractionReport),
+  setCell(0, 0, [Data key], tableAttractionReport),
+  setCell(1, 0, [Visitors entered], tableAttractionReport),
+  setCell(2, 0, [Avg waiting time (min)], tableAttractionReport),
+  setCell(3, 0, [Current waiting time (min)], tableAttractionReport),
+  Repeat(NRows(Model), Do(
+    setCell(0, count, CellAsString(count, 1, Model), tableAttractionReport),
+    setCell(1, count, 0, tableAttractionReport),
+    setCell(2, count, 0, tableAttractionReport),
+    setCell(3, count, 0, tableAttractionReport)
+  )),
+  dim([report_row_cnt], vbValue, 0),
+  dim([report_sample_cnt], vbValue, 0),
+  SetTable(1, NRows(Model), tableAttractionUtilization),
+  Repeat(NRows(Model), setCell(0, count, CellAsString(count, 1, Model), tableAttractionUtilization))
 )]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
@@ -197449,9 +197448,9 @@ CreateAtom(a, Up(s), [meanAttractionDownTime_s], 1, false);
 Set(OnInit, [4DS[Dim([refDist_meanAttractionDownTime_s], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [meanAttractionDownTime_s]);
 SetAtt([nrrecords], 3);
-SetAtt([randomnr], 22.5088922524214);
+SetAtt([randomnr], 89.4328528471455);
 SetAtt([flag], 1);
-SetAtt([value], 1200);
+SetAtt([value], 21600);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
 SetTextAtt([oldname], [meanAttractionDownTime_sa]);
 SetAtt([textflag], 0);
@@ -197526,7 +197525,7 @@ CreateAtom(a, Up(s), [fastPass], 1, false);
 Set(OnInit, [4DS[Dim([refDist_fastPass], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [fastPass]);
 SetAtt([nrrecords], 2);
-SetAtt([randomnr], 95.6028799778921);
+SetAtt([randomnr], 99.6106102573216);
 SetAtt([flag], 1);
 SetAtt([value], 2);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
@@ -197600,9 +197599,9 @@ CreateAtom(a, Up(s), [age2], 1, false);
 Set(OnInit, [4DS[Dim([refDist_age2], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [age2]);
 SetAtt([nrrecords], 21);
-SetAtt([randomnr], 79.284515185985);
+SetAtt([randomnr], 89.1727854432605);
 SetAtt([flag], 1);
-SetAtt([value], 35);
+SetAtt([value], 45);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
 SetTextAtt([oldname], [age3]);
 SetAtt([textflag], 0);
@@ -197931,9 +197930,9 @@ CreateTableColumn(0, 64, [``
 3
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
-2
-2
-2
+0
+0
+0
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
@@ -200753,71 +200752,71 @@ ConnectLoadAtoms(2, 102410, 0, 101094, 0);
 ConnectLoadAtoms(3, 102410, 0, 101088, 0);
 LoadEvent(10, 101082, 1, 0, 0, 0);
 LoadEvent(0, 101117, 1, 0, 0, 0);
-LoadEvent(84684.915969988, 101123, 1, 0, 0, 0);
+LoadEvent(4548.82434251433, 101123, 1, 0, 0, 0);
 LoadEvent(0, 101159, 1, 0, 0, 0);
-LoadEvent(15106.6523972427, 101165, 1, 0, 0, 0);
+LoadEvent(136635.276330692, 101165, 1, 0, 0, 0);
 LoadEvent(0, 101201, 1, 0, 0, 0);
-LoadEvent(426261.423129739, 101207, 1, 0, 0, 0);
+LoadEvent(42786.7220801683, 101207, 1, 0, 0, 0);
 LoadEvent(0, 101313, 1, 0, 0, 0);
-LoadEvent(38408.0652179049, 101319, 1, 0, 0, 0);
+LoadEvent(404059.248913005, 101319, 1, 0, 0, 0);
 LoadEvent(0, 101327, 1, 0, 0, 0);
-LoadEvent(107302.803962758, 101333, 1, 0, 0, 0);
+LoadEvent(347721.465966398, 101333, 1, 0, 0, 0);
 LoadEvent(0, 101341, 1, 0, 0, 0);
-LoadEvent(607380.093566403, 101347, 1, 0, 0, 0);
+LoadEvent(13823.8238035481, 101347, 1, 0, 0, 0);
 LoadEvent(0, 100460, 1, 0, 0, 0);
-LoadEvent(14296.6232751079, 100465, 1, 0, 0, 0);
+LoadEvent(1357.93785237213, 100465, 1, 0, 0, 0);
 LoadEvent(0, 100637, 1, 0, 0, 0);
-LoadEvent(156187.785202991, 100642, 1, 0, 0, 0);
+LoadEvent(30997.8821970256, 100642, 1, 0, 0, 0);
 LoadEvent(0, 101145, 1, 0, 0, 0);
-LoadEvent(7230.17983016044, 101151, 1, 0, 0, 0);
+LoadEvent(12299.2422552069, 101151, 1, 0, 0, 0);
 LoadEvent(0, 101243, 1, 0, 0, 0);
-LoadEvent(102589.612421041, 101249, 1, 0, 0, 0);
+LoadEvent(63476.0058868013, 101249, 1, 0, 0, 0);
 LoadEvent(0, 101257, 1, 0, 0, 0);
-LoadEvent(1147.68118326592, 101263, 1, 0, 0, 0);
+LoadEvent(24367.4377560983, 101263, 1, 0, 0, 0);
 LoadEvent(0, 101299, 1, 0, 0, 0);
-LoadEvent(63571.6640829322, 101305, 1, 0, 0, 0);
+LoadEvent(85657.2476832603, 101305, 1, 0, 0, 0);
 LoadEvent(0, 101355, 1, 0, 0, 0);
-LoadEvent(71674.1320863243, 101361, 1, 0, 0, 0);
+LoadEvent(841.379586751672, 101361, 1, 0, 0, 0);
 LoadEvent(0, 101369, 1, 0, 0, 0);
-LoadEvent(91984.918693068, 101375, 1, 0, 0, 0);
+LoadEvent(70598.7350871683, 101375, 1, 0, 0, 0);
 LoadEvent(0, 101383, 1, 0, 0, 0);
-LoadEvent(348.054217389207, 101389, 1, 0, 0, 0);
+LoadEvent(73606.2334393993, 101389, 1, 0, 0, 0);
 LoadEvent(0, 101397, 1, 0, 0, 0);
-LoadEvent(209753.551096198, 101403, 1, 0, 0, 0);
+LoadEvent(565867.27714043, 101403, 1, 0, 0, 0);
 LoadEvent(0, 101411, 1, 0, 0, 0);
-LoadEvent(78561.6391429369, 101417, 1, 0, 0, 0);
+LoadEvent(264690.080873498, 101417, 1, 0, 0, 0);
 LoadEvent(0, 101425, 1, 0, 0, 0);
-LoadEvent(112250.35516286, 101431, 1, 0, 0, 0);
+LoadEvent(91342.9739905271, 101431, 1, 0, 0, 0);
 LoadEvent(0, 101439, 1, 0, 0, 0);
-LoadEvent(16691.1005494132, 101445, 1, 0, 0, 0);
+LoadEvent(479163.709365438, 101445, 1, 0, 0, 0);
 LoadEvent(0, 100245, 1, 0, 0, 0);
-LoadEvent(89362.0231992593, 100250, 1, 0, 0, 0);
+LoadEvent(90250.3494560301, 100250, 1, 0, 0, 0);
 LoadEvent(0, 100861, 1, 0, 0, 0);
-LoadEvent(326695.166965225, 100866, 1, 0, 0, 0);
+LoadEvent(273933.824784481, 100866, 1, 0, 0, 0);
 LoadEvent(0, 101131, 1, 0, 0, 0);
-LoadEvent(18911.6596531855, 101137, 1, 0, 0, 0);
+LoadEvent(45225.6022326601, 101137, 1, 0, 0, 0);
 LoadEvent(0, 101187, 1, 0, 0, 0);
-LoadEvent(40358.9427842874, 101193, 1, 0, 0, 0);
+LoadEvent(44771.9500060117, 101193, 1, 0, 0, 0);
 LoadEvent(0, 101229, 1, 0, 0, 0);
-LoadEvent(238884.606939832, 101235, 1, 0, 0, 0);
+LoadEvent(6302.75002334638, 101235, 1, 0, 0, 0);
 LoadEvent(0, 101014, 1, 0, 0, 0);
-LoadEvent(10807.9260227082, 101019, 1, 0, 0, 0);
+LoadEvent(170958.479922368, 101019, 1, 0, 0, 0);
 LoadEvent(0, 101271, 1, 0, 0, 0);
-LoadEvent(88442.1777427702, 101277, 1, 0, 0, 0);
+LoadEvent(187059.357508946, 101277, 1, 0, 0, 0);
 LoadEvent(0, 100015, 1, 0, 0, 0);
-LoadEvent(69647.054736056, 100020, 1, 0, 0, 0);
+LoadEvent(14105.7654759597, 100020, 1, 0, 0, 0);
 LoadEvent(0, 100814, 1, 0, 0, 0);
-LoadEvent(92491.513593268, 100819, 1, 0, 0, 0);
+LoadEvent(297247.03321401, 100819, 1, 0, 0, 0);
 LoadEvent(10, 101094, 1, 0, 0, 0);
 LoadEvent(0, 101103, 1, 0, 0, 0);
-LoadEvent(7814.86562823863, 101109, 1, 0, 0, 0);
+LoadEvent(131509.583150354, 101109, 1, 0, 0, 0);
 LoadEvent(0, 101173, 1, 0, 0, 0);
-LoadEvent(93517.3234070444, 101179, 1, 0, 0, 0);
+LoadEvent(154012.536825998, 101179, 1, 0, 0, 0);
 LoadEvent(10, 101088, 1, 0, 0, 0);
 LoadEvent(0, 101215, 1, 0, 0, 0);
-LoadEvent(221435.38087767, 101221, 1, 0, 0, 0);
+LoadEvent(70927.479127345, 101221, 1, 0, 0, 0);
 LoadEvent(0, 101285, 1, 0, 0, 0);
-LoadEvent(79124.3751762032, 101291, 1, 0, 0, 0);
+LoadEvent(308338.681114933, 101291, 1, 0, 0, 0);
 LoadEvent(0, 102407, 1, 0, 0, 0);
 LoadEvent(0, 102408, 1, 0, 0, 0);
 LoadEvent(0, 102409, 1, 0, 0, 0);
