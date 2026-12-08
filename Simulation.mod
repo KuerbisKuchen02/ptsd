@@ -50,7 +50,6 @@ RestoreActiveAtom;
 {Preregister 4DS}
 
 PreregisterFunction([getAttractions], 0, 0);
-PreregisterFunction([getExitTime], 0, 0);
 PreregisterFunction([getHeight], 1, 1);
 PreregisterFunction([unpack], 0, 0);
 PreregisterFunction([setTrainCapacities], 0, 0);
@@ -72,6 +71,7 @@ PreregisterFunction([setEntryLabels], 0, 0);
 PreregisterFunction([SetNextAttractionComplex], 1, 1);
 PreregisterFunction([setNextAttractionSimple], 1, 1);
 PreregisterFunction([initalize], 0, 0);
+PreregisterFunction([getExitTime], 0, 0);
 PreregisterFunction([meanAttractionDownTime_s], 0, 0);
 PreregisterFunction([fastPass], 0, 0);
 PreregisterFunction([age2], 0, 0);
@@ -143,6 +143,7 @@ LockSize(false);
 DisableIconRotation(false);
 SetTable(1, 32);
 CreateTableColumn(0, 64, [``
+1
 ]);
 CreateTableColumn(1, 64, [`Taron`
 0
@@ -195723,32 +195724,16 @@ SetAttributeName(r(21), [updateApple_Att], a);
 SetAttributeName(r(22), [getCategory_Att], a);
 SetAttributeName(r(23), [dynamic_reports_new_Att], a);
 SetAttribute(r(1), [getExitTime_Att], vbVariant, [4DS[Do(
-  EnterDebugger,
-  
-  Var(
-    [exitTime],
-    vbValue,
-    Round(
-      Time - Mod(Time, hr(24)) +
-      hr(
-        if(
-          CompareText(schedule, [Normal]),
-          18 - Abs(Normal(0, 2)),
-          if(
-            CompareText(schedule, [LongHour]),
-            19 - Abs(Normal(0, 2)),
-            if(
-              CompareText(schedule, [Winter]),
-              20 - Abs(Normal(0, 2)),
-              Time
-            )
-          )
-        )
-      )
-    )
+  Var([dayStart], vbValue, Time - Mod(Time, hr(24))),
+
+  Var([baseHour], vbValue,
+    If(CompareText(schedule, [Normal]),   18,
+    If(CompareText(schedule, [LongHour]), 19,
+    If(CompareText(schedule, [Winter]),   20,
+                                          18)))
   ),
-    
-  exitTime
+
+  Max(Time, Round(dayStart + hr(baseHour - Abs(Normal(0, 2)))))
 )]4DS], a, [public], [], false);
 SetAttribute(r(2), [indexPOI_Att], vbVariant, [4DS[Do(
   
@@ -196484,34 +196469,6 @@ DefineFunction([getAttractions], [Various], 0, 0, [4DS[Do(
     )
   )
 )]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([getExitTime], [Various], 0, 0, [4DS[Do(
-  EnterDebugger,
-  
-  Var(
-    [exitTime],
-    vbValue,
-    Round(
-      Time - Mod(Time, hr(24)) +
-      hr(
-        if(
-          CompareText(schedule, [Normal]),
-          18 - Abs(Normal(0, 2)),
-          if(
-            CompareText(schedule, [LongHour]),
-            19 - Abs(Normal(0, 2)),
-            if(
-              CompareText(schedule, [Winter]),
-              20 - Abs(Normal(0, 2)),
-              Time
-            )
-          )
-        )
-      )
-    )
-  ),
-    
-  exitTime
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
 DefineFunction([getHeight], [Various], 1, 1, [4DS[do(
   var([ageParam], vbValue, p(1)),
   var([row], vbValue),
@@ -197196,6 +197153,18 @@ DefineFunction([initalize], [Various], 0, 0, [4DS[Do(
   dim([report_sample_cnt], vbValue, 0),
   SetTable(1, NRows(Model), tableAttractionUtilization),
   Repeat(NRows(Model), setCell(0, count, CellAsString(count, 1, Model), tableAttractionUtilization))
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getExitTime], [Various], 0, 0, [4DS[Do(
+  Var([dayStart], vbValue, Time - Mod(Time, hr(24))),
+
+  Var([baseHour], vbValue,
+    If(CompareText(schedule, [Normal]),   18,
+    If(CompareText(schedule, [LongHour]), 19,
+    If(CompareText(schedule, [Winter]),   20,
+                                          18)))
+  ),
+
+  Max(Time, Round(dayStart + hr(baseHour - Abs(Normal(0, 2)))))
 )]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
@@ -200752,71 +200721,71 @@ ConnectLoadAtoms(2, 102410, 0, 101094, 0);
 ConnectLoadAtoms(3, 102410, 0, 101088, 0);
 LoadEvent(10, 101082, 1, 0, 0, 0);
 LoadEvent(0, 101117, 1, 0, 0, 0);
-LoadEvent(4548.82434251433, 101123, 1, 0, 0, 0);
+LoadEvent(102301.97110368, 101123, 1, 0, 0, 0);
 LoadEvent(0, 101159, 1, 0, 0, 0);
-LoadEvent(136635.276330692, 101165, 1, 0, 0, 0);
+LoadEvent(130637.560269588, 101165, 1, 0, 0, 0);
 LoadEvent(0, 101201, 1, 0, 0, 0);
-LoadEvent(42786.7220801683, 101207, 1, 0, 0, 0);
+LoadEvent(57302.4854695658, 101207, 1, 0, 0, 0);
 LoadEvent(0, 101313, 1, 0, 0, 0);
-LoadEvent(404059.248913005, 101319, 1, 0, 0, 0);
+LoadEvent(106667.979690964, 101319, 1, 0, 0, 0);
 LoadEvent(0, 101327, 1, 0, 0, 0);
-LoadEvent(347721.465966398, 101333, 1, 0, 0, 0);
+LoadEvent(101889.001296396, 101333, 1, 0, 0, 0);
 LoadEvent(0, 101341, 1, 0, 0, 0);
-LoadEvent(13823.8238035481, 101347, 1, 0, 0, 0);
+LoadEvent(787227.693109556, 101347, 1, 0, 0, 0);
 LoadEvent(0, 100460, 1, 0, 0, 0);
-LoadEvent(1357.93785237213, 100465, 1, 0, 0, 0);
+LoadEvent(31044.1239778903, 100465, 1, 0, 0, 0);
 LoadEvent(0, 100637, 1, 0, 0, 0);
-LoadEvent(30997.8821970256, 100642, 1, 0, 0, 0);
+LoadEvent(133464.479439115, 100642, 1, 0, 0, 0);
 LoadEvent(0, 101145, 1, 0, 0, 0);
-LoadEvent(12299.2422552069, 101151, 1, 0, 0, 0);
+LoadEvent(11417.9028335476, 101151, 1, 0, 0, 0);
 LoadEvent(0, 101243, 1, 0, 0, 0);
-LoadEvent(63476.0058868013, 101249, 1, 0, 0, 0);
+LoadEvent(96202.7867920868, 101249, 1, 0, 0, 0);
 LoadEvent(0, 101257, 1, 0, 0, 0);
-LoadEvent(24367.4377560983, 101263, 1, 0, 0, 0);
+LoadEvent(29963.5435642306, 101263, 1, 0, 0, 0);
 LoadEvent(0, 101299, 1, 0, 0, 0);
-LoadEvent(85657.2476832603, 101305, 1, 0, 0, 0);
+LoadEvent(36595.9022555, 101305, 1, 0, 0, 0);
 LoadEvent(0, 101355, 1, 0, 0, 0);
-LoadEvent(841.379586751672, 101361, 1, 0, 0, 0);
+LoadEvent(85262.6988015055, 101361, 1, 0, 0, 0);
 LoadEvent(0, 101369, 1, 0, 0, 0);
-LoadEvent(70598.7350871683, 101375, 1, 0, 0, 0);
+LoadEvent(40861.6694681719, 101375, 1, 0, 0, 0);
 LoadEvent(0, 101383, 1, 0, 0, 0);
-LoadEvent(73606.2334393993, 101389, 1, 0, 0, 0);
+LoadEvent(100134.430470848, 101389, 1, 0, 0, 0);
 LoadEvent(0, 101397, 1, 0, 0, 0);
-LoadEvent(565867.27714043, 101403, 1, 0, 0, 0);
+LoadEvent(417988.255309722, 101403, 1, 0, 0, 0);
 LoadEvent(0, 101411, 1, 0, 0, 0);
-LoadEvent(264690.080873498, 101417, 1, 0, 0, 0);
+LoadEvent(25381.9747947032, 101417, 1, 0, 0, 0);
 LoadEvent(0, 101425, 1, 0, 0, 0);
-LoadEvent(91342.9739905271, 101431, 1, 0, 0, 0);
+LoadEvent(172592.165693318, 101431, 1, 0, 0, 0);
 LoadEvent(0, 101439, 1, 0, 0, 0);
-LoadEvent(479163.709365438, 101445, 1, 0, 0, 0);
+LoadEvent(84544.2483236556, 101445, 1, 0, 0, 0);
 LoadEvent(0, 100245, 1, 0, 0, 0);
-LoadEvent(90250.3494560301, 100250, 1, 0, 0, 0);
+LoadEvent(33331.5541263833, 100250, 1, 0, 0, 0);
 LoadEvent(0, 100861, 1, 0, 0, 0);
-LoadEvent(273933.824784481, 100866, 1, 0, 0, 0);
+LoadEvent(104083.270680915, 100866, 1, 0, 0, 0);
 LoadEvent(0, 101131, 1, 0, 0, 0);
-LoadEvent(45225.6022326601, 101137, 1, 0, 0, 0);
+LoadEvent(9475.07633768275, 101137, 1, 0, 0, 0);
 LoadEvent(0, 101187, 1, 0, 0, 0);
-LoadEvent(44771.9500060117, 101193, 1, 0, 0, 0);
+LoadEvent(20257.4883623729, 101193, 1, 0, 0, 0);
 LoadEvent(0, 101229, 1, 0, 0, 0);
-LoadEvent(6302.75002334638, 101235, 1, 0, 0, 0);
+LoadEvent(24422.0086741246, 101235, 1, 0, 0, 0);
 LoadEvent(0, 101014, 1, 0, 0, 0);
-LoadEvent(170958.479922368, 101019, 1, 0, 0, 0);
+LoadEvent(165113.682640537, 101019, 1, 0, 0, 0);
 LoadEvent(0, 101271, 1, 0, 0, 0);
-LoadEvent(187059.357508946, 101277, 1, 0, 0, 0);
+LoadEvent(132154.29028683, 101277, 1, 0, 0, 0);
 LoadEvent(0, 100015, 1, 0, 0, 0);
-LoadEvent(14105.7654759597, 100020, 1, 0, 0, 0);
+LoadEvent(139955.150883067, 100020, 1, 0, 0, 0);
 LoadEvent(0, 100814, 1, 0, 0, 0);
-LoadEvent(297247.03321401, 100819, 1, 0, 0, 0);
+LoadEvent(186450.854685816, 100819, 1, 0, 0, 0);
 LoadEvent(10, 101094, 1, 0, 0, 0);
 LoadEvent(0, 101103, 1, 0, 0, 0);
-LoadEvent(131509.583150354, 101109, 1, 0, 0, 0);
+LoadEvent(22526.9328218686, 101109, 1, 0, 0, 0);
 LoadEvent(0, 101173, 1, 0, 0, 0);
-LoadEvent(154012.536825998, 101179, 1, 0, 0, 0);
+LoadEvent(197746.188291082, 101179, 1, 0, 0, 0);
 LoadEvent(10, 101088, 1, 0, 0, 0);
 LoadEvent(0, 101215, 1, 0, 0, 0);
-LoadEvent(70927.479127345, 101221, 1, 0, 0, 0);
+LoadEvent(249589.418286984, 101221, 1, 0, 0, 0);
 LoadEvent(0, 101285, 1, 0, 0, 0);
-LoadEvent(308338.681114933, 101291, 1, 0, 0, 0);
+LoadEvent(313349.819444956, 101291, 1, 0, 0, 0);
 LoadEvent(0, 102407, 1, 0, 0, 0);
 LoadEvent(0, 102408, 1, 0, 0, 0);
 LoadEvent(0, 102409, 1, 0, 0, 0);
