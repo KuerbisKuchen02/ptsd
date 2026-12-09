@@ -1,4 +1,4 @@
-{10.5.0.3374}
+﻿{10.5.0.3374}
 
 
 {Load required atoms}
@@ -22,14 +22,14 @@ SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 1);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 17.5);
-SetAtt([yCenter2D], 33.5);
+SetAtt([xCenter2D], 32.5);
+SetAtt([yCenter2D], 81);
 SetAtt([xRadius2D], 5.5);
-SetAtt([yRadius2D], 3.5);
+SetAtt([yRadius2D], 3);
 SetAtt([xCenter3D], 5.5);
-SetAtt([yCenter3D], 4.5);
+SetAtt([yCenter3D], 5);
 SetAtt([zCenter3D], 1);
-SetAtt([Radius3D], 5.78791845139511);
+SetAtt([Radius3D], 5.5);
 SetAtt([ShowName], 0);
 SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
@@ -38,11 +38,13 @@ SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\CompositionContainer.ico]));
+Layer(
+	AddLayer([Logic], 1, 3, 1));
 Set(DdbRec, [>cmpname:C:\Temp\ptsd\composition_containers\entrance\Entrance.cmp.>atmname:C:\Temp\ptsd\composition_containers\entrance\Entrance.atm.]);
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(1);
-SetLoc(11, 29, 0);
+SetLoc(-404, 376, 0);
 SetSize(11, 9, 10);
 LockPosition(false);
 LockSize(false);
@@ -80,11 +82,11 @@ AtomByName([Source], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Source'. Inheriting from BaseClass.]));
 CreateAtom(a, s, [Spawner], 1, false);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
-SetExprAtt([CycleTime], [10]);
+SetExprAtt([CycleTime], [2]);
 SetExprAtt([CreationTrigger], [{.~1|~setEntryLabels~.}setEntryLabels]);
 SetExprAtt([ExitTrigger], [0]);
 SetExprAtt([FirstProduct], [10]);
-SetExprAtt([MaxProducts], [{.-1|1. Unlimited.}-1]);
+SetExprAtt([MaxProducts], [{.~1|~MAX_VISITORS / 3 * (Floor(Time / hr(24)) + 1)~.}MAX_VISITORS / 3 * (Floor(Time / hr(24)) + 1)]);
 SetAtt([Icon3D], 4);
 SetAtomSettings([], 255, 176);
 Set(Icon(a), 
@@ -97,11 +99,13 @@ SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Source.ico]));
+Layer(
+	AddLayer([Logic], 1, 3, 1));
 SetChannels(1, 1);
 SetChannelRanges(1, 1, 1, 255);
 SetLoadAtomID(2);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(3, 1, 0);
+SetLoc(3, 5, 0);
 SetSize(5, 3, 2);
 LockPosition(false);
 LockSize(false);
@@ -121,7 +125,7 @@ SetAtt([Hide2DIcon], 0);
 SetAtt([ShowColor], 0);
 SetAtomSettings([], 12615680, 73776);
 Set(Icon(a), 
-	RegisterIcon(IconsDir([Png\products\product.png]), [product], 1, 1, 16777215, 255, 255, false, 0));
+	RegisterIcon(ModDir([sprites\human_blue.png]), [human_blue.png], 1, 0, 0, 255, 255, false, 0));
 AddModel3D(
 	RegisterModel3D(Model3DDir([box-closed.wrl]), [box-closed.wrl], 0, 0, 0, 1, 1, -1, -90, 0, 0), a);
 AddModel3D(
@@ -138,9 +142,11 @@ SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Product.ico]));
+Layer(
+	AddLayer([Logic], 1, 3, 1));
 Set(DdbRec, [>drawxsize:1.>drawysize:1.]);
 SetLoadAtomID(3);
-SetLoc(1, 2, 0);
+SetLoc(1, 6, 0);
 SetSize(1, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -155,21 +161,32 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Output], 1, false);
-SetExprAtt([Speed], [1]);
+SetAtt([Speed], 100);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0);
+SetAtt([TempMaxLoc], 1.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
-SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([Length], [If(Elevation <> 0,
+   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 0);
-SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetAtt([ExitLength], 0.1);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,
+   Do(
+   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),
+   ForAtomLayerUnder(c, Do(
+     Setcs,
+     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),
+     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)
+    )
+   )
+  )
+ )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
-SetAtt([SpacingRule], 1);
-SetExprAtt([Spacing], [0]);
+SetAtt([SpacingRule], 3);
+SetExprAtt([Spacing], [0.1]);
 SetExprAtt([ExitTrigger], [SetNextAttraction(i)]);
 SetAtt([Use_Physical], 1);
 SetAtt([Input_Length], 2);
@@ -177,22 +194,25 @@ SetAtt([Display_Factor], 1);
 SetAtt([Leg_Supports], 1);
 SetExprAtt([Elevation], [0]);
 SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
-SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c), 
+   Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 11249415, 1072);
+SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Layer(
+	AddLayer([Logic], 1, 3, 1));
 Set(DdbRec, [>legdist:3.]);
 SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(4);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(8, 2, 0);
+SetLoc(8, 6, 0);
 SetSize(2, 1, 1);
 LockPosition(false);
 LockSize(false);
@@ -201,13 +221,13 @@ SetStatus(13);
 ExecLateInit;
 
 
-{Atom: Sink3}
+{Atom: Sink}
 
 sets;
 AtomByName([Sink], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Sink'. Inheriting from BaseClass.]));
-CreateAtom(a, Up(s), [Sink3], 1, false);
-SetAtt([EntryTrigger], 0);
+CreateAtom(a, Up(s), [Sink], 1, false);
+SetExprAtt([EntryTrigger], [0]);
 SetAtt([Icon3D], 4);
 SetAtomSettings([], 7168771, 176);
 Set(Icon(a), 
@@ -220,11 +240,13 @@ SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\Sink.ico]));
+Layer(
+	AddLayer([Logic], 1, 3, 1));
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(5);
 SetChannelRequestCount(1, 0, true, true, 0, 0, [], []);
-SetLoc(3, 5, 0);
+SetLoc(3, 2, 0);
 SetSize(5, 3, 2);
 LockPosition(false);
 LockSize(false);
@@ -239,21 +261,32 @@ sets;
 AtomByName([Accumulating Conveyor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Accumulating Conveyor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Input], 1, false);
-SetExprAtt([Speed], [1]);
+SetAtt([Speed], 100);
 SetExprAtt([TravelTimeC], [Length / Speed]);
-SetAtt([TempMaxLoc], 0);
+SetAtt([TempMaxLoc], 1.9);
 SetExprAtt([CurLoc], [Min(TempMaxLoc, Speed * (Time - EntryTime(cs)))]);
 SetAtt([ExitTime], 0);
 SetAtt([CurContent], 0);
-SetExprAtt([Length], [If(Elevation <> 0,   Hor_Length / Cos(Angle), Hor_Length)]);
+SetExprAtt([Length], [If(Elevation <> 0,
+   Hor_Length / Cos(Angle), Hor_Length)]);
 SetExprAtt([SendTo], [{.~1|~1~.}1]);
 SetAtt([TimeOfEntry], 0);
-SetAtt([ExitLength], 0);
-SetExprAtt([CalcLocations], [If(Content(c) <> 0,   Do(   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),   ForAtomLayerUnder(c, Do(     Setcs,     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)    )   )  ) )]);
+SetAtt([ExitLength], 0.1);
+SetExprAtt([CalcLocations], [If(Content(c) <> 0,
+   Do(
+   TempMaxLoc :=Min(Length, +((Length - ExitLength), (Speed * (Time - ExitTime)))),
+   ForAtomLayerUnder(c, Do(
+     Setcs,
+     SetLoc(-(*(Display_Factor, CurLoc), xSize(cs)), /(-(ySize(c), ySize(cs)), 2), +(zSize(c), *(/(CurLoc, /(If(Use_Physical, xSize(c), Input_Length), xSize(c))), Sin(Angle))), cs),
+     SetAtt(3, -(TempMaxLoc, ProductSpacing(SpacingRule, xSize(cs), Spacing)), c)
+    )
+   )
+  )
+ )]);
 SetExprAtt([EntryTrigger], [0]);
 SetAtt([Capacity], 10000);
-SetAtt([SpacingRule], 1);
-SetExprAtt([Spacing], [0]);
+SetAtt([SpacingRule], 3);
+SetExprAtt([Spacing], [0.1]);
 SetExprAtt([ExitTrigger], [0]);
 SetAtt([Use_Physical], 1);
 SetAtt([Input_Length], 2);
@@ -261,22 +294,25 @@ SetAtt([Display_Factor], 1);
 SetAtt([Leg_Supports], 1);
 SetExprAtt([Elevation], [0]);
 SetExprAtt([Angle], [ArcTan(Elevation / Hor_Length)]);
-SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c),    Input_Length)]);
+SetExprAtt([Hor_Length], [If(Use_Physical, xSize(c), 
+   Input_Length)]);
 SetAtt([IsConveyor], 5);
 SetAtt([Transparency], 0);
-SetAtomSettings([], 11249415, 1072);
+SetAtomSettings([], 65280, 1072);
 Set(Icon(a), 
 	RegisterIcon(IconsDir([bmp\atoms\conveyor.bmp]), [conveyor]));
 SetMaterial(
 	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\AccumulatingConveyor.ico]));
+Layer(
+	AddLayer([Logic], 1, 3, 1));
 Set(DdbRec, [>legdist:3.]);
 SetChannels(1, 1);
 SetChannelRanges(1, 255, 1, 255);
 SetLoadAtomID(6);
 SetChannelRequestCount(1, 0, true, false, 0, 0, [], []);
-SetLoc(10, 7, 0);
+SetLoc(10, 4, 0);
 SetSize(2, 1, 1);
 Set(RotationAs, 180);
 LockPosition(false);
@@ -290,5 +326,7 @@ Up;
 
 ConnectLoadAtoms(1, 2, 1, 4, 0);
 ConnectLoadAtoms(0, 3, 1, 2, 0);
+ConnectLoadAtoms(1, 4, 1, 7, 0);
 ConnectLoadAtoms(1, 6, 1, 5, 0);
+ConnectLoadAtoms(1, 8, 1, 6, 0);
 ExecOnCreationOnLoad;

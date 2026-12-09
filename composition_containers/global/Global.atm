@@ -1,4 +1,4 @@
-{10.5.0.3374}
+﻿{10.5.0.3374}
 
 
 {Atom: Global}
@@ -11,14 +11,14 @@ SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 0);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 27.5);
-SetAtt([yCenter2D], 11);
+SetAtt([xCenter2D], -20.5);
+SetAtt([yCenter2D], 129);
 SetAtt([xRadius2D], 15.5);
-SetAtt([yRadius2D], 4);
+SetAtt([yRadius2D], 9);
 SetAtt([xCenter3D], 16.5);
-SetAtt([yCenter3D], 3.5);
+SetAtt([yCenter3D], 10);
 SetAtt([zCenter3D], 0.5);
-SetAtt([Radius3D], 15.708278072405);
+SetAtt([Radius3D], 17.9304210770411);
 SetAtt([ShowName], 0);
 SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
@@ -31,8 +31,8 @@ Set(DdbRec, [>cmpname:C:\Temp\ptsd\composition_containers\global\Global.cmp.>atm
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(1);
-SetLoc(11, 6, 0);
-SetSize(33, 10, 10);
+SetLoc(-37, 119, 0);
+SetSize(33, 20, 10);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
