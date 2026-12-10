@@ -1,4 +1,4 @@
-{10.5.0.3374}
+﻿{10.5.0.3374}
 
 
 {Load required atoms}
@@ -6,6 +6,8 @@
 StoreActiveAtom;
 LoadAtomFromFile([Availability Control], pDir([Atoms\AVAILABILITY\Availability Control.atm]));
 LoadAtomFromFile([Time Schedule Availability], pDir([Atoms\AVAILABILITY\Time Schedule Availability.atm]));
+LoadAtomFromFile([Table], pDir([Atoms\DATA\Table.atm]));
+LoadAtomFromFile([User Events], pDir([Atoms\TIME\User Events.atm]));
 LoadAtomFromFile([Composition Container], pDir([Atoms\TOOLS\Composition Container.atm]));
 LoadAtomFromFile([Empirical Distribution], pDir([Atoms\TOOLS\Empirical Distribution.atm]));
 LoadAtomFromFile([Function Editor], pDir([Atoms\TOOLS\Function Editor.atm]));
@@ -15,31 +17,56 @@ RestoreActiveAtom;
 
 {Preregister 4DS}
 
-PreregisterFunction([getAttractions], 0, 0);
-PreregisterFunction([getExitTime], 0, 0);
-PreregisterFunction([getHeight], 1, 1);
-PreregisterFunction([search], 3, 3);
-PreregisterFunction([connectSchedule], 0, 0);
 PreregisterFunction([unpack], 0, 0);
-PreregisterFunction([setTrainCapacities], 0, 0);
+PreregisterFunction([updateApple], 0, 0);
+PreregisterFunction([getExitTime], 0, 0);
 PreregisterFunction([indexPOI], 0, 0);
-PreregisterFunction([initalize], 0, 0);
+PreregisterFunction([getHeight], 1, 1);
+PreregisterFunction([connectSchedule], 0, 0);
+PreregisterFunction([getAttractions], 0, 0);
+PreregisterFunction([getAge], 0, 0);
+PreregisterFunction([setEntryLabels], 0, 0);
+PreregisterFunction([setTrainCapacities], 0, 0);
+PreregisterFunction([setNextAttractionSimple], 1, 1);
+PreregisterFunction([search], 0, 0);
 PreregisterFunction([SetNextAttraction], 1, 1);
-PreregisterFunction([isAllowedToRide], 2, 2);
+PreregisterFunction([SetNextAttractionComplex], 1, 1);
 PreregisterFunction([getPlaceToEatId], 0, 0);
 PreregisterFunction([getExpectedWaitingTimeFromAttraction], 1, 1);
-PreregisterFunction([SetNextAttractionComplex], 1, 1);
-PreregisterFunction([setNextAttractionSimple], 1, 1);
-PreregisterFunction([setEntryLabels], 0, 0);
-PreregisterFunction([getAge], 0, 0);
+PreregisterFunction([checkConveyors], 0, 0);
+PreregisterFunction([updateAttractionUtilization], 0, 0);
+PreregisterFunction([updateAttractionReport], 0, 0);
+PreregisterFunction([getCategory], 1, 1);
+PreregisterFunction([initApple], 0, 0);
+PreregisterFunction([initalize], 0, 0);
 PreregisterFunction([meanAttractionDownTime_s], 0, 0);
 PreregisterFunction([fastPass], 0, 0);
 PreregisterFunction([age2], 0, 0);
-Dim([schedule], vbString);
-Dim([setNextAttractionAlgo], vbValue);
-Dim([refDist_meanAttractionDownTime_s], vbAtom);
+PreregisterFunction([exportReportTable], 0, 2);
+PreregisterFunction([updateReports], 0, 2);
+PreregisterFunction([badApple], 0, 2);
+PreregisterFunction([recalculateVistorDensity], 0, 2);
+PreregisterFunction([increaseMaxVisitorLimit], 0, 2);
+Dim([APPLE_NUMBER_OF_FRAMES], vbValue);
+Dim([TABLE_ATTRACTION_CATEGORY_PROBABILITIES], vbAtom);
+Dim([TABLE_ATTRACTION_REPORT], vbAtom);
 Dim([refDist_fastPass], vbAtom);
+Dim([TABLE_ATTRACTION_UTILIZATION], vbAtom);
+Dim([TABLE_FOODSPOTS], vbAtom);
+Dim([MAX_VISITORS], vbValue);
+Dim([refDist_meanAttractionDownTime_s], vbAtom);
+Dim([APPLE], vbValue);
+Dim([APPLE_HEIGHT], vbValue);
+Dim([SCHEDULE], vbString);
+Dim([NEXT_ATTRACTION_ALGO], vbString);
 Dim([refDist_age2], vbAtom);
+Dim([APPLE_FRAME], vbValue);
+Dim([TABLE_ATTRACTIONS], vbAtom);
+Dim([APPLE_WIDTH], vbValue);
+Dim([WALKING_SPEED], vbValue);
+Dim([report_row_cnt], vbValue);
+Dim([TABLE_HEIGHTS], vbAtom);
+Dim([report_sample_cnt], vbValue);
 
 
 {Atom: Global}
@@ -52,14 +79,14 @@ SetAtt([openatscale], 17);
 SetAtt([displaycontents], 1);
 SetAtt([nrvariables], 0);
 SetAtt([CheckContentInView], 2);
-SetAtt([xCenter2D], 27.5);
-SetAtt([yCenter2D], 11);
+SetAtt([xCenter2D], -20.5);
+SetAtt([yCenter2D], 129);
 SetAtt([xRadius2D], 15.5);
-SetAtt([yRadius2D], 4);
+SetAtt([yRadius2D], 9);
 SetAtt([xCenter3D], 16.5);
-SetAtt([yCenter3D], 3.5);
+SetAtt([yCenter3D], 10);
 SetAtt([zCenter3D], 0.5);
-SetAtt([Radius3D], 15.708278072405);
+SetAtt([Radius3D], 17.9304210770411);
 SetAtt([ShowName], 0);
 SetAtomSettings([], 8421504, 25650);
 Set(Icon(a), 
@@ -72,8 +99,8 @@ Set(DdbRec, [>cmpname:C:\Temp\ptsd\composition_containers\global\Global.cmp.>atm
 SetChannels(1, 0);
 SetChannelRanges(1, 255, 0, 0);
 SetLoadAtomID(1);
-SetLoc(11, 6, 0);
-SetSize(33, 10, 10);
+SetLoc(-37, 119, 0);
+SetSize(33, 20, 10);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
@@ -147,12 +174,12 @@ CreateTableColumn(0, 64, [`age`
 16
 17
 18
-`19�29`
-`30�39`
-`40�49`
-`50�59`
-`60�69`
-`70�79`
+`19–29`
+`30–39`
+`40–49`
+`50–59`
+`60–69`
+`70–79`
 ]);
 CreateTableColumn(1, 64, [`height`
 51.7
@@ -191,7 +218,7 @@ sets;
 AtomByName([Function Editor], Main);
 if(not(AtomExists), Error([Cannot find mother atom 'Function Editor'. Inheriting from BaseClass.]));
 CreateAtom(a, Up(s), [Function Editor], 1, false);
-CreateAttributes(17);
+CreateAttributes(22);
 SetAttributeName(r(1), [getExitTime_Att], a);
 SetAttributeName(r(2), [indexPOI_Att], a);
 SetAttributeName(r(3), [initalize_Att], a);
@@ -206,38 +233,33 @@ SetAttributeName(r(11), [search_Att], a);
 SetAttributeName(r(12), [unpack_Att], a);
 SetAttributeName(r(13), [SetNextAttraction_Att], a);
 SetAttributeName(r(14), [SetNextAttractionComplex_Att], a);
-SetAttributeName(r(15), [isAllowedToRide_Att], a);
-SetAttributeName(r(16), [getPlaceToEatId_Att], a);
-SetAttributeName(r(17), [getExpectedWaitingTimeFromAttraction_Att], a);
-SetAttribute(r(1), [getExitTime_Att], vbVariant, [4DS[Do(
-  EnterDebugger,
-  
-  Var(
-    [exitTime],
-    vbValue,
-    Round(
-      Time - Mod(Time, hr(24)) +
-      hr(
-        if(
-          CompareText(schedule, [Normal]),
-          18 - Abs(Normal(0, 2)),
-          if(
-            CompareText(schedule, [LongHour]),
-            19 - Abs(Normal(0, 2)),
-            if(
-              CompareText(schedule, [Winter]),
-              20 - Abs(Normal(0, 2)),
-              Time
-            )
-          )
-        )
-      )
-    )
+SetAttributeName(r(15), [getPlaceToEatId_Att], a);
+SetAttributeName(r(16), [getExpectedWaitingTimeFromAttraction_Att], a);
+SetAttributeName(r(17), [checkConveyors_Att], a);
+SetAttributeName(r(18), [initApple_Att], a);
+SetAttributeName(r(19), [updateApple_Att], a);
+SetAttributeName(r(20), [getCategory_Att], a);
+SetAttributeName(r(21), [updateAttractionUtilization_Att], a);
+SetAttributeName(r(22), [updateAttractionReport_Att], a);
+SetAttribute(r(1), [getExitTime_Att], vbVariant, [4DS[{Generate a new exit time based on the selected park schedule}
+
+Do(
+  Var([dayStart], vbValue, Time - Mod(Time, hr(24))),
+
+  Var([baseHour], vbValue,
+    If(CompareText(SCHEDULE, [Normal]),   18,
+    If(CompareText(SCHEDULE, [LongHour]), 19,
+    If(CompareText(SCHEDULE, [Winter]),   20,
+                                          18)))
   ),
-    
-  exitTime
+
+  Max(Time, Round(dayStart + hr(baseHour - Abs(Normal(0, 2)))))
 )]4DS], a, [public], [], false);
-SetAttribute(r(2), [indexPOI_Att], vbVariant, [4DS[Do(
+SetAttribute(r(2), [indexPOI_Att], vbVariant, [4DS[{Discover all point of interest in the model tree and store their references in a single hash map.}
+{A POI is always a composition container with a id variable.}
+{The id must be unique und greater then zero otherwise an error is raised.}
+
+Do(
   
   {Store all point of interests in the root atom 'Model'}
   AtomDataContainerDelete([pois], Model),
@@ -246,6 +268,7 @@ SetAttribute(r(2), [indexPOI_Att], vbVariant, [4DS[Do(
   Var([temp], vbValue),
   ForAtomTreeUnder(Model,
     Do(
+      If(AtomDataContainer([routeCache], a) > 0, AtomDataContainerDelete([routeCache], a)),
       temp := Value(TableFindString(a, [id], 1, 2)),
       If(temp > 0, Do(
         {Test if id is defined multiple times and then throw an error}
@@ -261,16 +284,94 @@ SetAttribute(r(2), [indexPOI_Att], vbVariant, [4DS[Do(
   ),
   Trace([Index successful: Found ], HashMapSize(pois), [ POIs])
 )]4DS], a, [public], [], false);
-SetAttribute(r(3), [initalize_Att], vbVariant, [4DS[Do(
-  ReadTableFromFile(Model, [C:\Temp\ptsd\data\ptsd.csv], [;]),
-  ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
+SetAttribute(r(3), [initalize_Att], vbVariant, [4DS[{Triggered on every reset and save.}
+{Load external data sources, set global constants and prepare model}
+
+Do(
+  
+  {------- C O N F I G U R A T I O N -------}
+  
+  {Speed of guest (used on all conveyors in the park) in m/s. Must be greater than zero}
+  Dim([WALKING_SPEED], vbValue, 1.3),
+  
+  {Used opening houres. 
+  Defines when guest can enter the park and when they leave.
+  Attraction don't observe the opening hours. 
+  Possible options are:
+    - Normal (09:00 - 18:00)
+    - LongHour (09:00 - 19:00)
+    - Winter (11:00 - 20:00)}
+  Dim([SCHEDULE], vbString, [LongHour]),
+  
+  {Used algorithm to select next attractions. 
+  This defines how guest will behave and choose their next destination
+  Possible options are:
+    - Simple (based on popularity and category)
+    - Complex (simple + waiting times)}
+  Dim([NEXT_ATTRACTION_ALGO], vbString, [Simple]),
+  
+  {Number of guests that visit the park per day}
+  {The value is split evenly among all entrances}
+  Dim([MAX_VISITORS], vbValue, 7000),
+  
+  {Who knows what will happen if we set this variable to 1. Lags may occure!}
+  Dim([APPLE], vbValue, 0),
+  
+  {-----------------------------------------------------------------------------------------------------------}
+  {-------------   D O   N O T   C H A N G E   A N Y T H I N G   B E L O W   T H I S   L I N E   -------------}
+  {-----------------------------------------------------------------------------------------------------------}
+  
+  
+  { Constants }
+  
+  Dim([TABLE_ATTRACTIONS], vbAtom, AtomByName([AttractionsTable], Model)),
+  Dim([TABLE_FOODSPOTS], vbAtom, AtomByName([FoodspotsTable], Model)),
+  Dim([TABLE_HEIGHTS], vbAtom, AtomByName([HeightsTable], Model)),
+  Dim([TABLE_ATTRACTION_CATEGORY_PROBABILITIES], vbAtom, AtomByName([AttractionCategoryProbabilitiesTable], Model)),
+  Dim([TABLE_ATTRACTION_UTILIZATION], vbAtom, AtomByName([AttractionUtilizationTable], Model)),
+  Dim([TABLE_ATTRACTION_REPORT], vbAtom, AtomByName([AttractionReportTable], Model)),
+
+  { Load external data }
+
+  ReadTableFromFile(TABLE_ATTRACTIONS, [C:\Temp\ptsd\data\attractions.csv], [;]),
+  ReadTableFromFile(TABLE_FOODSPOTS, [C:\Temp\ptsd\data\foodspots.csv], [;]),
+  ReadTableFromFile(TABLE_HEIGHTS, [C:\Temp\ptsd\data\heights.csv], [;]),
+  
+  {DEPRECATED} ReadTableFromFile(Model, [C:\Temp\ptsd\data\attractions.csv], [;]),
+  {DEPRECATED} ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
+    
+  { Prepare model }
+  
   indexPOI,
-  dim([schedule], vbString, [LongHour]),
   connectSchedule,
+  checkConveyors,
   setTrainCapacities,
-  dim([setNextAttractionAlgo], vBValue, 0)
+  
+  { Reporting }
+  
+  SetTable(3, NRows(Model), TABLE_ATTRACTION_REPORT),
+  setCell(0, 0, [Data key], TABLE_ATTRACTION_REPORT),
+  setCell(1, 0, [Visitors entered], TABLE_ATTRACTION_REPORT),
+  setCell(2, 0, [Avg waiting time (min)], TABLE_ATTRACTION_REPORT),
+  setCell(3, 0, [Current waiting time (min)], TABLE_ATTRACTION_REPORT),
+  Repeat(NRows(Model), Do(
+    setCell(0, count, CellAsString(count, 1, Model), TABLE_ATTRACTION_REPORT),
+    setCell(1, count, 0, TABLE_ATTRACTION_REPORT),
+    setCell(2, count, 0, TABLE_ATTRACTION_REPORT),
+    setCell(3, count, 0, TABLE_ATTRACTION_REPORT)
+  )),
+  dim([report_row_cnt], vbValue, 0),
+  dim([report_sample_cnt], vbValue, 0),
+  SetTable(1, NRows(Model), TABLE_ATTRACTION_UTILIZATION),
+  Repeat(NRows(Model), setCell(0, count, CellAsString(count, 1, Model), TABLE_ATTRACTION_UTILIZATION)),
+  
+  { ???? }
+  If(APPLE, initApple)
 )]4DS], a, [public], [], false);
-SetAttribute(r(4), [getHeight_Att], vbVariant, [4DS[do(
+SetAttribute(r(4), [getHeight_Att], vbVariant, [4DS[{Calculate the height of a person based on there age and the loaded height distribution.}
+{ p(1): value - Age of the person}
+
+do(
   var([ageParam], vbValue, p(1)),
   var([row], vbValue),
   var([meanHeight], vbValue),
@@ -295,7 +396,7 @@ SetAttribute(r(4), [getHeight_Att], vbVariant, [4DS[do(
     )
   ),
 
-  meanHeight := CellAsValue(row, 1, AtomByName([Initialize], Model)),
+  meanHeight := CellAsValue(row, 1, TABLE_HEIGHTS),
 
   Round(Normal(meanHeight, 3))
 )]4DS], a, [public], [], false);
@@ -325,7 +426,7 @@ SetAttribute(r(5), [connectSchedule_Att], vbVariant, [4DS[Do(
   VectorDestroy(spawnerReferences),
 
   if(
-    CompareText(Label([Schedule], Model), [Normal]),
+    CompareText(SCHEDULE, [Normal]),
 
     Connect(
       1,
@@ -335,7 +436,7 @@ SetAttribute(r(5), [connectSchedule_Att], vbVariant, [4DS[Do(
     ),
 
     if(
-      CompareText(Label([Schedule], Model), [LongHour]),
+      CompareText(SCHEDULE, [LongHour]),
 
       Connect(
         1,
@@ -345,7 +446,7 @@ SetAttribute(r(5), [connectSchedule_Att], vbVariant, [4DS[Do(
       ),
 
       if(
-        CompareText(Label([Schedule], Model), [Winter]),
+        CompareText(SCHEDULE, [Winter]),
 
         Connect(
           1,
@@ -399,13 +500,13 @@ SetAttribute(r(7), [getAttractions_Att], vbVariant, [4DS[Do(
   Repeat(
     nRows(model),
     Do(
-      Var([attractionId], vbValue, CellAsValue(Count, 0, model)),
+      Var([attractionId], vbValue, CellAsValue(Count, 0, TABLE_ATTRACTIONS)),
 
       If(
         Or(
-          Label([age], i) < CellAsValue(Count, 11, model),
-          Label([height], i) < CellAsValue(Count, 12, model),
-          Label([height], i) > CellAsValue(Count, 13, model)
+          Label([age], i) < CellAsValue(Count, 11, TABLE_ATTRACTIONS),
+          Label([height], i) < CellAsValue(Count, 12, TABLE_ATTRACTIONS),
+          Label([height], i) > CellAsValue(Count, 13, TABLE_ATTRACTIONS)
         ),
         HashMapAdd(attractionsRef, attractionId, -1),
         HashMapAdd(attractionsRef, attractionId, 0)
@@ -420,6 +521,7 @@ SetAttribute(r(8), [setEntryLabels_Att], vbVariant, [4DS[Do(
   SetLabel([age], getAge, i),
   SetLabel([height], getHeight(Label([age], i)), i),
   SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
+  setLabel([hasEaten], -1, i),
   getAttractions
 )]4DS], a, [public], [], false);
 SetAttribute(r(9), [setTrainCapacities_Att], vbVariant, [4DS[Do(
@@ -432,142 +534,145 @@ SetAttribute(r(9), [setTrainCapacities_Att], vbVariant, [4DS[Do(
     id := CellAsValue(Count, 0, Model),
     If(HashMapTryGetValue(poiRef, id, attractionRef), Do(
       entryRef := AtomByName([EntryStation], attractionRef),
-      Cell(2, 1, entryRef) := CellAsValue(Count, 4, Model)
+      Cell(2, 1, entryRef) := CellAsValue(Count, 4, TABLE_ATTRACTIONS)
     ))
   ))
 )]4DS], a, [public], [], false);
 SetAttribute(r(10), [setNextAttractionSimple_Att], vbVariant, [4DS[Do(
-  EnterDebugger(),
-  trace([a]),
-   trace([SIMPLE ALGO]),
   Var([atom_visitor], vbValue, p(1)),
   Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
   Var([ran_val], vbValue, Random(100)),
-  Var([t_curr], vBValue, DateTime([hhnnss])),
+  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
   Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
-  Var([t_leave], vbValue, 1000), { TODO delete }
-  
-  { Check if the visitor planned to leave the park based on the current time, if not set the probabilities of eating or attraction based on the daytime}
+  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
+  Var([p_eat], vbValue, 2),
+
+  { Planned exit time has passed: go back to the own entrance and leave the park }
   if((t_curr > t_leave),
     Do(
-      setLabel([nextAttraction], Label([entranceid], atom_visitor)),
+      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
       return
-    ), { End of Do / If-True}
-    (if((AND((t_curr >= hr(11)), (t_curr <= hr(13)))),
-      Var([p_eat], vbValue, 30),
-      Var([p_eat], vbValue, 5)))),
-  trace([b]),
-  trace(ran_val),
-  trace(p_eat),    
-  { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }      
-  if((ran_val < p_eat),
-    (setLabel([nextAttraction], getPlaceToEatId, atom_visitor)),
-      Do(
+    )
+  ),
+
+  { Higher chance to eat around lunch }
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
+    { Visitor wants to eat }
+    Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
+    
+    { Visitor wants to ride: pick an attraction by popularity }
+    Do(
+      Var([category], vbString),
       Var([sum_popularity], vbValue, 0),
       Var([curr_attraction_id], vbValue, 0),
-      Var([curr_probability], vbValue, 0),
-      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [temp], vbValue)),   { Used to temporarily save attractions which got pulled by random chance, when it already got visited at least once by the user }
-      While((1),
-      (Do(
-        trace([c]),
-        ran_val := Random(100),
-        Repeat(NRows(model), 
-          Do(
-            trace([d]),
-            curr_attraction_id := CellAsValue(count, 0, model),
-            curr_probability := CellAsValue(count, 10, model),
-            trace(curr_attraction_id),
-            trace(curr_probability),
-            sum_popularity := sum_popularity + curr_probability,
-            if((sum_popularity > ran_val), 
-                (Do(
-                  trace([e]),
-                  { Check if visitor can visit this attraction }
-                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), continue),
-                  { Check if visitor already visited this attraction and if so check again if it was pulled once and is therefore in the temp list }
-                  if(VectorAny(chosen_attractions_vector, curr_attraction_id), continue),
-                  { Valid Attraction found, set Label and destroy Temp List }
-                  VectorDestroy(chosen_attractions_vector),
-                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
-                  trace([f]),
-                  trace(curr_attraction_id),
-                  return
-                  )),
-                ()
-            )
-        ))
-      )))
-    )))
-]4DS], a, [public], [], false);
-SetAttribute(r(11), [search_Att], vbVariant, [4DS[{c is the atom calling the function}
-{i is the guest}
+      Var([tries], vbValue, 0),
+      Var([found], vbValue, 0),
 
-Do(
-  EnterDebugger(),
-  
+      { At most 30 draws so it can never hang }
+      While(And(Not(found), tries < 30),
+        Do(
+          Inc(tries),
+          ran_val := Random(100),
+          sum_popularity := 0,
+          category := getCategory(Label([age], atom_visitor)),
+          Repeat(NRows(model),
+            Do(
+              If(
+                Not(CompareString(category, CellAsString(count, 15, TABLE_ATTRACTIONS))),
+                continue { Skip different categories }
+              ), { End of If }
+              
+              curr_attraction_id := CellAsValue(count, 0, TABLE_ATTRACTIONS),
+              sum_popularity := sum_popularity + CellAsValue(count, 10, TABLE_ATTRACTIONS),
+              if((sum_popularity > ran_val),
+                Do(
+                  { Not allowed (age/height): try the next attraction in the table }
+                  if(HashMapItem(hash_map, curr_attraction_id) = -1, break),
+                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
+                  found := 1,
+                  break
+                )
+              )
+            )
+          )
+        )
+      ),
+
+      { No allowed attraction found: send the visitor home }
+      if(Not(found),
+        setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor)
+      )
+    )
+  )
+)]4DS], a, [public], [], false);
+SetAttribute(r(11), [search_Att], vbVariant, [4DS[Do(
+  {EnterDebugger(),}
+  Var([target], vbValue, Label([nextAttraction], First(c))),
+
+  {Route cache: the paths never change during a run, so each intersection remembers the channel per target}
+  Var([cacheRef], vbValue, AtomDataContainer([routeCache], c)),
+  If(cacheRef = 0, cacheRef := HashMapCreate(c, [routeCache], vbValue, vbValue)),
+  Var([cached], vbValue),
+  If(HashMapTryGetValue(cacheRef, target, cached), Return(cached)),
+
   {Cleanup previous data}
   If(AtomDataContainer([visited], c) > 0, AtomDataContainerDelete([visited], c)),
-  IF(AtomDataContainer([queue], c) > 0, AtomDataContainerDelete([queue], c)),
-  
-  Var([target], vbValue, Label([nextAttraction], First(c))),
-  Assert(target <= 0),
-  Trace([Target ID: ], target),
+  If(AtomDataContainer([queue], c) > 0, AtomDataContainerDelete([queue], c)),
+
   {Find the atom ref for the given target or stop if the target is not defined}
   Var([pois], vbValue, AtomDataContainer([pois], Model)),
   Var([targetRef], vbAtom),
   If(Not(HashMapTryGetValue(pois, target, targetRef)), Do(
-    Trace([Error while routing guest! Target = '], target, [' is not a valid POI. Is the id of the POI set correctly and was the POI index successful?]),
+    Trace([Error while routing guest! Target = '], target, [' is not a valid POI.]),
     Stop(),
     Return()
   )),
-  
-  {breath search}
+
+  {breadth-first search}
   Var([visitedRef], vbValue, HashMapCreate(c, [visited], vbAtom, vbValue)),
   Var([queueRef], vbValue, VectorCreate(c, [queue], vbAtom)),
   Var([node], vbAtom),
   Var([child], vbAtom),
   Var([channel], vbValue, -1),
-  
+
   VectorAdd(queueRef, c),
   HashMapAdd(visitedRef, c, -1),
-  
+
   While(VectorSize(queueRef) <> 0, Do(
     node := VectorItem(queueRef, 0),
     VectorDelete(queueRef, 0),
-    
+
     If(Up(node) = targetRef, Do(
       channel := HashMapItem(visitedRef, node),
-      Trace([Found target, use channel ], channel),
       Break
     )),
-    
+
     Repeat(NrOC(node), Do(
       If(Not(OcConnected(Count, node)), Continue),
       child := Out(Count, node),
-      
-      {Make sure pathfinding is only done through conveyors}
-      if(AttExists([isConveyor]) = 0, child, do(
-        Msg(Concat([No path to the target: ], String(target))),
-        Stop,
-        Return
-      )),
-            
+      {Only search through conveyors}
+      If(AttExists([isConveyor], child) = 0, Continue),
       If(HashMapContainsKey(visitedRef, child), Continue),
       VectorAdd(queueRef, child),
-      
-      channel := HashMapItem(visitedRef, node),
-      If(channel = -1, 
+      If(HashMapItem(visitedRef, node) = -1,
         HashMapAdd(visitedRef, child, Count),
-        HashMapAdd(visitedRef, child, channel)
-      )  
+        HashMapAdd(visitedRef, child, HashMapItem(visitedRef, node))
+      )
     ))
   )),
+
   {Cleanup}
   HashMapDestroy(visitedRef),
   VectorDestroy(queueRef),
-  
-  If(channel < 0, 
-    Trace([Found no valid route to target ], Name(targetRef), [ (internal id: ], targetRef, [ id: ], target, [)])
+
+  If(channel > 0,
+    HashMapAdd(cacheRef, target, channel),
+    Trace([Found no valid route to target ], Name(targetRef), [ id: ], target)
   ),
   Return(channel)
 )]4DS], a, [public], [], false);
@@ -614,160 +719,128 @@ Do(
     ))
   ))
 )]4DS], a, [public], [], false);
-SetAttribute(r(13), [SetNextAttraction_Att], vbVariant, [4DS[IF(
-  Label([setNextAttractionAlgo], Model),
-  SetNextAttractionSimple(p(1)),
-  SetNextAttractionComplex(p(1))
+SetAttribute(r(13), [SetNextAttraction_Att], vbVariant, [4DS[{Select next target}
+{Wrapper function for different attraction selection algorithms}
+{ - p(1): vbAtom - ref to the guest atom}
+
+If(CompareString(NEXT_ATTRACTION_ALGO, [Simple]), SetNextAttractionSimple(p(1)),
+  If(CompareString(NEXT_ATTRACTION_ALGO, [Complex]), SetNextAttractionComplex(p(1)),
+    Error(NEXT_ATTRACTION_ALGO, [is not a valid value for NEXT_ATTRACTION_ALGO! Please choose either simple or complex.])
+  )
 )]4DS], a, [public], [], false);
 SetAttribute(r(14), [SetNextAttractionComplex_Att], vbVariant, [4DS[Do(
-  EnterDebugger(),
-  trace([a]),
-  trace([COMPLEX ALGO]),
+  {EnterDebugger(),}
   Var([atom_visitor], vbValue, p(1)),
   Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
   Var([ran_val], vbValue, Random(100)),
-  Var([t_curr], vBValue, DateTime([hhnnss])),
-  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
-  Var([t_leave], vbValue, 100),  {TODO delete}
-  
-  { Check if the visitor planned to leave the park based on the current time, if not set the probabilities of eating or attraction based on the daytime}
+  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
+  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),      { set by getExitTime when the visitor was created }
+  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
+  Var([p_eat], vbValue, 2),
+
+  { Visitor's planned exit time has passed: go back to the own entrance and leave the park }
   if((t_curr > t_leave),
     Do(
-      setLabel([nextAttraction], Label([entranceid], atom_visitor)),
+      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
       return
-    ), { End of Do / If-True }
-    (if((AND((t_curr >= hr(11)), (t_curr <= hr(13)))),
-      Var([p_eat], vbValue, 30),
-      Var([p_eat], vbValue, 5)
-      ) { End of if }
-    ) { End of If-False }
-  ), { End of if }
-  
-  trace([b]),
-  trace(ran_val),
-  trace(p_eat),    
-  
-  { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }      
-  if((ran_val < p_eat),
-    (setLabel([nextAttraction], getPlaceToEatId, atom_visitor)), { End of If-True }
+    )
+  ),
+
+  { Higher chance to eat around lunch }
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
+    { Visitor wants to eat }
     Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
+
+    { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }
+    Do(
+      Var([category], vbString),
       Var([sum_popularity], vbValue, 0),
       Var([curr_attraction_id], vbValue, 0),
       Var([curr_probability], vbValue, 0),
-      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [v1], vbValue)),       { Used to temporarily save attractions which got pulled by random chance, when it already got visited at least once by the user }
-      Var([possible_attractions_options], vBValue, VectorCreate(atom_visitor, [v2], vBValue)),   { Used to temporarily save the 3 next possible attractions which the visitor wants to visit}
-      While((VectorSize(possible_attractions_options) < 3),
+      Var([tries], vbValue, 0),
+      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [v1], vbValue)),
+      Var([possible_attractions_options], vBValue, VectorCreate(atom_visitor, [v2], vBValue)),
+
+      { Collect up to 3 different allowed attractions; stop after 30 passes so it can never hang }
+      While(And(VectorSize(possible_attractions_options) < 3, tries < 30),
         Do(
-          trace([c]),
+          Inc(tries),
+          category := getCategory(Label([age], atom_visitor)),
           ran_val := Random(100),
-          Repeat(NRows(model), 
+          sum_popularity := 0,
+          Repeat(NRows(model),
             Do(
-              trace([d]),
-              curr_attraction_id := CellAsValue(count, 0, model),
-              curr_probability := CellAsValue(count, 10, model),
-              trace(curr_attraction_id),
-              trace(curr_probability),
+              If(
+                Not(CompareString(category, CellAsString(count, 15, TABLE_ATTRACTIONS))),
+                continue { Skip different categories }
+              ), { End of If }
+              
+              curr_attraction_id := CellAsValue(count, 0, TABLE_ATTRACTIONS),
+              curr_probability := CellAsValue(count, 10, TABLE_ATTRACTIONS),
               sum_popularity := sum_popularity + curr_probability,
-              if((sum_popularity > ran_val), 
-                  Do(
-                    trace([e]),
-                    { Check if visitor can visit this attraction }
-                    if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), continue),
-                    { Check if visitor already visited this attraction and if so check again if it was pulled once and is therefore in the temp list }
-                    if(VectorAny(chosen_attractions_vector, curr_attraction_id), continue),
-                    { Check if the attraction is already part of the possible options, search again}
-                    if(VectorAny(possible_attractions_options, curr_attraction_id), continue),
-                    { Valid Attraction found, add it to the posssible options}
-                    VectorAdd(possible_attractions_options, curr_attraction_id),
-                    trace([f]),
-                    trace(curr_attraction_id),
-                    break
-                   ), { End of Do / If-True }
-                  () { If-False}
-              ) { End of If }
-            ) { End of Do }
-          ) { End of Repeat }
-        ) { End of Do }
-      ), { End of While }
-      
-      {Destroy Temp used Vectors}
+              if((sum_popularity > ran_val),
+                Do(
+                  { Check if visitor can visit this attraction }
+                  if(HashMapItem(hash_map, curr_attraction_id) = -1, break),
+                  { Already pulled before }
+                  if(VectorAny(chosen_attractions_vector, curr_attraction_id), break),
+                  { Already one of the options }
+                  if(VectorAny(possible_attractions_options, curr_attraction_id), break),
+                  { Valid attraction found, add it to the possible options }
+                  VectorAdd(possible_attractions_options, curr_attraction_id),
+                  break
+                )
+              )
+            )
+          )
+        )
+      ),
+
       VectorDestroy(chosen_attractions_vector),
 
-      { Choose the next attraction out of the 3 possibilities based on the utalization of the capacity }
-      trace([g]),
-      trace(VectorSize(possible_attractions_options)),
-      Var([best_choice], vBValue, VectorItem(possible_attractions_options, 0)),
-      Var([best_utilization], vBValue, 101),
-      
-      VectorAll(possible_attractions_options, 
+      { No allowed attraction found: send the visitor home }
+      If(VectorSize(possible_attractions_options) = 0,
         Do(
-          trace([h]),
+          VectorDestroy(possible_attractions_options),
+          setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+          Return
+        )
+      ),
+
+      { Choose the option with the shortest expected waiting time }
+      Var([best_choice], vBValue, VectorItem(possible_attractions_options, 0)),
+      Var([best_utilization], vBValue, getExpectedWaitingTimeFromAttraction(VectorItem(possible_attractions_options, 0))),
+      VectorForAllItems(possible_attractions_options,
+        Do(
           Var([curr_utilization], vBValue, getExpectedWaitingTimeFromAttraction(v)),
           If(curr_utilization < best_utilization,
             Do(
-              trace([i]),
-              trace(best_choice),
               best_choice := v,
               best_utilization := curr_utilization
-            ) { End of Do / If-True}
-          ) { End of If}
-        ) { End of Do }
-      ), { End of VectorAll }
-      setLabel([nextAttraction], best_choice, atom_visitor)
-      
-    ) { End of Do }
-  ) { End of If }
-) { End of Do }]4DS], a, [public], [], false);
-SetAttribute(r(15), [isAllowedToRide_Att], vbVariant, [4DS[{ p(1) is the reference to a visitor }
-{ p(2) is the id of the attraction }
-
-Repeat(NRows(model),
-  DO(
-    VAR([curr_attraction_id], vBValue, CellAsValue(count, 0, model)),
-    
-    IF((p(2) = curr_attraction_id),
-      DO(
-        VAR([visitor_age], vBValue, Label([age], p(1))),
-        VAR([visitor_height],  vBValue, Label([height], p(1))),
-        VAR([min_age], vBValue, CellAsValue(count, 11, model)),
-        VAR([min_height], vBValue, CellAsValue(count, 12, model)),
-        VAR([max_height], vBValue, CellAsValue(count, 13, model)),
-        IF(AND(visitor_age > min_age, visitor_height > min_height, visitor_height < max_height),
-        1,
-        0
+            )
+          )
         )
       ),
-      continue
+
+      VectorDestroy(possible_attractions_options),
+      setLabel([nextAttraction], best_choice, atom_visitor)
     )
   )
-)
-]4DS], a, [public], [], false);
-SetAttribute(r(16), [getPlaceToEatId_Att], vbVariant, [10 + Floor(Random(30))], a, [public], [], false);
-SetAttribute(r(17), [getExpectedWaitingTimeFromAttraction_Att], vbVariant, [4DS[{ p(1) is the ID of the attraction}
+)]4DS], a, [public], [], false);
+SetAttribute(r(15), [getPlaceToEatId_Att], vbVariant, [10 + Floor(Random(30))], a, [public], [], false);
+SetAttribute(r(16), [getExpectedWaitingTimeFromAttraction_Att], vbVariant, [4DS[{ p(1) is the ID of the attraction}
 
 Do(
-  Var([iter_id], vbValue, 0),
   Var([visitors_waiting], vbValue, 0),
-  ForAtomTreeUnder(Model,
-      Do(
-        { Find Attraction Composition Container with matching Id }
-        iter_id := Value(TableFindString(a, [id], 1, 2)),
-        If((p(1) = iter_id),
-        
-        { Find Queue of Composition Container }
-          ForAtomTreeUnder(a,
-            Do(
-              If((CompareString(Name(a), [NormalQueue])),
-                Do(
-                  visitors_waiting := content(a),
-                  break
-                ) { End of Do }
-              ) { End of If }
-            ) { End of Do}
-          ) { End of ForAtomTreeUnder }
-        ) { End of If }
-      ) { End of Do }
-  ), { End of ForAtomTreeUnder }
+  Var([attractionRef], vbAtom),
+  If(HashMapTryGetValue(AtomDataContainer([pois], Model), p(1), attractionRef),
+    visitors_waiting := Content(AtomByName([NormalQueue], attractionRef))
+  ),
   
   Var([curr_attraction_id], vbValue, 0),
   Var([entry_time], vbValue, 0),
@@ -777,235 +850,163 @@ Do(
   
   Repeat(NRows(model), 
     Do(
-      curr_attraction_id := CellAsValue(count, 0, model),
+      curr_attraction_id := CellAsValue(count, 0, TABLE_ATTRACTIONS),
       If((p(1) = curr_attraction_id),
         Do(
-          ride_time := CellAsValue(count, 2, model),
-          entry_time := CellAsValue(count, 3, model),
-          train_capacity := CellAsValue(count, 4, model),
-          nr_of_trains := CellAsValue(count, 5, model),
+          ride_time := CellAsValue(count, 2, TABLE_ATTRACTIONS),
+          entry_time := CellAsValue(count, 3, TABLE_ATTRACTIONS),
+          train_capacity := CellAsValue(count, 4, TABLE_ATTRACTIONS),
+          nr_of_trains := CellAsValue(count, 5, TABLE_ATTRACTIONS),
           break
         ) { End of Do }
       ) { End of If }
     ) { End of Do }
   ), { End of Repeat }
   
-  return(Floor(visitors_waiting / (train_capacity * nr_of_trains)) * (ride_time + entry_time))
+  {A train leaves every Max(entry_time, (entry_time + ride_time) / nr_of_trains) seconds and takes train_capacity visitors}
+  return(if(visitors_waiting = 0, 0,
+    (Floor(visitors_waiting / train_capacity) + 1) *
+    Max(entry_time, (entry_time + ride_time) / nr_of_trains)))
   
 ) { End of Do }]4DS], a, [public], [], false);
-SetAtomSettings([], 33023, 1192);
-DefineFunction([getAttractions], [Various], 0, 0, [4DS[Do(
-  Var(
-    [attractionsRef],
-    vbValue,
-    HashMapCreate(i, [attractions], vbValue, vbValue)
-  ),
-
-  Repeat(
-    nRows(model),
-    Do(
-      Var([attractionId], vbValue, CellAsValue(Count, 0, model)),
-
-      If(
-        Or(
-          Label([age], i) < CellAsValue(Count, 11, model),
-          Label([height], i) < CellAsValue(Count, 12, model),
-          Label([height], i) > CellAsValue(Count, 13, model)
-        ),
-        HashMapAdd(attractionsRef, attractionId, -1),
-        HashMapAdd(attractionsRef, attractionId, 0)
-      )
-    )
-  )
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([getExitTime], [Various], 0, 0, [4DS[Do(
-  EnterDebugger,
-  
-  Var(
-    [exitTime],
-    vbValue,
-    Round(
-      Time - Mod(Time, hr(24)) +
-      hr(
-        if(
-          CompareText(schedule, [Normal]),
-          18 - Abs(Normal(0, 2)),
-          if(
-            CompareText(schedule, [LongHour]),
-            19 - Abs(Normal(0, 2)),
-            if(
-              CompareText(schedule, [Winter]),
-              20 - Abs(Normal(0, 2)),
-              Time
-            )
-          )
+SetAttribute(r(17), [checkConveyors_Att], vbVariant, [4DS[Do(
+  Var([errors], vbValue, 0),
+  ForAtomTreeUnder(Model, Do(
+    Var([ref], vbAtom, a),
+    Var([isFullyConnected], vbValue, 1),
+    If(AttExists([isConveyor], ref) > 0, Do(
+      Repeat(NrIC(ref), 
+        If(Not(IcConnected(Count, ref)), isFullyConnected := 0)
+      ),
+      Repeat(NrOc(ref),
+        If(Not(OcConnected(Count, ref)), isFullyConnected := 0)
+      ),
+      If(isFullyConnected,
+        Color(ref) := ColorLime,
+        Do(
+          Color(ref) := ColorRed,
+          Inc(errors)
         )
       )
-    )
-  ),
-    
-  exitTime
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([getHeight], [Various], 1, 1, [4DS[do(
-  var([ageParam], vbValue, p(1)),
-  var([row], vbValue),
-  var([meanHeight], vbValue),
-
-  if(ageParam <= 18,
-    row := ageParam + 1,
-    if(ageParam <= 29,
-      row := 20,
-      if(ageParam <= 39,
-        row := 21,
-        if(ageParam <= 49,
-          row := 22,
-          if(ageParam <= 59,
-            row := 23,
-            if(ageParam <= 69,
-              row := 24,
-              row := 25
-            )
-          )
-        )
-      )
-    )
-  ),
-
-  meanHeight := CellAsValue(row, 1, AtomByName([Initialize], Model)),
-
-  Round(Normal(meanHeight, 3))
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([search], [Various], 3, 3, [4DS[{c is the atom calling the function}
-{i is the guest}
-
-Do(
-  EnterDebugger(),
-  
-  {Cleanup previous data}
-  If(AtomDataContainer([visited], c) > 0, AtomDataContainerDelete([visited], c)),
-  IF(AtomDataContainer([queue], c) > 0, AtomDataContainerDelete([queue], c)),
-  
-  Var([target], vbValue, Label([nextAttraction], First(c))),
-  Assert(target <= 0),
-  Trace([Target ID: ], target),
-  {Find the atom ref for the given target or stop if the target is not defined}
-  Var([pois], vbValue, AtomDataContainer([pois], Model)),
-  Var([targetRef], vbAtom),
-  If(Not(HashMapTryGetValue(pois, target, targetRef)), Do(
-    Trace([Error while routing guest! Target = '], target, [' is not a valid POI. Is the id of the POI set correctly and was the POI index successful?]),
-    Stop(),
-    Return()
-  )),
-  
-  {breath search}
-  Var([visitedRef], vbValue, HashMapCreate(c, [visited], vbAtom, vbValue)),
-  Var([queueRef], vbValue, VectorCreate(c, [queue], vbAtom)),
-  Var([node], vbAtom),
-  Var([child], vbAtom),
-  Var([channel], vbValue, -1),
-  
-  VectorAdd(queueRef, c),
-  HashMapAdd(visitedRef, c, -1),
-  
-  While(VectorSize(queueRef) <> 0, Do(
-    node := VectorItem(queueRef, 0),
-    VectorDelete(queueRef, 0),
-    
-    If(Up(node) = targetRef, Do(
-      channel := HashMapItem(visitedRef, node),
-      Trace([Found target, use channel ], channel),
-      Break
-    )),
-    
-    Repeat(NrOC(node), Do(
-      If(Not(OcConnected(Count, node)), Continue),
-      child := Out(Count, node),
-      
-      {Make sure pathfinding is only done through conveyors}
-      if(AttExists([isConveyor]) = 0, child, do(
-        Msg(Concat([No path to the target: ], String(target))),
-        Stop,
-        Return
-      )),
-            
-      If(HashMapContainsKey(visitedRef, child), Continue),
-      VectorAdd(queueRef, child),
-      
-      channel := HashMapItem(visitedRef, node),
-      If(channel = -1, 
-        HashMapAdd(visitedRef, child, Count),
-        HashMapAdd(visitedRef, child, channel)
-      )  
     ))
   )),
-  {Cleanup}
-  HashMapDestroy(visitedRef),
-  VectorDestroy(queueRef),
+  If(errors > 0, Error([Found ], errors, [ conveyor(s) which are not connected properly])),
+  Return(errors)
+)]4DS], a, [public], [], false);
+SetAttribute(r(18), [initApple_Att], vbVariant, [4DS[Do(
+  Var([row], vbValue),
+  Var([column], vbValue),
+  Var([container], vbAtom, AtomByName([badAppleScreen], Model)),
+  Var([pixel], vbAtom),
+  DIM([APPLE_FRAME], vbValue, 0),
+  DIM([APPLE_WIDTH], vbValue, 64),
+  DIM([APPLE_HEIGHT], vbValue, 48),
+  DIM([APPLE_NUMBER_OF_FRAMES], vbValue, 13141),
   
-  If(channel < 0, 
-    Trace([Found no valid route to target ], Name(targetRef), [ (internal id: ], targetRef, [ id: ], target, [)])
-  ),
-  Return(channel)
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([connectSchedule], [Various], 0, 0, [4DS[Do(
-  Var([spawnerReferences], vbValue, VectorCreate(c, [spawnerReferencesVector], vbAtom)),
-  Var([availabilityControl], vbAtom, AtomByName([AvailabilityControl], Model)),
+  If(container > 0, DestroyAtom(container)),
   
-  ForAtomTreeUnder(
+  container := CreateAtom(
+    AtomByName([Container], Library),
     Model,
-    If(CompareText(name(a), [Spawner]),VectorAdd(spawnerReferences, a))
+    [badAppleScreen]
   ),
+  SetLoc(-286, 9, 0, container),
+  ReadTableFromFile(container, [C:\Temp\ptsd\data\frames.csv]),
 
-  SetChannels(1, VectorSize(spawnerReferences), availabilityControl),
-  
-  Repeat(
-    VectorSize(spawnerReferences), 
-    Do(
-      Connect(
-        Count,
-        availabilityControl,
-        0,
-        VectorItem(spawnerReferences, Count-1)
-      )
-    )
-  ),
-  
-  VectorDestroy(spawnerReferences),
-
-  if(
-    CompareText(Label([Schedule], Model), [Normal]),
-
-    Connect(
-      1,
-      AtomByName([NormalParkOpenSchedule], Model),
-      1,
-      availabilityControl
-    ),
-
-    if(
-      CompareText(Label([Schedule], Model), [LongHour]),
-
-      Connect(
-        1,
-        AtomByName([LongHourParkOpenSchedule], Model),
-        1,
-        availabilityControl
+  Repeat(APPLE_HEIGHT, Do(
+    row := Count,
+    Repeat(APPLE_WIDTH, Do(
+      column := Count,
+      pixel := CreateAtom(
+        AtomByName([Container], Library),
+        container,
+        Concat([X], String(row), [Y], String(column))
       ),
+      SetLoc(column, row, 0, pixel),
+      Color(pixel) := ColorAqua 
+    ))
+  ))
+)]4DS], a, [public], [], false);
+SetAttribute(r(19), [updateApple_Att], vbVariant, [4DS[Do(
+  Var([n], vbValue, 1),
+  Var([frameData], vbString, 0),
+  Var([container], vbAtom, AtomByName([badAppleScreen], Model)),
+  Assert(container = 0, Do(Trace([First run appleInit]), Return)),
+  
+  {Load frame}
+  frameData := CellAsString(APPLE_FRAME, 0, container),
+  Inc(APPLE_FRAME),
 
-      if(
-        CompareText(Label([Schedule], Model), [Winter]),
+  ForAtomLayerUnder(container, Do(
 
-        Connect(
-          1,
-          AtomByName([WinterParkOpenSchedule], Model),
-          1,
-          availabilityControl
+    If(CompareString(StringAt(frameData, n), [b]),
+      Color(a) := ColorBlack,
+      Color(a) := ColorWhite
+    ),
+    Inc(n)
+  ))
+)]4DS], a, [public], [], false);
+SetAttribute(r(20), [getCategory_Att], vbVariant, [4DS[{ p(1) is age of visitor }
+
+Do(
+  Var([ran_val], vbValue, Random(100)),
+  Var([sum_probabilities], vbValue, 0),
+  Repeat(NCols(TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+    If(p(1) < Cell(0, count, TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+      Do(
+        Var([curr_col], vbValue, count),
+        Repeat(NRows(TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+          Do(
+            sum_probabilities := sum_probabilities + CellAsValue(count, curr_col, TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+            If(sum_probabilities > ran_val,
+              return(CellAsString(count, 0, TABLE_ATTRACTION_CATEGORY_PROBABILITIES))
+            ) { End of If }
+          ) { End of Do }
+        ) { End of Repeat}
+      ) { End of Do }
+    ) { End of If }
+  ) { End of Repeat}
+) { End of Do }]4DS], a, [public], [], false);
+SetAttribute(r(21), [updateAttractionUtilization_Att], vbVariant, [4DS[Do(
+  inc(report_row_cnt),
+  insertRow(report_row_cnt, TABLE_ATTRACTION_UTILIZATION),
+  Var([pois], vbValue, AtomDataContainer([pois], Model)),
+  Repeat(NRows(Model),
+    Do(
+      Var([report_col], vbValue, count),
+      Var([attractionId], vbValue, CellAsValue(report_col, 0, TABLE_ATTRACTIONS)),
+      Var([attractionRef], vbAtom),
+      Var([statusRef], vbAtom),
+      Var([inMaintenance], vbValue, 0),
+      {Attraction in maintenance (AttractionStatus not available) -> -1, otherwise expected waiting time}
+      If(HashMapTryGetValue(pois, attractionId, attractionRef),
+        Do(
+          statusRef := AtomByName([AttractionStatus], attractionRef),
+          If(statusRef > 0, inMaintenance := (Att([Available], statusRef) = 0))
         )
-      )
-    )
-  )
-)
-]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
+      ),
+      setCell(report_row_cnt, report_col,
+        If(inMaintenance, -1, getExpectedWaitingTimeFromAttraction(attractionId)),
+        TABLE_ATTRACTION_UTILIZATION)
+    ) { End of Do }
+  ) { End of Repeat }
+) { End of Do }
+]4DS], a, [public], [], false);
+SetAttribute(r(22), [updateAttractionReport_Att], vbVariant, [4DS[Do(
+  {Sample the expected waiting time of every attraction and store it in AttractionReport:
+   row 2 = running average (min), row 3 = current value (min)}
+  inc(report_sample_cnt),
+  Repeat(NRows(Model),
+    Do(
+      Var([report_col], vbValue, count),
+      Var([curr_waitingTime], vbValue, getExpectedWaitingTimeFromAttraction(CellAsValue(report_col, 0, Model)) / 60),
+      Var([prev_average], vbValue, CellAsValue(2, report_col, TABLE_ATTRACTION_REPORT)),
+      SetCell(2, report_col, prev_average + (curr_waitingTime - prev_average) / report_sample_cnt, TABLE_ATTRACTION_REPORT),
+      SetCell(3, report_col, curr_waitingTime, TABLE_ATTRACTION_REPORT)
+    ) { End of Do }
+  ) { End of Repeat }
+) { End of Do }]4DS], a, [public], [], false);
+SetAtomSettings([], 33023, 1192);
 DefineFunction([unpack], [Various], 0, 0, [4DS[{Don't use a debugger or at least don't step over FromAtomLayerUnder or step into the next iteration of the function.
 This will likely break everything!}
 Do(
@@ -1049,21 +1050,44 @@ Do(
     ))
   ))
 )]4DS], [Unpack nested composition containers. WARNING: This command makes irreversible changes to the model tree. Save model before use!], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([setTrainCapacities], [Various], 0, 0, [4DS[Do(
-  EnterDebugger,
-  Var([poiRef], vbValue, AtomDataContainer([pois], Model)),
-  Var([id], vbValue),
-  Var([attractionRef], vbAtom),
-  Var([entryRef], vbAtom),
-  Repeat(nRows(Model), Do(
-    id := CellAsValue(Count, 0, Model),
-    If(HashMapTryGetValue(poiRef, id, attractionRef), Do(
-      entryRef := AtomByName([EntryStation], attractionRef),
-      Cell(2, 1, entryRef) := CellAsValue(Count, 4, Model)
-    ))
+DefineFunction([updateApple], [Various], 0, 0, [4DS[Do(
+  Var([n], vbValue, 1),
+  Var([frameData], vbString, 0),
+  Var([container], vbAtom, AtomByName([badAppleScreen], Model)),
+  Assert(container = 0, Do(Trace([First run appleInit]), Return)),
+  
+  {Load frame}
+  frameData := CellAsString(APPLE_FRAME, 0, container),
+  Inc(APPLE_FRAME),
+
+  ForAtomLayerUnder(container, Do(
+
+    If(CompareString(StringAt(frameData, n), [b]),
+      Color(a) := ColorBlack,
+      Color(a) := ColorWhite
+    ),
+    Inc(n)
   ))
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([indexPOI], [Various], 0, 0, [4DS[Do(
+)]4DS], [], [], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getExitTime], [Various], 0, 0, [4DS[{Generate a new exit time based on the selected park schedule}
+
+Do(
+  Var([dayStart], vbValue, Time - Mod(Time, hr(24))),
+
+  Var([baseHour], vbValue,
+    If(CompareText(SCHEDULE, [Normal]),   18,
+    If(CompareText(SCHEDULE, [LongHour]), 19,
+    If(CompareText(SCHEDULE, [Winter]),   20,
+                                          18)))
+  ),
+
+  Max(Time, Round(dayStart + hr(baseHour - Abs(Normal(0, 2)))))
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([indexPOI], [Various], 0, 0, [4DS[{Discover all point of interest in the model tree and store their references in a single hash map.}
+{A POI is always a composition container with a id variable.}
+{The id must be unique und greater then zero otherwise an error is raised.}
+
+Do(
   
   {Store all point of interests in the root atom 'Model'}
   AtomDataContainerDelete([pois], Model),
@@ -1072,6 +1096,7 @@ DefineFunction([indexPOI], [Various], 0, 0, [4DS[Do(
   Var([temp], vbValue),
   ForAtomTreeUnder(Model,
     Do(
+      If(AtomDataContainer([routeCache], a) > 0, AtomDataContainerDelete([routeCache], a)),
       temp := Value(TableFindString(a, [id], 1, 2)),
       If(temp > 0, Do(
         {Test if id is defined multiple times and then throw an error}
@@ -1086,267 +1111,122 @@ DefineFunction([indexPOI], [Various], 0, 0, [4DS[Do(
     )
   ),
   Trace([Index successful: Found ], HashMapSize(pois), [ POIs])
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([initalize], [Various], 0, 0, [4DS[Do(
-  ReadTableFromFile(Model, [C:\Temp\ptsd\data\ptsd.csv], [;]),
-  ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
-  indexPOI,
-  dim([schedule], vbString, [LongHour]),
-  connectSchedule,
-  setTrainCapacities,
-  dim([setNextAttractionAlgo], vBValue, 0)
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([SetNextAttraction], [Various], 1, 1, [4DS[IF(
-  Label([setNextAttractionAlgo], Model),
-  SetNextAttractionSimple(p(1)),
-  SetNextAttractionComplex(p(1))
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([isAllowedToRide], [Various], 2, 2, [4DS[{ p(1) is the reference to a visitor }
-{ p(2) is the id of the attraction }
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getHeight], [Various], 1, 1, [4DS[{Calculate the height of a person based on there age and the loaded height distribution.}
+{ p(1): value - Age of the person}
 
-Repeat(NRows(model),
-  DO(
-    VAR([curr_attraction_id], vBValue, CellAsValue(count, 0, model)),
-    
-    IF((p(2) = curr_attraction_id),
-      DO(
-        VAR([visitor_age], vBValue, Label([age], p(1))),
-        VAR([visitor_height],  vBValue, Label([height], p(1))),
-        VAR([min_age], vBValue, CellAsValue(count, 11, model)),
-        VAR([min_height], vBValue, CellAsValue(count, 12, model)),
-        VAR([max_height], vBValue, CellAsValue(count, 13, model)),
-        IF(AND(visitor_age > min_age, visitor_height > min_height, visitor_height < max_height),
-        1,
-        0
+do(
+  var([ageParam], vbValue, p(1)),
+  var([row], vbValue),
+  var([meanHeight], vbValue),
+
+  if(ageParam <= 18,
+    row := ageParam + 1,
+    if(ageParam <= 29,
+      row := 20,
+      if(ageParam <= 39,
+        row := 21,
+        if(ageParam <= 49,
+          row := 22,
+          if(ageParam <= 59,
+            row := 23,
+            if(ageParam <= 69,
+              row := 24,
+              row := 25
+            )
+          )
         )
+      )
+    )
+  ),
+
+  meanHeight := CellAsValue(row, 1, TABLE_HEIGHTS),
+
+  Round(Normal(meanHeight, 3))
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([connectSchedule], [Various], 0, 0, [4DS[Do(
+  Var([spawnerReferences], vbValue, VectorCreate(c, [spawnerReferencesVector], vbAtom)),
+  Var([availabilityControl], vbAtom, AtomByName([AvailabilityControl], Model)),
+  
+  ForAtomTreeUnder(
+    Model,
+    If(CompareText(name(a), [Spawner]),VectorAdd(spawnerReferences, a))
+  ),
+
+  SetChannels(1, VectorSize(spawnerReferences), availabilityControl),
+  
+  Repeat(
+    VectorSize(spawnerReferences), 
+    Do(
+      Connect(
+        Count,
+        availabilityControl,
+        0,
+        VectorItem(spawnerReferences, Count-1)
+      )
+    )
+  ),
+  
+  VectorDestroy(spawnerReferences),
+
+  if(
+    CompareText(SCHEDULE, [Normal]),
+
+    Connect(
+      1,
+      AtomByName([NormalParkOpenSchedule], Model),
+      1,
+      availabilityControl
+    ),
+
+    if(
+      CompareText(SCHEDULE, [LongHour]),
+
+      Connect(
+        1,
+        AtomByName([LongHourParkOpenSchedule], Model),
+        1,
+        availabilityControl
       ),
-      continue
+
+      if(
+        CompareText(SCHEDULE, [Winter]),
+
+        Connect(
+          1,
+          AtomByName([WinterParkOpenSchedule], Model),
+          1,
+          availabilityControl
+        )
+      )
     )
   )
 )
-]4DS], [Checks whether a visitor is allowed to visit a attraction], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([getPlaceToEatId], [Various], 0, 0, [10 + Floor(Random(30))], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([getExpectedWaitingTimeFromAttraction], [Various], 1, 1, [4DS[{ p(1) is the ID of the attraction}
+]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getAttractions], [Various], 0, 0, [4DS[Do(
+  Var(
+    [attractionsRef],
+    vbValue,
+    HashMapCreate(i, [attractions], vbValue, vbValue)
+  ),
 
-Do(
-  Var([iter_id], vbValue, 0),
-  Var([visitors_waiting], vbValue, 0),
-  ForAtomTreeUnder(Model,
-      Do(
-        { Find Attraction Composition Container with matching Id }
-        iter_id := Value(TableFindString(a, [id], 1, 2)),
-        If((p(1) = iter_id),
-        
-        { Find Queue of Composition Container }
-          ForAtomTreeUnder(a,
-            Do(
-              If((CompareString(Name(a), [NormalQueue])),
-                Do(
-                  visitors_waiting := content(a),
-                  break
-                ) { End of Do }
-              ) { End of If }
-            ) { End of Do}
-          ) { End of ForAtomTreeUnder }
-        ) { End of If }
-      ) { End of Do }
-  ), { End of ForAtomTreeUnder }
-  
-  Var([curr_attraction_id], vbValue, 0),
-  Var([entry_time], vbValue, 0),
-  Var([ride_time], vbValue, 0),
-  Var([train_capacity], vbValue, 0),
-  Var([nr_of_trains], vbValue, 0),
-  
-  Repeat(NRows(model), 
+  Repeat(
+    nRows(model),
     Do(
-      curr_attraction_id := CellAsValue(count, 0, model),
-      If((p(1) = curr_attraction_id),
-        Do(
-          ride_time := CellAsValue(count, 2, model),
-          entry_time := CellAsValue(count, 3, model),
-          train_capacity := CellAsValue(count, 4, model),
-          nr_of_trains := CellAsValue(count, 5, model),
-          break
-        ) { End of Do }
-      ) { End of If }
-    ) { End of Do }
-  ), { End of Repeat }
-  
-  return(Floor(visitors_waiting / (train_capacity * nr_of_trains)) * (ride_time + entry_time))
-  
-) { End of Do }]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([SetNextAttractionComplex], [Various], 1, 1, [4DS[Do(
-  EnterDebugger(),
-  trace([a]),
-  trace([COMPLEX ALGO]),
-  Var([atom_visitor], vbValue, p(1)),
-  Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
-  Var([ran_val], vbValue, Random(100)),
-  Var([t_curr], vBValue, DateTime([hhnnss])),
-  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
-  Var([t_leave], vbValue, 100),  {TODO delete}
-  
-  { Check if the visitor planned to leave the park based on the current time, if not set the probabilities of eating or attraction based on the daytime}
-  if((t_curr > t_leave),
-    Do(
-      setLabel([nextAttraction], Label([entranceid], atom_visitor)),
-      return
-    ), { End of Do / If-True }
-    (if((AND((t_curr >= hr(11)), (t_curr <= hr(13)))),
-      Var([p_eat], vbValue, 30),
-      Var([p_eat], vbValue, 5)
-      ) { End of if }
-    ) { End of If-False }
-  ), { End of if }
-  
-  trace([b]),
-  trace(ran_val),
-  trace(p_eat),    
-  
-  { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }      
-  if((ran_val < p_eat),
-    (setLabel([nextAttraction], getPlaceToEatId, atom_visitor)), { End of If-True }
-    Do(
-      Var([sum_popularity], vbValue, 0),
-      Var([curr_attraction_id], vbValue, 0),
-      Var([curr_probability], vbValue, 0),
-      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [v1], vbValue)),       { Used to temporarily save attractions which got pulled by random chance, when it already got visited at least once by the user }
-      Var([possible_attractions_options], vBValue, VectorCreate(atom_visitor, [v2], vBValue)),   { Used to temporarily save the 3 next possible attractions which the visitor wants to visit}
-      While((VectorSize(possible_attractions_options) < 3),
-        Do(
-          trace([c]),
-          ran_val := Random(100),
-          Repeat(NRows(model), 
-            Do(
-              trace([d]),
-              curr_attraction_id := CellAsValue(count, 0, model),
-              curr_probability := CellAsValue(count, 10, model),
-              trace(curr_attraction_id),
-              trace(curr_probability),
-              sum_popularity := sum_popularity + curr_probability,
-              if((sum_popularity > ran_val), 
-                  Do(
-                    trace([e]),
-                    { Check if visitor can visit this attraction }
-                    if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), continue),
-                    { Check if visitor already visited this attraction and if so check again if it was pulled once and is therefore in the temp list }
-                    if(VectorAny(chosen_attractions_vector, curr_attraction_id), continue),
-                    { Check if the attraction is already part of the possible options, search again}
-                    if(VectorAny(possible_attractions_options, curr_attraction_id), continue),
-                    { Valid Attraction found, add it to the posssible options}
-                    VectorAdd(possible_attractions_options, curr_attraction_id),
-                    trace([f]),
-                    trace(curr_attraction_id),
-                    break
-                   ), { End of Do / If-True }
-                  () { If-False}
-              ) { End of If }
-            ) { End of Do }
-          ) { End of Repeat }
-        ) { End of Do }
-      ), { End of While }
-      
-      {Destroy Temp used Vectors}
-      VectorDestroy(chosen_attractions_vector),
+      Var([attractionId], vbValue, CellAsValue(Count, 0, TABLE_ATTRACTIONS)),
 
-      { Choose the next attraction out of the 3 possibilities based on the utalization of the capacity }
-      trace([g]),
-      trace(VectorSize(possible_attractions_options)),
-      Var([best_choice], vBValue, VectorItem(possible_attractions_options, 0)),
-      Var([best_utilization], vBValue, 101),
-      
-      VectorAll(possible_attractions_options, 
-        Do(
-          trace([h]),
-          Var([curr_utilization], vBValue, getExpectedWaitingTimeFromAttraction(v)),
-          If(curr_utilization < best_utilization,
-            Do(
-              trace([i]),
-              trace(best_choice),
-              best_choice := v,
-              best_utilization := curr_utilization
-            ) { End of Do / If-True}
-          ) { End of If}
-        ) { End of Do }
-      ), { End of VectorAll }
-      setLabel([nextAttraction], best_choice, atom_visitor)
-      
-    ) { End of Do }
-  ) { End of If }
-) { End of Do }]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
-  EnterDebugger(),
-  trace([a]),
-   trace([SIMPLE ALGO]),
-  Var([atom_visitor], vbValue, p(1)),
-  Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
-  Var([ran_val], vbValue, Random(100)),
-  Var([t_curr], vBValue, DateTime([hhnnss])),
-  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
-  Var([t_leave], vbValue, 1000), { TODO delete }
-  
-  { Check if the visitor planned to leave the park based on the current time, if not set the probabilities of eating or attraction based on the daytime}
-  if((t_curr > t_leave),
-    Do(
-      setLabel([nextAttraction], Label([entranceid], atom_visitor)),
-      return
-    ), { End of Do / If-True}
-    (if((AND((t_curr >= hr(11)), (t_curr <= hr(13)))),
-      Var([p_eat], vbValue, 30),
-      Var([p_eat], vbValue, 5)))),
-  trace([b]),
-  trace(ran_val),
-  trace(p_eat),    
-  { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }      
-  if((ran_val < p_eat),
-    (setLabel([nextAttraction], getPlaceToEatId, atom_visitor)),
-      Do(
-      Var([sum_popularity], vbValue, 0),
-      Var([curr_attraction_id], vbValue, 0),
-      Var([curr_probability], vbValue, 0),
-      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [temp], vbValue)),   { Used to temporarily save attractions which got pulled by random chance, when it already got visited at least once by the user }
-      While((1),
-      (Do(
-        trace([c]),
-        ran_val := Random(100),
-        Repeat(NRows(model), 
-          Do(
-            trace([d]),
-            curr_attraction_id := CellAsValue(count, 0, model),
-            curr_probability := CellAsValue(count, 10, model),
-            trace(curr_attraction_id),
-            trace(curr_probability),
-            sum_popularity := sum_popularity + curr_probability,
-            if((sum_popularity > ran_val), 
-                (Do(
-                  trace([e]),
-                  { Check if visitor can visit this attraction }
-                  if((Not(isAllowedToRide(atom_visitor, curr_attraction_id))), continue),
-                  { Check if visitor already visited this attraction and if so check again if it was pulled once and is therefore in the temp list }
-                  if(VectorAny(chosen_attractions_vector, curr_attraction_id), continue),
-                  { Valid Attraction found, set Label and destroy Temp List }
-                  VectorDestroy(chosen_attractions_vector),
-                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
-                  trace([f]),
-                  trace(curr_attraction_id),
-                  return
-                  )),
-                ()
-            )
-        ))
-      )))
-    )))
-]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
-DefineFunction([setEntryLabels], [Various], 0, 0, [4DS[Do(
-  SetLabel([hasFastPass], fastPass, i),
-  SetLabel([entryTime], Time, i),
-  SetLabel([exitTime], getExitTime, i),
-  SetLabel([age], getAge, i),
-  SetLabel([height], getHeight(Label([age], i)), i),
-  SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
-  getAttractions
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
+      If(
+        Or(
+          Label([age], i) < CellAsValue(Count, 11, TABLE_ATTRACTIONS),
+          Label([height], i) < CellAsValue(Count, 12, TABLE_ATTRACTIONS),
+          Label([height], i) > CellAsValue(Count, 13, TABLE_ATTRACTIONS)
+        ),
+        HashMapAdd(attractionsRef, attractionId, -1),
+        HashMapAdd(attractionsRef, attractionId, 0)
+      )
+    )
+  )
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 DefineFunction([getAge], [Various], 0, 0, [4DS[Do(
   EnterDebugger,  
 
@@ -1377,7 +1257,521 @@ DefineFunction([getAge], [Various], 0, 0, [4DS[Do(
   ),
 
   Return(ageParam)
-)]4DS], [0], [0], [public], [Function Editor43], a, 0, vbVariant, []);
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([setEntryLabels], [Various], 0, 0, [4DS[Do(
+  SetLabel([hasFastPass], fastPass, i),
+  SetLabel([entryTime], Time, i),
+  SetLabel([exitTime], getExitTime, i),
+  SetLabel([age], getAge, i),
+  SetLabel([height], getHeight(Label([age], i)), i),
+  SetLabel([entranceId], Value(TableFindString(up(c), [id], 1, 2)), i),
+  setLabel([hasEaten], -1, i),
+  getAttractions
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([setTrainCapacities], [Various], 0, 0, [4DS[Do(
+  EnterDebugger,
+  Var([poiRef], vbValue, AtomDataContainer([pois], Model)),
+  Var([id], vbValue),
+  Var([attractionRef], vbAtom),
+  Var([entryRef], vbAtom),
+  Repeat(nRows(Model), Do(
+    id := CellAsValue(Count, 0, Model),
+    If(HashMapTryGetValue(poiRef, id, attractionRef), Do(
+      entryRef := AtomByName([EntryStation], attractionRef),
+      Cell(2, 1, entryRef) := CellAsValue(Count, 4, TABLE_ATTRACTIONS)
+    ))
+  ))
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([setNextAttractionSimple], [Various], 1, 1, [4DS[Do(
+  Var([atom_visitor], vbValue, p(1)),
+  Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
+  Var([ran_val], vbValue, Random(100)),
+  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
+  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),
+  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
+  Var([p_eat], vbValue, 2),
+
+  { Planned exit time has passed: go back to the own entrance and leave the park }
+  if((t_curr > t_leave),
+    Do(
+      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+      return
+    )
+  ),
+
+  { Higher chance to eat around lunch }
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
+    { Visitor wants to eat }
+    Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
+    
+    { Visitor wants to ride: pick an attraction by popularity }
+    Do(
+      Var([category], vbString),
+      Var([sum_popularity], vbValue, 0),
+      Var([curr_attraction_id], vbValue, 0),
+      Var([tries], vbValue, 0),
+      Var([found], vbValue, 0),
+
+      { At most 30 draws so it can never hang }
+      While(And(Not(found), tries < 30),
+        Do(
+          Inc(tries),
+          ran_val := Random(100),
+          sum_popularity := 0,
+          category := getCategory(Label([age], atom_visitor)),
+          Repeat(NRows(model),
+            Do(
+              If(
+                Not(CompareString(category, CellAsString(count, 15, TABLE_ATTRACTIONS))),
+                continue { Skip different categories }
+              ), { End of If }
+              
+              curr_attraction_id := CellAsValue(count, 0, TABLE_ATTRACTIONS),
+              sum_popularity := sum_popularity + CellAsValue(count, 10, TABLE_ATTRACTIONS),
+              if((sum_popularity > ran_val),
+                Do(
+                  { Not allowed (age/height): try the next attraction in the table }
+                  if(HashMapItem(hash_map, curr_attraction_id) = -1, break),
+                  setLabel([nextAttraction], curr_attraction_id, atom_visitor),
+                  found := 1,
+                  break
+                )
+              )
+            )
+          )
+        )
+      ),
+
+      { No allowed attraction found: send the visitor home }
+      if(Not(found),
+        setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor)
+      )
+    )
+  )
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([search], [Various], 0, 0, [4DS[Do(
+  {EnterDebugger(),}
+  Var([target], vbValue, Label([nextAttraction], First(c))),
+
+  {Route cache: the paths never change during a run, so each intersection remembers the channel per target}
+  Var([cacheRef], vbValue, AtomDataContainer([routeCache], c)),
+  If(cacheRef = 0, cacheRef := HashMapCreate(c, [routeCache], vbValue, vbValue)),
+  Var([cached], vbValue),
+  If(HashMapTryGetValue(cacheRef, target, cached), Return(cached)),
+
+  {Cleanup previous data}
+  If(AtomDataContainer([visited], c) > 0, AtomDataContainerDelete([visited], c)),
+  If(AtomDataContainer([queue], c) > 0, AtomDataContainerDelete([queue], c)),
+
+  {Find the atom ref for the given target or stop if the target is not defined}
+  Var([pois], vbValue, AtomDataContainer([pois], Model)),
+  Var([targetRef], vbAtom),
+  If(Not(HashMapTryGetValue(pois, target, targetRef)), Do(
+    Trace([Error while routing guest! Target = '], target, [' is not a valid POI.]),
+    Stop(),
+    Return()
+  )),
+
+  {breadth-first search}
+  Var([visitedRef], vbValue, HashMapCreate(c, [visited], vbAtom, vbValue)),
+  Var([queueRef], vbValue, VectorCreate(c, [queue], vbAtom)),
+  Var([node], vbAtom),
+  Var([child], vbAtom),
+  Var([channel], vbValue, -1),
+
+  VectorAdd(queueRef, c),
+  HashMapAdd(visitedRef, c, -1),
+
+  While(VectorSize(queueRef) <> 0, Do(
+    node := VectorItem(queueRef, 0),
+    VectorDelete(queueRef, 0),
+
+    If(Up(node) = targetRef, Do(
+      channel := HashMapItem(visitedRef, node),
+      Break
+    )),
+
+    Repeat(NrOC(node), Do(
+      If(Not(OcConnected(Count, node)), Continue),
+      child := Out(Count, node),
+      {Only search through conveyors}
+      If(AttExists([isConveyor], child) = 0, Continue),
+      If(HashMapContainsKey(visitedRef, child), Continue),
+      VectorAdd(queueRef, child),
+      If(HashMapItem(visitedRef, node) = -1,
+        HashMapAdd(visitedRef, child, Count),
+        HashMapAdd(visitedRef, child, HashMapItem(visitedRef, node))
+      )
+    ))
+  )),
+
+  {Cleanup}
+  HashMapDestroy(visitedRef),
+  VectorDestroy(queueRef),
+
+  If(channel > 0,
+    HashMapAdd(cacheRef, target, channel),
+    Trace([Found no valid route to target ], Name(targetRef), [ id: ], target)
+  ),
+  Return(channel)
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([SetNextAttraction], [Various], 1, 1, [4DS[{Select next target}
+{Wrapper function for different attraction selection algorithms}
+{ - p(1): vbAtom - ref to the guest atom}
+
+If(CompareString(NEXT_ATTRACTION_ALGO, [Simple]), SetNextAttractionSimple(p(1)),
+  If(CompareString(NEXT_ATTRACTION_ALGO, [Complex]), SetNextAttractionComplex(p(1)),
+    Error(NEXT_ATTRACTION_ALGO, [is not a valid value for NEXT_ATTRACTION_ALGO! Please choose either simple or complex.])
+  )
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([SetNextAttractionComplex], [Various], 1, 1, [4DS[Do(
+  {EnterDebugger(),}
+  Var([atom_visitor], vbValue, p(1)),
+  Var([hash_map], vbAtom, AtomDataContainer([attractions], atom_visitor)),
+  Var([ran_val], vbValue, Random(100)),
+  Var([t_curr], vbValue, Time),                                  { simulation time, not the computer clock }
+  Var([t_leave], vbValue, Label([exitTime], atom_visitor)),      { set by getExitTime when the visitor was created }
+  Var([t_day], vbValue, Mod(Time, hr(24))),                      { time of day, for the lunch window }
+  Var([p_eat], vbValue, 2),
+
+  { Visitor's planned exit time has passed: go back to the own entrance and leave the park }
+  if((t_curr > t_leave),
+    Do(
+      setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+      return
+    )
+  ),
+
+  { Higher chance to eat around lunch }
+  if((AND((t_day >= hr(11)), (t_day <= hr(13)))), p_eat := 30),
+
+  if(AND((Label([hasEaten], atom_visitor) = -1), (ran_val < p_eat)),
+    { Visitor wants to eat }
+    Do(
+      setLabel([nextAttraction], getPlaceToEatId, atom_visitor),
+      setLabel([hasEaten], 1, atom_visitor)
+    ),
+
+    { Visitor wants to do an attraction, get the next attraction based on popularity of the attractions }
+    Do(
+      Var([category], vbString),
+      Var([sum_popularity], vbValue, 0),
+      Var([curr_attraction_id], vbValue, 0),
+      Var([curr_probability], vbValue, 0),
+      Var([tries], vbValue, 0),
+      Var([chosen_attractions_vector], vbValue, VectorCreate(atom_visitor, [v1], vbValue)),
+      Var([possible_attractions_options], vBValue, VectorCreate(atom_visitor, [v2], vBValue)),
+
+      { Collect up to 3 different allowed attractions; stop after 30 passes so it can never hang }
+      While(And(VectorSize(possible_attractions_options) < 3, tries < 30),
+        Do(
+          Inc(tries),
+          category := getCategory(Label([age], atom_visitor)),
+          ran_val := Random(100),
+          sum_popularity := 0,
+          Repeat(NRows(model),
+            Do(
+              If(
+                Not(CompareString(category, CellAsString(count, 15, TABLE_ATTRACTIONS))),
+                continue { Skip different categories }
+              ), { End of If }
+              
+              curr_attraction_id := CellAsValue(count, 0, TABLE_ATTRACTIONS),
+              curr_probability := CellAsValue(count, 10, TABLE_ATTRACTIONS),
+              sum_popularity := sum_popularity + curr_probability,
+              if((sum_popularity > ran_val),
+                Do(
+                  { Check if visitor can visit this attraction }
+                  if(HashMapItem(hash_map, curr_attraction_id) = -1, break),
+                  { Already pulled before }
+                  if(VectorAny(chosen_attractions_vector, curr_attraction_id), break),
+                  { Already one of the options }
+                  if(VectorAny(possible_attractions_options, curr_attraction_id), break),
+                  { Valid attraction found, add it to the possible options }
+                  VectorAdd(possible_attractions_options, curr_attraction_id),
+                  break
+                )
+              )
+            )
+          )
+        )
+      ),
+
+      VectorDestroy(chosen_attractions_vector),
+
+      { No allowed attraction found: send the visitor home }
+      If(VectorSize(possible_attractions_options) = 0,
+        Do(
+          VectorDestroy(possible_attractions_options),
+          setLabel([nextAttraction], Label([entranceId], atom_visitor), atom_visitor),
+          Return
+        )
+      ),
+
+      { Choose the option with the shortest expected waiting time }
+      Var([best_choice], vBValue, VectorItem(possible_attractions_options, 0)),
+      Var([best_utilization], vBValue, getExpectedWaitingTimeFromAttraction(VectorItem(possible_attractions_options, 0))),
+      VectorForAllItems(possible_attractions_options,
+        Do(
+          Var([curr_utilization], vBValue, getExpectedWaitingTimeFromAttraction(v)),
+          If(curr_utilization < best_utilization,
+            Do(
+              best_choice := v,
+              best_utilization := curr_utilization
+            )
+          )
+        )
+      ),
+
+      VectorDestroy(possible_attractions_options),
+      setLabel([nextAttraction], best_choice, atom_visitor)
+    )
+  )
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getPlaceToEatId], [Various], 0, 0, [10 + Floor(Random(30))], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getExpectedWaitingTimeFromAttraction], [Various], 1, 1, [4DS[{ p(1) is the ID of the attraction}
+
+Do(
+  Var([visitors_waiting], vbValue, 0),
+  Var([attractionRef], vbAtom),
+  If(HashMapTryGetValue(AtomDataContainer([pois], Model), p(1), attractionRef),
+    visitors_waiting := Content(AtomByName([NormalQueue], attractionRef))
+  ),
+  
+  Var([curr_attraction_id], vbValue, 0),
+  Var([entry_time], vbValue, 0),
+  Var([ride_time], vbValue, 0),
+  Var([train_capacity], vbValue, 0),
+  Var([nr_of_trains], vbValue, 0),
+  
+  Repeat(NRows(model), 
+    Do(
+      curr_attraction_id := CellAsValue(count, 0, TABLE_ATTRACTIONS),
+      If((p(1) = curr_attraction_id),
+        Do(
+          ride_time := CellAsValue(count, 2, TABLE_ATTRACTIONS),
+          entry_time := CellAsValue(count, 3, TABLE_ATTRACTIONS),
+          train_capacity := CellAsValue(count, 4, TABLE_ATTRACTIONS),
+          nr_of_trains := CellAsValue(count, 5, TABLE_ATTRACTIONS),
+          break
+        ) { End of Do }
+      ) { End of If }
+    ) { End of Do }
+  ), { End of Repeat }
+  
+  {A train leaves every Max(entry_time, (entry_time + ride_time) / nr_of_trains) seconds and takes train_capacity visitors}
+  return(if(visitors_waiting = 0, 0,
+    (Floor(visitors_waiting / train_capacity) + 1) *
+    Max(entry_time, (entry_time + ride_time) / nr_of_trains)))
+  
+) { End of Do }]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([checkConveyors], [Various], 0, 0, [4DS[Do(
+  Var([errors], vbValue, 0),
+  ForAtomTreeUnder(Model, Do(
+    Var([ref], vbAtom, a),
+    Var([isFullyConnected], vbValue, 1),
+    If(AttExists([isConveyor], ref) > 0, Do(
+      Repeat(NrIC(ref), 
+        If(Not(IcConnected(Count, ref)), isFullyConnected := 0)
+      ),
+      Repeat(NrOc(ref),
+        If(Not(OcConnected(Count, ref)), isFullyConnected := 0)
+      ),
+      If(isFullyConnected,
+        Color(ref) := ColorLime,
+        Do(
+          Color(ref) := ColorRed,
+          Inc(errors)
+        )
+      )
+    ))
+  )),
+  If(errors > 0, Error([Found ], errors, [ conveyor(s) which are not connected properly])),
+  Return(errors)
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([updateAttractionUtilization], [Various], 0, 0, [4DS[Do(
+  inc(report_row_cnt),
+  insertRow(report_row_cnt, TABLE_ATTRACTION_UTILIZATION),
+  Var([pois], vbValue, AtomDataContainer([pois], Model)),
+  Repeat(NRows(Model),
+    Do(
+      Var([report_col], vbValue, count),
+      Var([attractionId], vbValue, CellAsValue(report_col, 0, TABLE_ATTRACTIONS)),
+      Var([attractionRef], vbAtom),
+      Var([statusRef], vbAtom),
+      Var([inMaintenance], vbValue, 0),
+      {Attraction in maintenance (AttractionStatus not available) -> -1, otherwise expected waiting time}
+      If(HashMapTryGetValue(pois, attractionId, attractionRef),
+        Do(
+          statusRef := AtomByName([AttractionStatus], attractionRef),
+          If(statusRef > 0, inMaintenance := (Att([Available], statusRef) = 0))
+        )
+      ),
+      setCell(report_row_cnt, report_col,
+        If(inMaintenance, -1, getExpectedWaitingTimeFromAttraction(attractionId)),
+        TABLE_ATTRACTION_UTILIZATION)
+    ) { End of Do }
+  ) { End of Repeat }
+) { End of Do }
+]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([updateAttractionReport], [Various], 0, 0, [4DS[Do(
+  {Sample the expected waiting time of every attraction and store it in AttractionReport:
+   row 2 = running average (min), row 3 = current value (min)}
+  inc(report_sample_cnt),
+  Repeat(NRows(Model),
+    Do(
+      Var([report_col], vbValue, count),
+      Var([curr_waitingTime], vbValue, getExpectedWaitingTimeFromAttraction(CellAsValue(report_col, 0, Model)) / 60),
+      Var([prev_average], vbValue, CellAsValue(2, report_col, TABLE_ATTRACTION_REPORT)),
+      SetCell(2, report_col, prev_average + (curr_waitingTime - prev_average) / report_sample_cnt, TABLE_ATTRACTION_REPORT),
+      SetCell(3, report_col, curr_waitingTime, TABLE_ATTRACTION_REPORT)
+    ) { End of Do }
+  ) { End of Repeat }
+) { End of Do }]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([getCategory], [Various], 1, 1, [4DS[{ p(1) is age of visitor }
+
+Do(
+  Var([ran_val], vbValue, Random(100)),
+  Var([sum_probabilities], vbValue, 0),
+  Repeat(NCols(TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+    If(p(1) < Cell(0, count, TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+      Do(
+        Var([curr_col], vbValue, count),
+        Repeat(NRows(TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+          Do(
+            sum_probabilities := sum_probabilities + CellAsValue(count, curr_col, TABLE_ATTRACTION_CATEGORY_PROBABILITIES),
+            If(sum_probabilities > ran_val,
+              return(CellAsString(count, 0, TABLE_ATTRACTION_CATEGORY_PROBABILITIES))
+            ) { End of If }
+          ) { End of Do }
+        ) { End of Repeat}
+      ) { End of Do }
+    ) { End of If }
+  ) { End of Repeat}
+) { End of Do }]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([initApple], [Various], 0, 0, [4DS[Do(
+  Var([row], vbValue),
+  Var([column], vbValue),
+  Var([container], vbAtom, AtomByName([badAppleScreen], Model)),
+  Var([pixel], vbAtom),
+  DIM([APPLE_FRAME], vbValue, 0),
+  DIM([APPLE_WIDTH], vbValue, 64),
+  DIM([APPLE_HEIGHT], vbValue, 48),
+  DIM([APPLE_NUMBER_OF_FRAMES], vbValue, 13141),
+  
+  If(container > 0, DestroyAtom(container)),
+  
+  container := CreateAtom(
+    AtomByName([Container], Library),
+    Model,
+    [badAppleScreen]
+  ),
+  SetLoc(-286, 9, 0, container),
+  ReadTableFromFile(container, [C:\Temp\ptsd\data\frames.csv]),
+
+  Repeat(APPLE_HEIGHT, Do(
+    row := Count,
+    Repeat(APPLE_WIDTH, Do(
+      column := Count,
+      pixel := CreateAtom(
+        AtomByName([Container], Library),
+        container,
+        Concat([X], String(row), [Y], String(column))
+      ),
+      SetLoc(column, row, 0, pixel),
+      Color(pixel) := ColorAqua 
+    ))
+  ))
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
+DefineFunction([initalize], [Various], 0, 0, [4DS[{Triggered on every reset and save.}
+{Load external data sources, set global constants and prepare model}
+
+Do(
+  
+  {------- C O N F I G U R A T I O N -------}
+  
+  {Speed of guest (used on all conveyors in the park) in m/s. Must be greater than zero}
+  Dim([WALKING_SPEED], vbValue, 1.3),
+  
+  {Used opening houres. 
+  Defines when guest can enter the park and when they leave.
+  Attraction don't observe the opening hours. 
+  Possible options are:
+    - Normal (09:00 - 18:00)
+    - LongHour (09:00 - 19:00)
+    - Winter (11:00 - 20:00)}
+  Dim([SCHEDULE], vbString, [LongHour]),
+  
+  {Used algorithm to select next attractions. 
+  This defines how guest will behave and choose their next destination
+  Possible options are:
+    - Simple (based on popularity and category)
+    - Complex (simple + waiting times)}
+  Dim([NEXT_ATTRACTION_ALGO], vbString, [Simple]),
+  
+  {Number of guests that visit the park per day}
+  {The value is split evenly among all entrances}
+  Dim([MAX_VISITORS], vbValue, 7000),
+  
+  {Who knows what will happen if we set this variable to 1. Lags may occure!}
+  Dim([APPLE], vbValue, 0),
+  
+  {-----------------------------------------------------------------------------------------------------------}
+  {-------------   D O   N O T   C H A N G E   A N Y T H I N G   B E L O W   T H I S   L I N E   -------------}
+  {-----------------------------------------------------------------------------------------------------------}
+  
+  
+  { Constants }
+  
+  Dim([TABLE_ATTRACTIONS], vbAtom, AtomByName([AttractionsTable], Model)),
+  Dim([TABLE_FOODSPOTS], vbAtom, AtomByName([FoodspotsTable], Model)),
+  Dim([TABLE_HEIGHTS], vbAtom, AtomByName([HeightsTable], Model)),
+  Dim([TABLE_ATTRACTION_CATEGORY_PROBABILITIES], vbAtom, AtomByName([AttractionCategoryProbabilitiesTable], Model)),
+  Dim([TABLE_ATTRACTION_UTILIZATION], vbAtom, AtomByName([AttractionUtilizationTable], Model)),
+  Dim([TABLE_ATTRACTION_REPORT], vbAtom, AtomByName([AttractionReportTable], Model)),
+
+  { Load external data }
+
+  ReadTableFromFile(TABLE_ATTRACTIONS, [C:\Temp\ptsd\data\attractions.csv], [;]),
+  ReadTableFromFile(TABLE_FOODSPOTS, [C:\Temp\ptsd\data\foodspots.csv], [;]),
+  ReadTableFromFile(TABLE_HEIGHTS, [C:\Temp\ptsd\data\heights.csv], [;]),
+  
+  {DEPRECATED} ReadTableFromFile(Model, [C:\Temp\ptsd\data\attractions.csv], [;]),
+  {DEPRECATED} ReadTableFromFile(AtomByName([Initialize], Model), [C:\Temp\ptsd\data\heights.csv], [;]),
+    
+  { Prepare model }
+  
+  indexPOI,
+  connectSchedule,
+  checkConveyors,
+  setTrainCapacities,
+  
+  { Reporting }
+  
+  SetTable(3, NRows(Model), TABLE_ATTRACTION_REPORT),
+  setCell(0, 0, [Data key], TABLE_ATTRACTION_REPORT),
+  setCell(1, 0, [Visitors entered], TABLE_ATTRACTION_REPORT),
+  setCell(2, 0, [Avg waiting time (min)], TABLE_ATTRACTION_REPORT),
+  setCell(3, 0, [Current waiting time (min)], TABLE_ATTRACTION_REPORT),
+  Repeat(NRows(Model), Do(
+    setCell(0, count, CellAsString(count, 1, Model), TABLE_ATTRACTION_REPORT),
+    setCell(1, count, 0, TABLE_ATTRACTION_REPORT),
+    setCell(2, count, 0, TABLE_ATTRACTION_REPORT),
+    setCell(3, count, 0, TABLE_ATTRACTION_REPORT)
+  )),
+  dim([report_row_cnt], vbValue, 0),
+  dim([report_sample_cnt], vbValue, 0),
+  SetTable(1, NRows(Model), TABLE_ATTRACTION_UTILIZATION),
+  Repeat(NRows(Model), setCell(0, count, CellAsString(count, 1, Model), TABLE_ATTRACTION_UTILIZATION)),
+  
+  { ???? }
+  If(APPLE, initApple)
+)]4DS], [0], [0], [public], [Function Editor], a, 0, vbVariant, []);
 Set(Icon(a), 
 	RegisterIcon(pDir([media\images\default.jpg]), [default]));
 SetMaterial(
@@ -1390,7 +1784,7 @@ SetSize(8, 2, 1);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
-SetTable(17, 8);
+SetTable(22, 8);
 CreateTableColumn(0, 64, [``
 1
 3
@@ -1406,9 +1800,14 @@ CreateTableColumn(0, 64, [``
 12
 13
 14
-15
 16
 17
+19
+20
+21
+22
+23
+22
 ]);
 CreateTableColumn(1, 64, [`Function`
 `getExitTime`
@@ -1425,11 +1824,21 @@ CreateTableColumn(1, 64, [`Function`
 `unpack`
 `SetNextAttraction`
 `SetNextAttractionComplex`
-`isAllowedToRide`
 `getPlaceToEatId`
 `getExpectedWaitingTimeFromAttraction`
+`checkConveyors`
+`initApple`
+`updateApple`
+`getCategory`
+`updateAttractionUtilization`
+`updateAttractionReport`
 ]);
 CreateTableColumn(2, 64, [`Category`
+`Various`
+`Various`
+`Various`
+`Various`
+`Various`
 `Various`
 `Various`
 `Various`
@@ -1459,13 +1868,18 @@ CreateTableColumn(3, 64, [`Minpar`
 0
 0
 1
-3
+0
 0
 1
 1
-2
 0
 1
+0
+0
+0
+1
+0
+0
 ]);
 CreateTableColumn(4, 64, [`Maxpar`
 0
@@ -1478,13 +1892,18 @@ CreateTableColumn(4, 64, [`Maxpar`
 0
 0
 1
-3
+0
 0
 1
 1
-2
 0
 1
+0
+0
+0
+1
+0
+0
 ]);
 CreateTableColumn(5, 64, [`Helptext`
 0
@@ -1501,7 +1920,12 @@ CreateTableColumn(5, 64, [`Helptext`
 `Unpack nested composition containers. WARNING: This command makes irreversible changes to the model tree. Save model before use!`
 0
 0
-`Checks whether a visitor is allowed to visit a attraction`
+0
+0
+0
+0
+0
+0
 0
 0
 ]);
@@ -1523,20 +1947,30 @@ CreateTableColumn(6, 64, [`Example`
 0
 0
 0
+0
+0
+0
+0
+0
 ]);
 CreateTableColumn(7, 64, [`Include`
+0
+0
+0
+0
+0
+0
+0
+1
+0
+1
+1
 1
 0
 0
 0
 0
 0
-0
-1
-0
-1
-1
-1
 0
 0
 0
@@ -1561,6 +1995,11 @@ CreateTableColumn(8, 64, [`Sort order`
 15
 16
 17
+18
+19
+20
+21
+22
 ]);
 SetStatus(0);
 ExecLateInit;
@@ -1575,9 +2014,9 @@ CreateAtom(a, Up(s), [meanAttractionDownTime_s], 1, false);
 Set(OnInit, [4DS[Dim([refDist_meanAttractionDownTime_s], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [meanAttractionDownTime_s]);
 SetAtt([nrrecords], 3);
-SetAtt([randomnr], 28.771225123142);
+SetAtt([randomnr], 99.4178667416559);
 SetAtt([flag], 1);
-SetAtt([value], 1200);
+SetAtt([value], 21600);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
 SetTextAtt([oldname], [meanAttractionDownTime_sa]);
 SetAtt([textflag], 0);
@@ -1652,7 +2091,7 @@ CreateAtom(a, Up(s), [fastPass], 1, false);
 Set(OnInit, [4DS[Dim([refDist_fastPass], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [fastPass]);
 SetAtt([nrrecords], 2);
-SetAtt([randomnr], 82.2383555723421);
+SetAtt([randomnr], 93.0159211551975);
 SetAtt([flag], 1);
 SetAtt([value], 2);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
@@ -1725,10 +2164,10 @@ if(not(AtomExists), Error([Cannot find mother atom 'Empirical Distribution'. Inh
 CreateAtom(a, Up(s), [age2], 1, false);
 Set(OnInit, [4DS[Dim([refDist_age2], vbAtom, c)]4DS]);
 SetTextAtt([empiricalname], [age2]);
-SetAtt([nrrecords], 25);
-SetAtt([randomnr], 96.8105254996265);
+SetAtt([nrrecords], 21);
+SetAtt([randomnr], 60.038702136538);
 SetAtt([flag], 1);
-SetAtt([value], 65);
+SetAtt([value], 25);
 SetExprAtt([regfunc], [4DS[EmpiricalDistribution_AddFunction(c, Concat([refDist_], TextAtt([empiricalname], c)))]4DS]);
 SetTextAtt([oldname], [age3]);
 SetAtt([textflag], 0);
@@ -1774,7 +2213,7 @@ SetSize(8, 2, 1);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
-SetTable(25, 2);
+SetTable(21, 2);
 CreateTableColumn(0, 64, [``
 1
 2
@@ -1797,43 +2236,31 @@ CreateTableColumn(0, 64, [``
 19
 20
 21
-22
-23
-24
-25
 ]);
-CreateTableColumn(1, 79, [`Cumulative%`
+CreateTableColumn(1, 64, [`Cumulative%`
 1
 2
 3
 4
 5
-6
-8
-11
+7
+10
 13
-16
-18
-21
+15
+17
+20
 23
-26
-29
-31
-34
-37
-39
+27
+30
+35
 62
-78
+80
 90
 96
 99
 100
 ]);
 CreateTableColumn(2, 64, [`Value`
-0
-1
-2
-3
 4
 5
 6
@@ -1888,26 +2315,28 @@ Set(DdbRec, [>t-atomoutconnect:t028.>t-available:1.]);
 SetChannels(0, 1);
 SetChannelRanges(0, 0, 1, 255);
 SetLoadAtomID(7);
-SetChannelRequestCount(1, 0, true, true, 0, 0, [], []);
 SetLoc(19, 1, 0);
 SetSize(7, 1, 1);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
-SetTable(3, 2);
+SetTable(4, 2);
 CreateTableColumn(0, 64, [``
 1
 2
 3
+4
 ]);
 CreateTableColumn(1, 64, [`Time`
 `hr(0)`
 `hr(9)`
 `hr(18)`
+`hr(24)`
 ]);
 CreateTableColumn(2, 64, [`Down=1`
 1
 0
+1
 1
 ]);
 SetStatus(11);
@@ -1942,25 +2371,29 @@ Set(DdbRec, [>t-atomoutconnect:t028.>t-available:1.]);
 SetChannels(0, 1);
 SetChannelRanges(0, 0, 1, 255);
 SetLoadAtomID(8);
+SetChannelRequestCount(1, 0, true, true, 0, 0, [], []);
 SetLoc(19, 3, 0);
 SetSize(7, 1, 1);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
-SetTable(3, 2);
+SetTable(4, 2);
 CreateTableColumn(0, 64, [``
 1
 2
 3
+4
 ]);
 CreateTableColumn(1, 64, [`Time`
 `hr(0)`
 `hr(9)`
 `hr(19)`
+`hr(24)`
 ]);
 CreateTableColumn(2, 64, [`Down=1`
 1
 0
+1
 1
 ]);
 SetStatus(11);
@@ -2000,20 +2433,23 @@ SetSize(7, 1, 1);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
-SetTable(3, 2);
+SetTable(4, 2);
 CreateTableColumn(0, 64, [``
 1
 2
 3
+4
 ]);
 CreateTableColumn(1, 64, [`Time`
 `hr(0)`
 `hr(11)`
 `hr(20)`
+`hr(24)`
 ]);
 CreateTableColumn(2, 64, [`Down=1`
 1
 0
+1
 1
 ]);
 SetStatus(11);
@@ -2051,49 +2487,2025 @@ SetMaterial(
 Set(Version(a), 0);
 SetTreeIcon(pDir([Media\Icons\AvailabilityControl.ico]));
 Set(DdbRec, [>t-atomtype:t028.]);
-SetChannels(1, 1);
+SetChannels(1, 3);
 SetChannelRanges(1, 255, 0, 255);
 SetLoadAtomID(10);
 SetChannelRequestCount(1, 0, true, true, 0, 0, [], []);
+SetChannelRequestCount(2, 0, true, true, 0, 0, [], []);
+SetChannelRequestCount(3, 0, true, true, 0, 0, [], []);
 SetLoc(27, 1, 0);
 SetSize(5, 3, 1);
 LockPosition(false);
 LockSize(false);
 DisableIconRotation(false);
-SetTable(1, 8);
+SetTable(3, 8);
 CreateTableColumn(0, 64, [``
 1
+2
+3
 ]);
 CreateTableColumn(1, 64, [`Oldstatus`
+2
+2
 2
 ]);
 CreateTableColumn(2, 64, [`Downtime`
 0
+0
+0
 ]);
 CreateTableColumn(3, 64, [`Down`
+0
+0
 0
 ]);
 CreateTableColumn(4, 64, [`xs`
 0
+0
+0
 ]);
 CreateTableColumn(5, 64, [`ys`
+0
+0
 0
 ]);
 CreateTableColumn(6, 64, [`zs`
 0
+0
+0
 ]);
 CreateTableColumn(7, 64, [`rot`
+0
+0
 0
 ]);
 CreateTableColumn(8, 64, [`color`
 255
+255
+255
 ]);
 SetStatus(11);
+ExecLateInit;
+
+
+{Atom: User Events}
+
+sets;
+AtomByName([User Events], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'User Events'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [User Events], 1, false);
+Set(OnInit, [4DS[do(
+  Label([t-NewUserEvents], c) := 2,
+  Dim(concat([ref], StringReplace(name(c), [ ], [], SR_REPLACE_ALL)), vbAtom, c))]4DS]);
+CreateAttributes(5);
+SetAttributeName(r(1), [exportReportTable_Att], a);
+SetAttributeName(r(2), [updateReports_Att], a);
+SetAttributeName(r(3), [badApple_Att], a);
+SetAttributeName(r(4), [recalculateVistorDensity_Att], a);
+SetAttributeName(r(5), [increaseMaxVisitorLimit_Att], a);
+SetAttribute(r(1), [exportReportTable_Att], vbVariant, [4DS[=Do(
+  WriteTableToFile(
+   TABLE_ATTRACTION_REPORT,
+   Concat(DateTime(Now, [yyyy-mm-dd-hh-nn-ss]), [_attraction_report.csv]),
+   [;],
+   ["]
+  ),
+  WriteTableToFile(
+   TABLE_ATTRACTION_UTILIZATION,
+   Concat(DateTime(Now, [yyyy-mm-dd-hh-nn-ss]), [_utilization_report.csv]),
+   [;],
+   ["]
+  )
+)
+]4DS], a, [public], [], false);
+SetAttribute(r(2), [updateReports_Att], vbVariant, [=Do(
+  updateAttractionReport,
+  updateAttractionUtilization  
+)], a, [public], [], false);
+SetAttribute(r(3), [badApple_Att], vbVariant, [=If(APPLE, updateApple)], a, [public], [], false);
+SetAttribute(r(4), [recalculateVistorDensity_Att], vbVariant, [4DS[=Do(
+  Var([fill], vbValue, 0),
+  Var([level], vbValue, 0),
+  ForAtomTreeUnder(
+    Model,
+    If(AttExists([isConveyor], a) > 0,
+      Do(
+        { how full is the conveyor: visitors per unit of length (a visitor is 1 unit long) }
+        fill := Content(a) / Max(1, xSize(a)),
+        { 0 .. 9 }
+        level := Min(9, Floor(fill * 10)),
+        { Case returns the number of the chosen branch, not its value,
+          so the colour is assigned inside each branch. level 0..9 -> branch 1..10 }
+        Case(level + 1,
+          Color(a) := RgbColor(0, 255, 0),
+          Color(a) := RgbColor(57, 255, 0),
+          Color(a) := RgbColor(113, 255, 0),
+          Color(a) := RgbColor(170, 255, 0),
+          Color(a) := RgbColor(227, 255, 0),
+          Color(a) := RgbColor(255, 227, 0),
+          Color(a) := RgbColor(255, 170, 0),
+          Color(a) := RgbColor(255, 113, 0),
+          Color(a) := RgbColor(255, 57, 0),
+          Color(a) := RgbColor(255, 0, 0)
+        )
+      )
+    )
+  )
+)]4DS], a, [public], [], false);
+SetAttribute(r(5), [increaseMaxVisitorLimit_Att], vbVariant, [4DS[=ForAtomTreeUnder(Model,
+  Do(
+    Var([atm], vbAtom, a),
+    If(CompareText(Name(atm), [Spawner]),
+      CreateEvent(10, atm, 1)
+    )
+  )
+)]4DS], a, [public], [], false);
+SetAtomSettings([], 33023, 1184);
+DefineFunction([exportReportTable], [Various], 0, 2, [4DS[Do( 
+  var([valTime], vbValue), 
+  var([valPriority], vbValue), 
+  var([atmI], vbAtom), 
+ 
+  { Determine the timing of the event }
+  If( 
+    And(
+      ParamCount >= 1, 
+      p(1) >= 0
+    ),
+    valTime := p(1),
+    Do(
+      SendMessageDirect(refUserEvents, Concat(String(1), [|], String(USEREVENTS__TIME))), 
+      valTime := Label([Answer], refUserEvents),
+      Label([Answer], refUserEvents) := 0
+    )
+  ),
+  
+  { Set the involved atom }
+  If(
+    ParamCount > 1,
+    atmI := p(2), 
+    If(
+      InList(Cell(1, USEREVENTS__INVOLVEDATOM, refUserEvents, 2), [0], []) > 0,
+      atmI := 0,
+      Do(
+        SendMessageDirect(refUserEvents, Concat(String(1), [|], String(USEREVENTS__INVOLVEDATOM))), 
+        atmI := Vtp(Label([Answer], refUserEvents)),
+        Label([Answer], refUserEvents) := 0
+      )
+    )
+  ),
+  
+  { Check if the involved atom is actually existing }
+  If(
+    And(
+      ParamCount = 2, 
+      Or(
+        atmI = 0,
+        Not(AtomExists(atmI))
+      )
+    ),
+    Do(
+      Error([The involved atom given (e2) is not correct. User Event "], Cell(1, USEREVENTS__EVENTNAME, refUserEvents, 2),[", defined on], name(refUserEvents), [ can't be executed!]),
+      return
+    )
+  ),
+  
+  { Determine the priority of the event }
+  SendMessageDirect(refUserEvents, Concat(String(1), [|], String(USEREVENTS__PRIORITY))), 
+  valPriority := Label([Answer], refUserEvents),
+  
+  { Execute the creation of the event. }
+  CreateEvent(
+    valTime,
+    refUserEvents, 
+    1, 
+    valPriority, 
+    If(
+      atmI > 0,
+      atmI 
+    )
+  ),
+  Label([Answer], refUserEvents) := 0
+)]4DS], [{e1} is the time until execution of event (omiting this value will result in usage of the scheduled time). Use -1 when the scheduled time must be used
+{e2} is the involved atom. When this parameter is omited, the scheduled (if indicated) involved atom will be used.], [], [public], [exportReportTable.atm], a, 0, vbVariant, []);
+DefineFunction([updateReports], [Various], 0, 2, [4DS[Do( 
+  var([valTime], vbValue), 
+  var([valPriority], vbValue), 
+  var([atmI], vbAtom), 
+ 
+  { Determine the timing of the event }
+  If( 
+    And(
+      ParamCount >= 1, 
+      p(1) >= 0
+    ),
+    valTime := p(1),
+    Do(
+      SendMessageDirect(refUserEvents, Concat(String(2), [|], String(USEREVENTS__TIME))), 
+      valTime := Label([Answer], refUserEvents),
+      Label([Answer], refUserEvents) := 0
+    )
+  ),
+  
+  { Set the involved atom }
+  If(
+    ParamCount > 1,
+    atmI := p(2), 
+    If(
+      InList(Cell(2, USEREVENTS__INVOLVEDATOM, refUserEvents, 2), [0], []) > 0,
+      atmI := 0,
+      Do(
+        SendMessageDirect(refUserEvents, Concat(String(2), [|], String(USEREVENTS__INVOLVEDATOM))), 
+        atmI := Vtp(Label([Answer], refUserEvents)),
+        Label([Answer], refUserEvents) := 0
+      )
+    )
+  ),
+  
+  { Check if the involved atom is actually existing }
+  If(
+    And(
+      ParamCount = 2, 
+      Or(
+        atmI = 0,
+        Not(AtomExists(atmI))
+      )
+    ),
+    Do(
+      Error([The involved atom given (e2) is not correct. User Event "], Cell(2, USEREVENTS__EVENTNAME, refUserEvents, 2),[", defined on], name(refUserEvents), [ can't be executed!]),
+      return
+    )
+  ),
+  
+  { Determine the priority of the event }
+  SendMessageDirect(refUserEvents, Concat(String(2), [|], String(USEREVENTS__PRIORITY))), 
+  valPriority := Label([Answer], refUserEvents),
+  
+  { Execute the creation of the event. }
+  CreateEvent(
+    valTime,
+    refUserEvents, 
+    2, 
+    valPriority, 
+    If(
+      atmI > 0,
+      atmI 
+    )
+  ),
+  Label([Answer], refUserEvents) := 0
+)]4DS], [{e1} is the time until execution of event (omiting this value will result in usage of the scheduled time). Use -1 when the scheduled time must be used
+{e2} is the involved atom. When this parameter is omited, the scheduled (if indicated) involved atom will be used.], [], [public], [updateReports.atm], a, 0, vbVariant, []);
+DefineFunction([badApple], [Various], 0, 2, [4DS[Do( 
+  var([valTime], vbValue), 
+  var([valPriority], vbValue), 
+  var([atmI], vbAtom), 
+ 
+  { Determine the timing of the event }
+  If( 
+    And(
+      ParamCount >= 1, 
+      p(1) >= 0
+    ),
+    valTime := p(1),
+    Do(
+      SendMessageDirect(refUserEvents, Concat(String(3), [|], String(USEREVENTS__TIME))), 
+      valTime := Label([Answer], refUserEvents),
+      Label([Answer], refUserEvents) := 0
+    )
+  ),
+  
+  { Set the involved atom }
+  If(
+    ParamCount > 1,
+    atmI := p(2), 
+    If(
+      InList(Cell(3, USEREVENTS__INVOLVEDATOM, refUserEvents, 2), [0], []) > 0,
+      atmI := 0,
+      Do(
+        SendMessageDirect(refUserEvents, Concat(String(3), [|], String(USEREVENTS__INVOLVEDATOM))), 
+        atmI := Vtp(Label([Answer], refUserEvents)),
+        Label([Answer], refUserEvents) := 0
+      )
+    )
+  ),
+  
+  { Check if the involved atom is actually existing }
+  If(
+    And(
+      ParamCount = 2, 
+      Or(
+        atmI = 0,
+        Not(AtomExists(atmI))
+      )
+    ),
+    Do(
+      Error([The involved atom given (e2) is not correct. User Event "], Cell(3, USEREVENTS__EVENTNAME, refUserEvents, 2),[", defined on], name(refUserEvents), [ can't be executed!]),
+      return
+    )
+  ),
+  
+  { Determine the priority of the event }
+  SendMessageDirect(refUserEvents, Concat(String(3), [|], String(USEREVENTS__PRIORITY))), 
+  valPriority := Label([Answer], refUserEvents),
+  
+  { Execute the creation of the event. }
+  CreateEvent(
+    valTime,
+    refUserEvents, 
+    3, 
+    valPriority, 
+    If(
+      atmI > 0,
+      atmI 
+    )
+  ),
+  Label([Answer], refUserEvents) := 0
+)]4DS], [{e1} is the time until execution of event (omiting this value will result in usage of the scheduled time). Use -1 when the scheduled time must be used
+{e2} is the involved atom. When this parameter is omited, the scheduled (if indicated) involved atom will be used.], [], [public], [badApple.atm], a, 0, vbVariant, []);
+DefineFunction([recalculateVistorDensity], [Various], 0, 2, [4DS[Do( 
+  var([valTime], vbValue), 
+  var([valPriority], vbValue), 
+  var([atmI], vbAtom), 
+ 
+  { Determine the timing of the event }
+  If( 
+    And(
+      ParamCount >= 1, 
+      p(1) >= 0
+    ),
+    valTime := p(1),
+    Do(
+      SendMessageDirect(refUserEvents, Concat(String(4), [|], String(USEREVENTS__TIME))), 
+      valTime := Label([Answer], refUserEvents),
+      Label([Answer], refUserEvents) := 0
+    )
+  ),
+  
+  { Set the involved atom }
+  If(
+    ParamCount > 1,
+    atmI := p(2), 
+    If(
+      InList(Cell(4, USEREVENTS__INVOLVEDATOM, refUserEvents, 2), [0], []) > 0,
+      atmI := 0,
+      Do(
+        SendMessageDirect(refUserEvents, Concat(String(4), [|], String(USEREVENTS__INVOLVEDATOM))), 
+        atmI := Vtp(Label([Answer], refUserEvents)),
+        Label([Answer], refUserEvents) := 0
+      )
+    )
+  ),
+  
+  { Check if the involved atom is actually existing }
+  If(
+    And(
+      ParamCount = 2, 
+      Or(
+        atmI = 0,
+        Not(AtomExists(atmI))
+      )
+    ),
+    Do(
+      Error([The involved atom given (e2) is not correct. User Event "], Cell(4, USEREVENTS__EVENTNAME, refUserEvents, 2),[", defined on], name(refUserEvents), [ can't be executed!]),
+      return
+    )
+  ),
+  
+  { Determine the priority of the event }
+  SendMessageDirect(refUserEvents, Concat(String(4), [|], String(USEREVENTS__PRIORITY))), 
+  valPriority := Label([Answer], refUserEvents),
+  
+  { Execute the creation of the event. }
+  CreateEvent(
+    valTime,
+    refUserEvents, 
+    4, 
+    valPriority, 
+    If(
+      atmI > 0,
+      atmI 
+    )
+  ),
+  Label([Answer], refUserEvents) := 0
+)]4DS], [{e1} is the time until execution of event (omiting this value will result in usage of the scheduled time). Use -1 when the scheduled time must be used
+{e2} is the involved atom. When this parameter is omited, the scheduled (if indicated) involved atom will be used.], [], [public], [recalculateVistorDensity.atm], a, 0, vbVariant, []);
+DefineFunction([increaseMaxVisitorLimit], [Various], 0, 2, [4DS[Do( 
+  var([valTime], vbValue), 
+  var([valPriority], vbValue), 
+  var([atmI], vbAtom), 
+ 
+  { Determine the timing of the event }
+  If( 
+    And(
+      ParamCount >= 1, 
+      p(1) >= 0
+    ),
+    valTime := p(1),
+    Do(
+      SendMessageDirect(refUserEvents, Concat(String(5), [|], String(USEREVENTS__TIME))), 
+      valTime := Label([Answer], refUserEvents),
+      Label([Answer], refUserEvents) := 0
+    )
+  ),
+  
+  { Set the involved atom }
+  If(
+    ParamCount > 1,
+    atmI := p(2), 
+    If(
+      InList(Cell(5, USEREVENTS__INVOLVEDATOM, refUserEvents, 2), [0], []) > 0,
+      atmI := 0,
+      Do(
+        SendMessageDirect(refUserEvents, Concat(String(5), [|], String(USEREVENTS__INVOLVEDATOM))), 
+        atmI := Vtp(Label([Answer], refUserEvents)),
+        Label([Answer], refUserEvents) := 0
+      )
+    )
+  ),
+  
+  { Check if the involved atom is actually existing }
+  If(
+    And(
+      ParamCount = 2, 
+      Or(
+        atmI = 0,
+        Not(AtomExists(atmI))
+      )
+    ),
+    Do(
+      Error([The involved atom given (e2) is not correct. User Event "], Cell(5, USEREVENTS__EVENTNAME, refUserEvents, 2),[", defined on], name(refUserEvents), [ can't be executed!]),
+      return
+    )
+  ),
+  
+  { Determine the priority of the event }
+  SendMessageDirect(refUserEvents, Concat(String(5), [|], String(USEREVENTS__PRIORITY))), 
+  valPriority := Label([Answer], refUserEvents),
+  
+  { Execute the creation of the event. }
+  CreateEvent(
+    valTime,
+    refUserEvents, 
+    5, 
+    valPriority, 
+    If(
+      atmI > 0,
+      atmI 
+    )
+  ),
+  Label([Answer], refUserEvents) := 0
+)]4DS], [{e1} is the time until execution of event (omiting this value will result in usage of the scheduled time). Use -1 when the scheduled time must be used
+{e2} is the involved atom. When this parameter is omited, the scheduled (if indicated) involved atom will be used.], [], [public], [increaseMaxVisitorLimit.atm], a, 0, vbVariant, []);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\UserEvents.ico]));
+Set(DdbRec, [>t-newuserevents:2.]);
+SetChannels(1, 0);
+SetChannelRanges(1, 255, 0, 0);
+SetLoadAtomID(11);
+SetLoc(1, 7, 0);
+SetSize(8, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(5, 9);
+CreateTableColumn(0, 64, [``
+1
+2
+3
+4
+5
+]);
+CreateTableColumn(1, 64, [4DS[`Time [s]/Delay Time [s]`
+`hr(24)`
+`hr(9)`
+0
+0
+`hr(24)`
+]4DS]);
+CreateTableColumn(2, 64, [4DS[`Repeat Time [s]`
+0
+600
+1
+10
+`hr(24)`
+]4DS]);
+CreateTableColumn(3, 64, [`Name event`
+`exportReportTable`
+`updateReports`
+`badApple`
+`recalculateVistorDensity`
+`increaseMaxVisitorLimit`
+]);
+CreateTableColumn(4, 64, [`Priority`
+0
+0
+0
+0
+0
+]);
+CreateTableColumn(5, 64, [`Involved Atom`
+0
+0
+0
+0
+0
+]);
+CreateTableColumn(6, 64, [`No Time Schedule`
+0
+0
+0
+0
+0
+]);
+CreateTableColumn(7, 64, [`Nr to repeat`
+0
+1000000
+`APPLE_NUMBER_OF_FRAMES`
+999999999
+999999999
+]);
+CreateTableColumn(8, 64, [`Repeats done`
+0
+0
+0
+0
+0
+]);
+CreateTableColumn(9, 64, [`Create stop func.`
+0
+0
+0
+0
+0
+]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: AttractionCategoryProbabilitiesTable}
+
+sets;
+AtomByName([Table], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Table'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [AttractionCategoryProbabilitiesTable], 1, false);
+Set(OnInit, [Do(
+
+  1
+)]);
+SetTextAtt([AliasName], [AttractionCategoryProbabilitiesTable]);
+SetAtt([createfunctions], 0);
+SetAtt([AliasesCreated], 0);
+SetAtt([CreateAlias], 0);
+SetAtt([nrows], 5);
+SetAtt([ncols], 5);
+SetAtt([UseAtomName], 1);
+SetAtt([ClearOnReset], 0);
+SetAtt([2DdrawType], 2);
+SetAtt([3DdrawType], 1);
+SetAtt([ShowVertical3D], 0);
+SetAtt([Rotate3D], 0);
+SetAtt([AimToCamera], 0);
+SetAtt([LineOut2D], 1);
+SetAtt([LineOut3D], 1);
+SetTextAtt([Title2D], [0]);
+SetTextAtt([Title3D], [0]);
+SetAtt([FontSize2D], 0.25);
+SetAtt([FontSize3D], 0.25);
+SetAtt([CreateColDims], 0);
+SetAtt([CreateRowDims], 0);
+SetAtomSettings([], 32896, 48);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Table.ico]));
+Set(DdbRec, [>t-table:1.]);
+SetLoadAtomID(12);
+SetLoc(1, 11, 0);
+SetSize(8, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(3, 4);
+CreateTableColumn(0, 64, [``
+`Action`
+`Family`
+`Kids`
+]);
+CreateTableColumn(1, 64, [7
+5
+15
+80
+]);
+CreateTableColumn(2, 64, [14
+30
+65
+5
+]);
+CreateTableColumn(3, 64, [35
+78
+20
+2
+]);
+CreateTableColumn(4, 0, [1000
+20
+70
+10
+]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: AttractionsTable}
+
+sets;
+AtomByName([Table], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Table'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [AttractionsTable], 1, false);
+Set(OnInit, [Do(
+
+  1
+)]);
+SetTextAtt([AliasName], [AttractionsTable]);
+SetAtt([createfunctions], 0);
+SetAtt([AliasesCreated], 0);
+SetAtt([CreateAlias], 0);
+SetAtt([nrows], 5);
+SetAtt([ncols], 5);
+SetAtt([UseAtomName], 1);
+SetAtt([ClearOnReset], 0);
+SetAtt([2DdrawType], 2);
+SetAtt([3DdrawType], 1);
+SetAtt([ShowVertical3D], 0);
+SetAtt([Rotate3D], 0);
+SetAtt([AimToCamera], 0);
+SetAtt([LineOut2D], 1);
+SetAtt([LineOut3D], 1);
+SetTextAtt([Title2D], [0]);
+SetTextAtt([Title3D], [0]);
+SetAtt([FontSize2D], 0.25);
+SetAtt([FontSize3D], 0.25);
+SetAtt([CreateColDims], 0);
+SetAtt([CreateRowDims], 0);
+SetAtomSettings([], 32896, 48);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Table.ico]));
+Set(DdbRec, [>t-table:1.]);
+SetLoadAtomID(13);
+SetLoc(10, 11, 0);
+SetSize(8, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(32, 20);
+CreateTableColumn(0, 64, [`id`
+400
+100
+403
+300
+600
+203
+402
+201
+601
+101
+200
+401
+102
+612
+103
+202
+500
+602
+301
+104
+603
+501
+608
+607
+106
+105
+604
+605
+610
+606
+611
+609
+]);
+CreateTableColumn(1, 64, [`name`
+`Taron`
+`F.L.Y`
+`River Quest`
+`Black Mamba`
+`Winjas Force`
+`Chiapas - DIE Wasserbahn`
+`Mystery Castle`
+`Talocan`
+`Crazy Bats`
+`Maus au Chocolat`
+`Colorado Adventure`
+`Raik`
+`Das verrückte Hotel Tartüff`
+`Wakobato`
+`Wellenflug`
+`Tikal`
+`Feng Ju Palace`
+`Würmling Express`
+`Deep in Africa - Adventure Trail`
+`Pferdekarussel`
+`Tittle Tattle Tree`
+`Geister Rikscha`
+`Wözls Wassertreter`
+`Wirtls Taubenturm`
+`Bolles Riesenrad`
+`Bolles Flugschule`
+`Der lustigen Papagei`
+`Die fröhliche Bienchenjagd`
+`Wözls Duck Washer`
+`Wolkes Luftpost`
+`Wupis Wabi Wipper`
+`Bumper Klumpen`
+]);
+CreateTableColumn(2, 0, [`rideTimeS`
+100
+127
+360
+90
+120
+360
+60
+150
+240
+420
+175
+63
+480
+360
+180
+150
+420
+360
+900
+120
+180
+480
+360
+180
+240
+120
+70
+110
+170
+100
+115
+360
+]);
+CreateTableColumn(3, 0, [`entryTimeS`
+48
+50
+33.75
+76.8
+20
+12.4137931
+13.95348837
+2
+63
+45
+50.08695652
+37
+1
+28.8
+31.76470588
+30
+156
+21.81818182
+1.125
+33.69230769
+18
+3
+54
+28.8
+36
+28.8
+38
+21.6
+14.4
+36
+29
+18
+]);
+CreateTableColumn(4, 0, [`trainCapacity`
+16
+20
+9
+32
+4
+6
+8
+38
+28
+12
+32
+20
+1
+8
+48
+20
+80
+2
+1
+111
+4
+3
+3
+2
+24
+2
+24
+3
+4
+12
+6
+2
+]);
+CreateTableColumn(5, 0, [`numberOfTrains`
+4
+4
+18
+2
+7
+29
+6
+1
+4
+9
+5
+1
+100
+12
+1
+1
+1
+12
+100
+1
+6
+100
+17
+4
+6
+4
+1
+6
+6
+6
+1
+8
+]);
+CreateTableColumn(6, 0, [`meanAvailability`
+0.89
+0.9
+0.77
+0.93
+0.9
+0.79
+0.9
+0.78
+0.85
+0.91
+0.9
+0.92
+0.92
+0.55
+0.95
+0.94
+0.93
+0.89
+0.96
+0.96
+0.9
+0.95
+0.61
+0.86
+0.89
+0.97
+0.89
+0.86
+0.92
+0.9
+0.91
+0.92
+]);
+CreateTableColumn(7, 0, [`rating`
+4.7
+4.47
+4.28
+4.5
+4.28
+4.63
+4.42
+4.32
+4.09
+4.52
+4.51
+3.68
+4.43
+3.16
+4.18
+4.21
+3.56
+3.64
+4.17
+4.02
+3.89
+3.89
+3.29
+3.65
+3.83
+3.82
+3.71
+3.54
+3.42
+3.4
+3.33
+3.3
+]);
+CreateTableColumn(8, 0, [`mean waiting timeMin`
+35
+31
+26
+20
+21
+17
+12
+11
+25
+18
+20
+18
+13
+14
+9
+8
+10
+8
+6
+5
+5
+5
+7
+5
+5
+5
+5
+5
+5
+5
+5
+5
+]);
+CreateTableColumn(9, 0, [`peak waiting timeMin`
+53
+49
+39
+33
+35
+26
+20
+17
+35
+28
+20
+33
+20
+25
+12
+12
+12
+12
+7
+5
+6
+6
+10
+5
+5
+5
+5
+5
+5
+5
+5
+5
+]);
+CreateTableColumn(10, 0, [`popularity`
+15.9019459
+14.71568253
+13.12144387
+12.29429601
+12.17831229
+11.69384171
+10.28648342
+9.807994252
+9.570123048
+8.562657871
+8.353337345
+8.063677957
+7.282695423
+6.515520862
+5.99213095
+5.878706898
+5.542667421
+5.334900252
+5.254034764
+4.847914556
+4.784372349
+4.784372349
+4.737970693
+4.494917259
+13.10582011
+13.08465608
+12.85185185
+12.49206349
+12.23809524
+12.1957672
+12.04761905
+11.98412698
+]);
+CreateTableColumn(11, 0, [`minAge`
+0
+8
+10
+10
+6
+0
+10
+10
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2
+3
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+]);
+CreateTableColumn(12, 0, [`minHeight`
+130
+130
+140
+140
+120
+120
+130
+140
+100
+90
+100
+100
+100
+0
+100
+100
+0
+0
+90
+0
+0
+0
+90
+100
+0
+0
+0
+0
+100
+90
+100
+100
+]);
+CreateTableColumn(13, 0, [`maxHeight`
+300
+205
+300
+195
+200
+300
+195
+195
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+300
+140
+140
+]);
+CreateTableColumn(14, 0, [`Personen Pro Stunde (Real)`
+1200
+1440
+960
+1500
+720
+1740
+2064
+900
+1600
+960
+2300
+720
+3600
+1000
+816
+400
+500
+330
+3200
+2600
+800
+3600
+200
+250
+2400
+250
+800
+500
+1000
+1200
+150
+400
+]);
+CreateTableColumn(15, 0, [`Kategorie`
+`Action`
+`Action`
+`Action`
+`Action`
+`Action`
+`Action`
+`Action`
+`Action`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Family`
+`Kids`
+`Kids`
+`Kids`
+`Kids`
+`Kids`
+`Kids`
+`Kids`
+`Kids`
+]);
+CreateTableColumn(16, 0, [`Abfertigung insg.`
+64
+80
+162
+64
+28
+174
+48
+38
+112
+108
+160
+20
+100
+96
+48
+20
+80
+24
+100
+111
+24
+300
+51
+8
+144
+8
+24
+18
+24
+72
+6
+16
+]);
+CreateTableColumn(17, 0, [`Zeit insgesamt`
+148
+177
+393.75
+166.8
+140
+372.4137931
+73.95348837
+152
+303
+465
+225.0869565
+100
+481
+388.8
+211.7647059
+180
+576
+381.8181818
+901.125
+153.6923077
+198
+483
+414
+208.8
+276
+148.8
+108
+131.6
+184.4
+136
+144
+378
+]);
+CreateTableColumn(18, 0, [`Rides pro Stunde`
+75
+72
+106.6666667
+46.875
+180
+290
+258
+1800
+57.14285714
+80
+71.875
+97.2972973
+3600
+125
+113.3333333
+120
+23.07692308
+165
+3200
+106.8493151
+200
+1200
+66.66666667
+125
+100
+125
+94.73684211
+166.6666667
+250
+100
+124.137931
+200
+]);
+CreateTableColumn(19, 0, [`Wartende Personen Durchschnitt`
+86.33333333
+91.45
+170.625
+55.6
+49
+105.5172414
+14.79069767
+27.86666667
+126.25
+139.5
+75.02898551
+30
+104.2166667
+90.72
+31.76470588
+24
+96
+50.90909091
+90.1125
+12.80769231
+16.5
+40.25
+48.3
+17.4
+23
+12.4
+9
+10.96666667
+15.36666667
+11.33333333
+12
+6.3
+]);
+CreateTableColumn(20, 0, [`Popularität mit Kapazität`
+10.23857492
+9.643605618
+9.185069203
+8.145536126
+9.927999505
+11.21506515
+10.08540361
+31.55874587
+5.66837708
+5.47512594
+4.788849594
+5.418074877
+19.82954629
+4.560675883
+4.111136328
+4.158733976
+3.330724583
+3.988684024
+16.90478831
+3.417119779
+3.813533591
+8.091040535
+3.184161277
+3.259427929
+11.35054717
+12.1981046
+10.99983147
+13.23915416
+15.94206458
+10.74384523
+11.47703393
+14.04941886
+]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: AttractionUtilizationTable}
+
+sets;
+AtomByName([Table], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Table'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [AttractionUtilizationTable], 1, false);
+Set(OnInit, [Do(
+
+  1
+)]);
+SetTextAtt([AliasName], [AttractionUtilizationTable]);
+SetAtt([createfunctions], 0);
+SetAtt([AliasesCreated], 0);
+SetAtt([CreateAlias], 0);
+SetAtt([nrows], 5);
+SetAtt([ncols], 5);
+SetAtt([UseAtomName], 1);
+SetAtt([ClearOnReset], 0);
+SetAtt([2DdrawType], 2);
+SetAtt([3DdrawType], 1);
+SetAtt([ShowVertical3D], 0);
+SetAtt([Rotate3D], 0);
+SetAtt([AimToCamera], 0);
+SetAtt([LineOut2D], 1);
+SetAtt([LineOut3D], 1);
+SetTextAtt([Title2D], [0]);
+SetTextAtt([Title3D], [0]);
+SetAtt([FontSize2D], 0.25);
+SetAtt([FontSize3D], 0.25);
+SetAtt([CreateColDims], 0);
+SetAtt([CreateRowDims], 0);
+SetAtomSettings([], 32896, 48);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Table.ico]));
+Set(DdbRec, [>t-table:1.]);
+SetLoadAtomID(14);
+SetLoc(1, 14, 0);
+SetSize(8, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(1, 32);
+CreateTableColumn(0, 64, [``
+1
+]);
+CreateTableColumn(1, 64, [`Taron`
+0
+]);
+CreateTableColumn(2, 0, [`F.L.Y`
+0
+]);
+CreateTableColumn(3, 0, [`River Quest`
+0
+]);
+CreateTableColumn(4, 0, [`Black Mamba`
+0
+]);
+CreateTableColumn(5, 0, [`Winjas Force`
+0
+]);
+CreateTableColumn(6, 0, [`Chiapas - DIE Wasserbahn`
+0
+]);
+CreateTableColumn(7, 0, [`Mystery Castle`
+0
+]);
+CreateTableColumn(8, 0, [`Talocan`
+0
+]);
+CreateTableColumn(9, 0, [`Crazy Bats`
+0
+]);
+CreateTableColumn(10, 0, [`Maus au Chocolat`
+0
+]);
+CreateTableColumn(11, 0, [`Colorado Adventure`
+-1
+]);
+CreateTableColumn(12, 0, [`Raik`
+0
+]);
+CreateTableColumn(13, 0, [`Das verrückte Hotel Tartüff`
+0
+]);
+CreateTableColumn(14, 0, [`Wakobato`
+-1
+]);
+CreateTableColumn(15, 0, [`Wellenflug`
+0
+]);
+CreateTableColumn(16, 0, [`Tikal`
+0
+]);
+CreateTableColumn(17, 0, [`Feng Ju Palace`
+0
+]);
+CreateTableColumn(18, 0, [`Würmling Express`
+0
+]);
+CreateTableColumn(19, 0, [`Deep in Africa - Adventure Trail`
+0
+]);
+CreateTableColumn(20, 0, [`Pferdekarussel`
+0
+]);
+CreateTableColumn(21, 0, [`Tittle Tattle Tree`
+0
+]);
+CreateTableColumn(22, 0, [`Geister Rikscha`
+0
+]);
+CreateTableColumn(23, 0, [`Wözls Wassertreter`
+0
+]);
+CreateTableColumn(24, 0, [`Wirtls Taubenturm`
+0
+]);
+CreateTableColumn(25, 0, [`Bolles Riesenrad`
+0
+]);
+CreateTableColumn(26, 0, [`Bolles Flugschule`
+0
+]);
+CreateTableColumn(27, 0, [`Der lustigen Papagei`
+-1
+]);
+CreateTableColumn(28, 0, [`Die fröhliche Bienchenjagd`
+-1
+]);
+CreateTableColumn(29, 0, [`Wözls Duck Washer`
+0
+]);
+CreateTableColumn(30, 0, [`Wolkes Luftpost`
+0
+]);
+CreateTableColumn(31, 0, [`Wupis Wabi Wipper`
+0
+]);
+CreateTableColumn(32, 0, [`Bumper Klumpen`
+0
+]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: FoodspotsTable}
+
+sets;
+AtomByName([Table], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Table'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [FoodspotsTable], 1, false);
+Set(OnInit, [Do(
+
+  1
+)]);
+SetTextAtt([AliasName], [FoodspotsTable]);
+SetAtt([createfunctions], 0);
+SetAtt([AliasesCreated], 0);
+SetAtt([CreateAlias], 0);
+SetAtt([nrows], 5);
+SetAtt([ncols], 5);
+SetAtt([UseAtomName], 1);
+SetAtt([ClearOnReset], 0);
+SetAtt([2DdrawType], 2);
+SetAtt([3DdrawType], 1);
+SetAtt([ShowVertical3D], 0);
+SetAtt([Rotate3D], 0);
+SetAtt([AimToCamera], 0);
+SetAtt([LineOut2D], 1);
+SetAtt([LineOut3D], 1);
+SetTextAtt([Title2D], [0]);
+SetTextAtt([Title3D], [0]);
+SetAtt([FontSize2D], 0.25);
+SetAtt([FontSize3D], 0.25);
+SetAtt([CreateColDims], 0);
+SetAtt([CreateRowDims], 0);
+SetAtomSettings([], 32896, 48);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Table.ico]));
+Set(DdbRec, [>t-table:1.]);
+SetLoadAtomID(15);
+SetLoc(10, 14, 0);
+SetSize(8, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(31, 2);
+CreateTableColumn(0, 64, [`id`
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+]);
+CreateTableColumn(1, 64, [`name`
+`Lillis Cafe`
+`Toertchen & Co`
+`Annie Himmelreich`
+`Waffelbaeckerei`
+`Restaurant unter den Linden`
+`Restaurant Uhrwerk`
+`Zum Kohleschipper`
+`Emilies Chocoladen & Candy-Werkstatt`
+`Rutmors Taverne`
+`Heisser Baldur`
+`Kornmuellers Crepes`
+`Humpenbude`
+`Restaurante Cocorico`
+`La Cantina Tacana`
+`Focaccia Mexico`
+`Churros Mexico`
+`La Dulce`
+`Nachos Mexico`
+`Phenies Shakes & Pancakes`
+`Schwan Snack`
+`Restaurant Mandschu`
+`Asia Food Market`
+`China Suess Slush`
+`China Snack Shao Bao Bar`
+`Baobab - The African Food Corner`
+`Karimbu Bar`
+`Berliner Wurst & Food Trucks`
+`Bar del Sol`
+`Restaurant Zambesi`
+`Jafari Bar`
+`Restaurant Bantu`
+]);
+CreateTableColumn(2, 0, [`timeToEat`
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+1200
+]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: AttractionReportTable}
+
+sets;
+AtomByName([Table], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Table'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [AttractionReportTable], 1, false);
+Set(OnInit, [Do(
+
+  1
+)]);
+SetTextAtt([AliasName], [AttractionReportTable]);
+SetAtt([createfunctions], 0);
+SetAtt([AliasesCreated], 0);
+SetAtt([CreateAlias], 0);
+SetAtt([nrows], 5);
+SetAtt([ncols], 5);
+SetAtt([UseAtomName], 1);
+SetAtt([ClearOnReset], 0);
+SetAtt([2DdrawType], 2);
+SetAtt([3DdrawType], 1);
+SetAtt([ShowVertical3D], 0);
+SetAtt([Rotate3D], 0);
+SetAtt([AimToCamera], 0);
+SetAtt([LineOut2D], 1);
+SetAtt([LineOut3D], 1);
+SetTextAtt([Title2D], [0]);
+SetTextAtt([Title3D], [0]);
+SetAtt([FontSize2D], 0.25);
+SetAtt([FontSize3D], 0.25);
+SetAtt([CreateColDims], 0);
+SetAtt([CreateRowDims], 0);
+SetAtomSettings([], 32896, 48);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Table.ico]));
+Set(DdbRec, [>t-table:1.]);
+SetLoadAtomID(16);
+SetLoc(1, 17, 0);
+SetSize(8, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(3, 32);
+CreateTableColumn(0, 150, [`Data key`
+`Visitors entered`
+`Avg waiting time (min)`
+`Current waiting time (min)`
+]);
+CreateTableColumn(1, 64, [`Taron`
+0
+0
+0
+]);
+CreateTableColumn(2, 64, [`F.L.Y`
+0
+0
+0
+]);
+CreateTableColumn(3, 64, [`River Quest`
+0
+0
+0
+]);
+CreateTableColumn(4, 64, [`Black Mamba`
+0
+0
+0
+]);
+CreateTableColumn(5, 64, [`Winjas Force`
+0
+0
+0
+]);
+CreateTableColumn(6, 64, [`Chiapas - DIE Wasserbahn`
+0
+0
+0
+]);
+CreateTableColumn(7, 64, [`Mystery Castle`
+0
+0
+0
+]);
+CreateTableColumn(8, 64, [`Talocan`
+0
+0
+0
+]);
+CreateTableColumn(9, 64, [`Crazy Bats`
+0
+0
+0
+]);
+CreateTableColumn(10, 64, [`Maus au Chocolat`
+0
+0
+0
+]);
+CreateTableColumn(11, 64, [`Colorado Adventure`
+0
+0
+0
+]);
+CreateTableColumn(12, 64, [`Raik`
+0
+0
+0
+]);
+CreateTableColumn(13, 64, [`Das verrückte Hotel Tartüff`
+0
+0
+0
+]);
+CreateTableColumn(14, 64, [`Wakobato`
+0
+0
+0
+]);
+CreateTableColumn(15, 64, [`Wellenflug`
+0
+0
+0
+]);
+CreateTableColumn(16, 64, [`Tikal`
+0
+0
+0
+]);
+CreateTableColumn(17, 64, [`Feng Ju Palace`
+0
+0
+0
+]);
+CreateTableColumn(18, 64, [`Würmling Express`
+0
+0
+0
+]);
+CreateTableColumn(19, 64, [`Deep in Africa - Adventure Trail`
+0
+0
+0
+]);
+CreateTableColumn(20, 64, [`Pferdekarussel`
+0
+0
+0
+]);
+CreateTableColumn(21, 64, [`Tittle Tattle Tree`
+0
+0
+0
+]);
+CreateTableColumn(22, 64, [`Geister Rikscha`
+0
+0
+0
+]);
+CreateTableColumn(23, 64, [`Wözls Wassertreter`
+0
+0
+0
+]);
+CreateTableColumn(24, 64, [`Wirtls Taubenturm`
+0
+0
+0
+]);
+CreateTableColumn(25, 64, [`Bolles Riesenrad`
+0
+0
+0
+]);
+CreateTableColumn(26, 64, [`Bolles Flugschule`
+0
+0
+0
+]);
+CreateTableColumn(27, 64, [`Der lustigen Papagei`
+0
+0
+0
+]);
+CreateTableColumn(28, 64, [`Die fröhliche Bienchenjagd`
+0
+0
+0
+]);
+CreateTableColumn(29, 64, [`Wözls Duck Washer`
+0
+0
+0
+]);
+CreateTableColumn(30, 64, [`Wolkes Luftpost`
+0
+0
+0
+]);
+CreateTableColumn(31, 64, [`Wupis Wabi Wipper`
+0
+0
+0
+]);
+CreateTableColumn(32, 64, [`Bumper Klumpen`
+0
+0
+0
+]);
+SetStatus(0);
+ExecLateInit;
+
+
+{Atom: HeightsTable}
+
+sets;
+AtomByName([Table], Main);
+if(not(AtomExists), Error([Cannot find mother atom 'Table'. Inheriting from BaseClass.]));
+CreateAtom(a, Up(s), [HeightsTable], 1, false);
+Set(OnInit, [Do(
+
+  1
+)]);
+SetTextAtt([AliasName], [HeightsTable]);
+SetAtt([createfunctions], 0);
+SetAtt([AliasesCreated], 0);
+SetAtt([CreateAlias], 0);
+SetAtt([nrows], 5);
+SetAtt([ncols], 5);
+SetAtt([UseAtomName], 1);
+SetAtt([ClearOnReset], 0);
+SetAtt([2DdrawType], 2);
+SetAtt([3DdrawType], 1);
+SetAtt([ShowVertical3D], 0);
+SetAtt([Rotate3D], 0);
+SetAtt([AimToCamera], 0);
+SetAtt([LineOut2D], 1);
+SetAtt([LineOut3D], 1);
+SetTextAtt([Title2D], [0]);
+SetTextAtt([Title3D], [0]);
+SetAtt([FontSize2D], 0.25);
+SetAtt([FontSize3D], 0.25);
+SetAtt([CreateColDims], 0);
+SetAtt([CreateRowDims], 0);
+SetAtomSettings([], 32896, 48);
+Set(Icon(a), 
+	RegisterIcon(pDir([media\images\default.jpg]), [default]));
+SetMaterial(
+	RegisterMaterial([Default], 8421504, 8421504, 3289650, 0, 0.100000001490116, 0, false, false, 1, 0), 1, a);
+Set(Version(a), 0);
+SetTreeIcon(pDir([Media\Icons\Table.ico]));
+Set(DdbRec, [>t-table:1.]);
+SetLoadAtomID(17);
+SetLoc(10, 17, 0);
+SetSize(8, 2, 1);
+LockPosition(false);
+LockSize(false);
+DisableIconRotation(false);
+SetTable(25, 1);
+CreateTableColumn(0, 64, [`age`
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+`19–29`
+`30–39`
+`40–49`
+`50–59`
+`60–69`
+`70–79`
+]);
+CreateTableColumn(1, 64, [`height`
+51.7
+75.86
+87.47
+96.44
+104.03
+111.03
+117.69
+124.08
+130.14
+135.81
+141.37
+147.17
+153.26
+159.33
+164.84
+168.85
+171.02
+171.89
+172.41
+172.8
+172.05
+171.85
+169.9
+167.6
+165.25
+]);
+SetStatus(0);
 ExecLateInit;
 Up;
 
 {Saved Model3D settings.}
 
-ConnectLoadAtoms(1, 7, 1, 10, 0);
-ConnectLoadAtoms(1, 10, 0, 11, 0);
+ConnectLoadAtoms(1, 8, 1, 10, 0);
+ConnectLoadAtoms(1, 10, 0, 18, 0);
+ConnectLoadAtoms(2, 10, 0, 19, 0);
+ConnectLoadAtoms(3, 10, 0, 20, 0);
 ExecOnCreationOnLoad;
