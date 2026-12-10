@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="051LzIBY5aUUIdSd8EMK">
-    <mxGraphModel dx="1440" dy="861" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1328" dy="814" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -170,7 +170,7 @@
         <mxCell id="66XuuTPtos1krtJLk6SZ-43" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Attraktion von Kategorie?" vertex="1">
           <mxGeometry height="100" width="95" x="662.5" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="66XuuTPtos1krtJLk6SZ-61" edge="1" parent="1" source="66XuuTPtos1krtJLk6SZ-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+        <mxCell id="66XuuTPtos1krtJLk6SZ-61" edge="1" parent="1" source="66XuuTPtos1krtJLk6SZ-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;">
           <mxGeometry relative="1" x="0.0145" as="geometry">
             <Array as="points">
               <mxPoint x="987.5" y="740" />
