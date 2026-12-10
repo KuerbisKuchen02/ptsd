@@ -4,7 +4,7 @@ Park Tycoon Simulator Deutschland
 
 ## Documentation
 
-You can find detailed documentation insde the file `doc/Dokumentation Industrielle Simulation Gruppe 1.pdf`
+You can find detailed documentation inside the file `doc/Dokumentation Industrielle Simulation Gruppe 1.pdf`
 
 ## Run the simulation
 
@@ -22,6 +22,6 @@ git clone https://github.com/KuerbisKuchen02/ptsd.git
 
 4. Reset the simulation to prepare the model (If the reset does not work, try it again)
 
-5. Run the simulation (Be aware that the park not opens directly and the simulation needs to run for a few hours before anything happens)
+5. Run the simulation (Be aware that the park does not open immediatly and the simulation needs to run for a few hours before anything happens)
 
 6. Success!
